@@ -6,28 +6,24 @@ function run_test(input_file_path:: String, results_file_output::String, number_
     # run to compile ignore timings for these
     test_results = Dict()
     
-    DF_RHF_BLAS = "DF_RHF_HCORE"
-    DF_RHF_TENOP = "DF_RHF_TENOP"
+    DF_RHF_BLAS = "DF_RHF_BLAS"
     RHF_HCORE = "RHF_HCORE"
 
     test_results[DF_RHF_BLAS] = Dict()
-    test_results[DF_RHF_TENOP] = Dict()
     test_results[RHF_HCORE] = Dict()
 
     guess = "hcore"
-    contraction_mode_TO = "TensorOperations"
     contraction_mode_BLAS = "BLAS"
-    static_load = "static"
+    dynamic_load = "dynamic"
     start_up_basis = "6-31G"
     start_up_aux_basis = "cc-pVTZ-JKFIT"
 
     for iter in 1:number_of_samples
-        run_df_rhf(startup_file_path, start_up_basis ,start_up_aux_basis, false, guess, contraction_mode_TO, static_load)
-        do_named_run_dfrhf(test_results, iter, DF_RHF_BLAS, input_file_path, basis, aux_basis, guess, false, contraction_mode_BLAS, static_load)
-        run_df_rhf(startup_file_path, start_up_basis ,start_up_aux_basis, false, guess, contraction_mode_BLAS, static_load)
-        do_named_run_dfrhf(test_results, iter, DF_RHF_TENOP, input_file_path, basis, aux_basis, guess, false, contraction_mode_TO, static_load)
-        run_rhf(startup_file_path, start_up_basis, guess, static_load)
-        do_named_run_rhf(test_results, iter, RHF_HCORE, input_file_path, basis, guess, static_load)
+        run_df_rhf(startup_file_path, start_up_basis, start_up_aux_basis, false, guess, contraction_mode_BLAS, dynamic_load)
+        do_named_run_dfrhf(test_results, iter, DF_RHF_BLAS, input_file_path, basis, aux_basis, guess, false, contraction_mode_BLAS, dynamic_load)
+       
+        run_rhf(startup_file_path, start_up_basis, guess, dynamic_load)
+        do_named_run_rhf(test_results, iter, RHF_HCORE, input_file_path, basis, guess, dynamic_load)
     end
 
     serialize(results_file_output, test_results)
@@ -91,7 +87,7 @@ input_file_paths = get_file_paths(inputs_dir)
 println(input_file_paths)
 
 JuliaChem.initialize()
-
+found_start_file = false
 for file in input_file_paths
     file_name = split(file, "/")[end]
     file_name = split(file_name, ".")[1]
