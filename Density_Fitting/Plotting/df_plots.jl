@@ -293,14 +293,14 @@ function plot_df_scf_speedups(original_run_key, run_times, run_keys,run_names, f
     plot!(xticks= 1:length(speedups[:,1]))
 
     ytick_rankge = 1:1:2
-    if min_speedup <= 1
+    if max_speedup <= 1
         ytick_rankge = 0.0:max_speedup/10 :max_speedup
-    elseif min_speedup < 10
+    elseif max_speedup < 10
         ytick_rankge = 1:1:max_speedup
     else
-        ytick_rankge = 1:max_speedup÷10:max_speedup
+        y_limit = (div(max_speedup, 10)+1)* 10
+        ytick_rankge = 1:max_speedup÷10:y_limit
     end
-
 
     println("ytick_range: $ytick_rankge")
     plot!(yticks= ytick_rankge)
@@ -352,12 +352,13 @@ function plot_df_iteration_speedups(number_of_basis_functions, run_times, origin
     plot!(xlabel = "Number of Basis Functions")
 
     ytick_rankge = 1:1:2
-    if min_speedup <= 1
+    if max_speedup <= 1
         ytick_rankge = 0.0:max_speedup/10 :max_speedup
-    elseif min_speedup < 10
+    elseif max_speedup < 10
         ytick_rankge = 1:1:max_speedup
     else
-        ytick_rankge = 1:max_speedup÷10:max_speedup
+        y_limit = (div(max_speedup, 10)+1)* 10
+        ytick_rankge = 1:max_speedup÷10:y_limit
     end
     plot!(xrange=(0,x_limit), yrange=(0,max_speedup))
 
