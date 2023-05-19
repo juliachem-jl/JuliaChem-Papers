@@ -199,7 +199,7 @@ function calculate_average_runtime(results, run_name)
     return average_runtime
 end
 
-function calculat_average_iteration(results, run_keys, scf_iteration)
+function calculate_average_iteration(results, run_keys, scf_iteration)
     run_iteration_times = []
     i = 1
     for run_key in run_keys
@@ -381,16 +381,15 @@ function create_run_time_csv(run_times, run_keys, run_names, file_name_prefix)
 end
 
 
-function process_s22_static_results(run_keys, run_names, run_file_names, rhf_run_key, rhf_run_name, df_key, result_file_prefix, number_of_samples)
+function process_s22_static_results(run_keys, run_names, run_file_names, rhf_run_key, rhf_run_name, 
+    df_key, result_file_prefix, number_of_samples,)
     number_of_runs = length(run_keys)
     number_of_files = length(run_file_names)
     
-    original_avg_run_times = zeros(number_of_files)
     avg_run_times = zeros(number_of_files,number_of_runs)
     avg_iteration_one_times = zeros(number_of_files,number_of_runs)
     avg_iteration_two_times = zeros(number_of_files,number_of_runs)
 
-    original_energies = zeros(number_of_files)
     energies = zeros(number_of_files,number_of_runs)
     number_of_basis_functions = zeros(Int64, number_of_files)
     number_of_aux_basis_functions = zeros(Int64, number_of_files)
@@ -398,10 +397,6 @@ function process_s22_static_results(run_keys, run_names, run_file_names, rhf_run
     file_index = 1
     file_results = []
     for path in run_file_names
-
-        if  file_index == 15 || file_index == 7
-            println("doing s22")
-        end
         results =  deserialize(path)
         push!(file_results,results)
         run_times = zeros(number_of_runs, number_of_samples)
@@ -410,18 +405,14 @@ function process_s22_static_results(run_keys, run_names, run_file_names, rhf_run
         number_of_basis_functions[file_index] = basis_count
         number_of_aux_basis_functions[file_index] = aux_basis_count
 
+        avg_iteration_one_times[file_index, :] = calculate_average_iteration(results, run_keys, 1)
+        avg_iteration_two_times[file_index, :] = calculate_average_iteration(results, run_keys, 2)
+
         run_index = 1
-
-        avg_iteration_one_times[file_index, :] = calculat_average_iteration(results, run_keys, 1)
-        avg_iteration_two_times[file_index, :] = calculat_average_iteration(results, run_keys, 2)
-
-
         for run_key in run_keys
             run_times[run_index, :] .= get_runtimes(results, run_key)
-            avg_run_times[file_index,run_index] = calculate_average_runtime(results, run_key)
-            
+            avg_run_times[file_index,run_index] = calculate_average_runtime(results, run_key)            
             energies[file_index,run_index] = get_result_run_energy(results, run_key)
-
             run_index += 1
         end
         file_prefix = "$(result_file_prefix)_$(file_index)" 
@@ -456,14 +447,6 @@ function get_s22_scaling_results(path, s22_numbers, thread_count_runs)
         println("DF Hcore T.O.: ", average_times_DF_Tenop)
     end
 end 
-# get_s22_results("/home/jackson/source/JuliaChem.jl/testoutputs/DF-VS-RHF_S22/df_vs_rhf_s22_memcleanup_2")
-# get_s22_scaling_results("./testoutputs/DF-VS-RHF_S22/df_vs_rhf_thread_scaling" , [8 1 4 6], [2 4 8 16])
-
-# plot_s22_vs_rhf_hcore()
-# plot_s22_tenop_vs_hcore()
-
-# validate_results("/home/jackson/source/JuliaChem.jl/testoutputs/DF-VS-RHF_S22/df_vs_rhf_same_etol_mem_cleanup/")
-# compare_results_for_file("/home/jackson/source/JuliaChem.jl/S22_results_5_after_mem_cleanup.data")
 
 function process_s22_static()
     DF_RHF_BLAS = "DF_RHF_BLAS"

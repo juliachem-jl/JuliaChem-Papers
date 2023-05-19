@@ -1,0 +1,394 @@
+using Serialization
+using StatsPlots 
+using Random
+using Plots.PlotMeasures
+using DataFrames 
+using CSV
+
+DF_RHF_BLAS = "DF_RHF_BLAS"
+DF_RHF_TENOP = "DF_RHF_TENOP"
+DF_RHF_GPU = "DF_RHF_GPU"
+RHF_HCORE = "RHF_HCORE"
+
+function get_result_run_energy(results, run_name)
+    run = results[run_name]
+    first_run_energy :: Float64 = run[1]["Energy"]
+    for run_iteration_key in keys(run)
+        if !isapprox(run[run_iteration_key]["Energy"], first_run_energy)
+            println("ERROR: Energies are not the same for $(run_name)")
+            println("Energy #$(run_iteration_key): $(run[run_iteration_key]["Energy"])")
+            println("First Energy: $(first_run_energy)")
+        end
+    end
+    return first_run_energy
+
+end
+
+function calculate_energy_ΔE(results, run_name1, run_name2)
+
+    run_name1_energy = get_result_run_energy(results, run_name1)
+    run_name2_energy = get_result_run_energy(results, run_name2)
+    return run_name1_energy - run_name2_energy
+end
+
+function validate_results(directory)
+    output_files = readdir(directory)
+    output_file_paths = directory .* output_files
+
+    sort!(output_file_paths)
+
+    for output_file in output_file_paths
+        if !occursin(".data", output_file)
+            continue
+        end
+        println("displaying Results for $(output_file)")
+        compare_results_for_file(output_file)
+    end
+end
+
+function print_run_total_energies(run_name, run)
+    iterations = collect(keys(run))
+    run_energies = []
+    for iteration in iterations
+        push!(run_energies, run[iteration]["Energy"])
+    end
+    println("$(run_name) Energies: $(run_energies)")
+end
+
+function print_run_times(run_name, run)
+    iterations = collect(keys(run))
+    run_times = []
+    for iteration in iterations
+        push!(run_times, run[iteration]["Run_Time"])
+    end
+    println("$(run_name) Times: $(run_times)")
+end
+
+function print_run_iteration_counts(run_name, run)
+    iterations = collect(keys(run))
+    run_iteration_counts = []
+    for iteration in iterations
+        scf_iterations = run[iteration]["Iteration_Times"]
+        push!(run_iteration_counts, length(scf_iterations))
+    end
+    println("$(run_name) Iteration Counts: $(run_iteration_counts)")
+end
+
+function fix_rhf_sad(results)
+
+    bundled_results = results[RHF_SAD]
+    println("$(collect(keys(bundled_results)))")
+end
+
+function compare_runs(results, run_name_1, run_name_2)
+    println()
+    println("-----------------------")
+    ΔE = calculate_energy_ΔE(results, run_name_1, run_name_2)
+    println("ΔE $(run_name_1) vs $(run_name_2): $ΔE")
+
+    speedup = calculate_speedup(results, run_name_1, run_name_2)
+    println("Speedup $(run_name_1) vs $(run_name_2): $speedup")
+
+    run1_average_df_time, run_1_ave_first_iteration_df_time, run_1av_iteration_time =
+     calculate_iteration_times(results, run_name_1)
+
+    println("$(run_name_1) times: ")
+    println("Average First Iteration Time : $(run1_average_df_time)")
+    println("Average DF Iteration Time: $(run_1_ave_first_iteration_df_time)")
+    println("Average RHF Iteration Time: $(run_1av_iteration_time)")
+
+    run2_average_df_time, run_2_ave_first_iteration_df_time, run2_av_iteration_time =
+     calculate_iteration_times(results, run_name_2)
+
+    println("$(run_name_2) times: ")
+    println("Average First Iteration Time : $(run2_average_df_time)")
+    println("Average DF Iteration Time: $(run_2_ave_first_iteration_df_time)")
+    println("Average RHF Iteration Time: $(run2_av_iteration_time)")
+    println("-----------------------")
+    println()
+
+end
+
+function compare_results_for_file(results_data_file_path)
+    results = deserialize(results_data_file_path)
+    all_keys = keys(results)
+    tolerance = .001
+    any_exceed_tolerance = false
+    for key in keys(results)
+        for key2 in all_keys
+            if key != key2
+                ΔE = calculate_energy_ΔE(results, key, key2)
+                if ΔE > tolerance
+                    println("ERROR ΔE for $key and $key2 on file $results_data_file_path > than tolerance $tolerance")
+                    any_exceed_tolerance = true
+                end
+            end
+        end
+    end    
+    if !any_exceed_tolerance 
+        println("all ΔE tolereances met for $results_data_file_path")
+    end
+end
+
+function calculate_iteration_times(results, run_name)
+    run = results[run_name]
+    
+    df_iteration_times = 0.0
+    first_iteration_df_time = 0.0
+    rhf_iteration_time = 0.0
+
+    number_of_first_iterations = 0
+    number_of_iterations = 0
+    number_of_rhf_iterations = 0
+
+    run_iteration_keys = collect(keys(run))
+    density_fitting = false
+    for run_iteration in run_iteration_keys
+        run_iteration = run[run_iteration]
+        df_iterations_start = run_iteration["density_fitting_iteration_range_start"]
+        df_iterations_end = run_iteration["density_fitting_iteration_range_end"]
+        timings = run_iteration["Iteration_Times"]
+        timings_keys = collect(keys(timings))
+        density_fitting = df_iterations_start > 0
+        for scf_iteration_key in timings_keys 
+            iteration_index = tryparse(Int, scf_iteration_key)
+            if isnothing(iteration_index) 
+                continue
+            end
+
+            iteration_time = timings[scf_iteration_key]
+            if density_fitting && iteration_index == df_iterations_start 
+                first_iteration_df_time += iteration_time
+                number_of_first_iterations += 1
+            elseif density_fitting && iteration_index < df_iterations_end
+                df_iteration_times += iteration_time
+                number_of_iterations += 1
+            else 
+                rhf_iteration_time += iteration_time
+                number_of_rhf_iterations += 1
+            end
+        end
+        
+    end   
+
+    average_df_time = density_fitting ? df_iteration_times / number_of_iterations : 0.0
+    av_first_iteration_df_time = density_fitting ? first_iteration_df_time / number_of_first_iterations : 0.0 
+    rhf_average_iteration_time = rhf_iteration_time / number_of_rhf_iterations
+
+    return average_df_time, av_first_iteration_df_time, rhf_average_iteration_time
+end
+
+function calculate_speedup(results, run_name1, run_name2)
+    average_runtime_1 = calculate_average_runtime(results, run_name1)
+    average_runtime_2 = calculate_average_runtime(results, run_name2)
+    speedup = average_runtime_1 / average_runtime_2
+    return speedup
+end
+
+function calculate_average_runtime(results, run_name)
+    run_iteration_keys = collect(keys(results[run_name]))
+    total_run_time = 0.0
+    for iteration in run_iteration_keys
+        total_run_time += results[run_name][iteration]["Run_Time"]
+    end
+    number_of_iterations = length(run_iteration_keys)
+    average_runtime = total_run_time / number_of_iterations
+    return average_runtime
+end
+
+function calculate_average_iteration(results, run_keys, scf_iteration)
+    run_iteration_times = []
+    i = 1
+    for run_key in run_keys
+        iteration_time = 0.0
+        run_iteration_keys = collect(keys(results[run_key]))
+        for iteration_key in run_iteration_keys
+            iteration_time += results[run_key][iteration_key]["Iteration_Times"]["$scf_iteration"]
+        end
+        push!(run_iteration_times, iteration_time / length(run_iteration_keys))
+    end
+    
+    return run_iteration_times
+end
+
+function get_runtimes(results, run_name)
+    iteration_keys = collect(keys(results[run_name]))
+    run_times = []
+    for iteration in iteration_keys
+        push!(run_times, results[run_name][iteration]["Run_Time"])
+    end
+    return run_times
+end
+
+function get_number_of_basis_functions(results, rhf_key, df_key)
+
+    basis_count = results[rhf_key][1]["Basis_Count"]
+    aux_basis_count = results[df_key][1]["Aux_Basis_Count"]
+    return basis_count, aux_basis_count
+end
+
+function plot_s22_vs_rhf_hcore()
+    original_avg_run_times = zeros(22)
+    avg_run_times = zeros(22,3)
+
+    run_names = [DF_RHF_HCORE, DF_GUESS_RHF_HCORE , DF_RHF_HCORE_TENOP]
+    for i in 1:22
+        results =  deserialize("./testoutputs/DF-VS-RHF_S22/df_vs_rhf_same_etol/$i.data")
+        original_avg_run_times[i] = calculate_average_runtime(results, RHF_HCORE)
+        avg_run_times[i,1] = calculate_average_runtime(results, DF_GUESS_RHF_HCORE)
+        avg_run_times[i,2] = calculate_average_runtime(results, DF_RHF_HCORE)
+        avg_run_times[i,3] = calculate_average_runtime(results, DF_RHF_HCORE_TENOP)
+    end
+    plot_s22_speedup_results(original_avg_run_times, RHF_HCORE, avg_run_times, run_names)
+end
+
+function plot_s22_speedup_results(original_run_times, original_run_name, run_times, run_time_names; title="", filename="")
+    
+    speedups = original_run_times ./ run_times
+    number_of_groups = size(run_times)[2]
+    number_of_files = size(run_times)[1]
+    run_time_names_clean = replace.(run_time_names, "_" => " ")
+    original_name_cleaned_up = replace(original_run_name, "_" => " ")
+    groups = repeat(run_time_names_clean, inner=number_of_files)
+    name = repeat(1:22, outer=number_of_groups)
+    if title == ""
+        title = "Speedups vs $(original_name_cleaned_up)"
+    end
+    bar_colors = reshape([:black, :green, :red, :blue, :orange, :purple], (1,6))
+    groupedbar(name, speedups, group = groups, xlabel = "S22 Test", ylabel = "Speedup",
+        title = "Speedups vs $(original_name_cleaned_up)",
+        bar_width = .8,
+        lw = 0, framestyle = :box,  legend = :topleft, color= bar_colors)
+    hline!([1], line=(2, :dash, 1.0, [:black]), label="")
+    plot!(size=(800,600))
+    plot!(xticks= 1:length(speedups[:,1]))
+    plot!(yticks= 1:2:12)
+    plot!(xlim=(0.5,22.5))
+    plot!(margin=20px)
+    savefig("$(filename).png")
+end 
+
+
+function plot_df_algorithm_speedups(original_run_key, run_times, run_keys,run_names, file_name_prefix, plot_title, xlabel)
+    original_index = findfirst(x->x == original_run_key, run_keys)
+    df_avg_run_times = run_times[:, 1:end .!= original_index]
+    df_run_names = run_names[1:end .!= original_index]
+
+    number_of_files = length(run_times[:,1])
+    number_of_groups = size(df_avg_run_times)[2]
+    speedups = run_times[:,original_index] ./ df_avg_run_times
+    max_speedup = max(ceil(Int64, maximum(speedups)), 1)
+    min_speedup = floor(Int64, minimum(speedups))
+    groups = repeat(df_run_names, inner=number_of_files)
+    name = repeat(1:number_of_files, outer=number_of_groups)
+    if plot_title == ""
+        plot_title = "Density Fitting Speedups vs RHF"
+    end
+    bar_colors = reshape([:blue, :gray, :green, :red, :orange, :purple], (1,6))
+    groupedbar(name, speedups, group = groups, xlabel = xlabel, ylabel = "Speedup",
+        title = plot_title,
+        bar_width = .8,
+        lw = 0, framestyle = :box,  legend = :topleft, color= bar_colors)
+    plot!(size=(1000,600))
+    plot!(xticks= 1:length(speedups[:,1]))
+
+
+    ytick_rankge = 1:1:2
+    if min_speedup <= 1
+        ytick_rankge = 0.0:max_speedup/10 :max_speedup
+    elseif min_speedup < 10
+        ytick_rankge = 1:1:max_speedup
+    else
+        ytick_rankge = 1:max_speedup÷10:max_speedup
+    end
+
+
+    println("ytick_range: $ytick_rankge")
+    plot!(yticks= ytick_rankge)
+
+    plot!(margin=30px)
+    savefig("$(file_name_prefix)_DF_Speedup.png")
+
+    data = DataFrame()
+    data[:,"S22"] = 1:length(speedups[:,1])
+    i = 1
+    for name in df_run_names
+        data[:,name] = speedups[:,i]
+        i+= 1
+    end
+    CSV.write("$(file_name_prefix)_DF_Speedup.csv", data)
+
+end
+
+function create_avg_runtime_csv(avg_run_times, run_names, file_name_prefix)
+    data = DataFrame()
+    data[:,"S22"] = 1:length(avg_run_times[:,1])
+    i = 1
+    for name in run_names
+        data[:,name] = avg_run_times[:,i]
+        i+= 1
+    end
+    CSV.write("$(file_name_prefix)_avg.csv", data)
+end
+
+function create_iteration_time_csv(avg_iteration_times, run_names, file_name_prefix, iteration)
+    data = DataFrame()
+    data[:,"S22"] = 1:length(avg_iteration_times[:,1])
+    i = 1
+    for name in run_names
+        data[:,name] = avg_iteration_times[:,i]
+        i+= 1
+    end
+    CSV.write("$(file_name_prefix)_avg_iteration_$(iteration).csv", data)
+end
+
+function create_basis_count_csv(number_of_basis_functions, number_of_aux_basis_functions, file_name_prefix)
+    data = DataFrame()
+    data[:,"S22"] = 1:length(number_of_basis_functions)
+    data[:,"Basis Count"] = number_of_basis_functions
+    data[:,"Aux Basis Count"] = number_of_aux_basis_functions
+    CSV.write("$(file_name_prefix)_basis_func_count.csv", data)
+end
+
+function create_speedup_csv(original_run_key, original_run_name, avg_run_times, run_names, file_name_prefix)
+    original_index = findfirst(x->x == original_run_key, run_keys)
+    original_avg_run_times = avg_run_times[:,original_index]
+
+    data = DataFrame()
+    data[:,"S22"] = 1:length(original_avg_run_times)
+    i = 1
+    for name in run_names
+        data[:, name] = round.(original_avg_run_times ./ avg_run_times[:,i], digits=2)
+        i+= 1
+    end
+    CSV.write("$(file_name_prefix)_speedup.csv", data)
+end
+
+function create_Δ_E_csv(original_run_key, original_run_name, energies, run_keys, run_names, file_name_prefix)
+    original_index = findfirst(x->x == original_run_key, run_keys) 
+    original_energies = energies[:,original_index]
+    data = DataFrame()
+    data[:,"S22"] = 1:length(original_energies)
+    data[:,"$original_run_name Energy"] = original_energies
+    i=1
+    for run_key in run_keys
+        if run_key != original_run_key
+            data[:, "ΔE $(run_names[i])"] = original_energies .- energies[:,i]
+        end        
+        i+=1
+    end
+    CSV.write("$(file_name_prefix)_DeltaE.csv", data)
+end
+
+function create_run_time_csv(run_times, run_keys, run_names, file_name_prefix)
+    data = DataFrame()
+
+    i=1
+    for run_key in run_keys
+        data[:, "$(run_names[i])"] = run_times[i,:]
+        i+=1
+    end
+    CSV.write("$(file_name_prefix)_runtimes.csv", data)
+
+end
+
