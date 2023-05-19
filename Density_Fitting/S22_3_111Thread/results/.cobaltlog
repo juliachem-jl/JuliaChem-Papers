@@ -1,0 +1,50 @@
+Jobid: 673239
+qsub -q skylake_8180 -n 1 -t 05:00:00 -O ./results/ ./run.sh
+Fri May 19 15:10:54 2023 +0000 (UTC) submitted with cwd set to: /home/ac.jhayes/source/JuliaChem.jl/example_inputs/benchmarks/Density_Fitting/S22_3_111Thread
+jobid 673239 submitted from terminal /dev/pts/11
+Fri May 19 15:11:21 2023 +0000 (UTC) 
+Fri May 19 15:11:21 2023 +0000 (UTC) Command: '/usr/bin/ssh' 'skylake07' '/usr/libexec/cobalt/cobalt-launcher.py' '--nf' '/var/tmp/cobalt.673239' '--jobid' '673239' '--cwd' '/home/ac.jhayes/source/JuliaChem.jl/example_inputs/benchmarks/Density_Fitting/S22_3_111Thread' '--env' 'COBALT_JOBID=673239' '/home/ac.jhayes/source/JuliaChem.jl/example_inputs/benchmarks/Density_Fitting/S22_3_111Thread/./run.sh'
+Fri May 19 15:11:21 2023 +0000 (UTC) 
+Fri May 19 15:11:21 2023 +0000 (UTC) Environment:
+Fri May 19 15:11:21 2023 +0000 (UTC) SHELL=/bin/bash
+Fri May 19 15:11:21 2023 +0000 (UTC) COBALT_NODEFILE=/tmp/tmpB2reQQ
+Fri May 19 15:11:21 2023 +0000 (UTC) COBALT_PARTNAME=skylake07
+Fri May 19 15:11:21 2023 +0000 (UTC) COBALT_JOBID=673239
+Fri May 19 15:11:21 2023 +0000 (UTC) COBALT_STARTTIME=1684509064
+Fri May 19 15:11:21 2023 +0000 (UTC) LOGNAME=ac.jhayes
+Fri May 19 15:11:21 2023 +0000 (UTC) USER=ac.jhayes
+Fri May 19 15:11:21 2023 +0000 (UTC) COBALT_ENDTIME=1684527064
+Fri May 19 15:11:21 2023 +0000 (UTC) COBALT_PARTSIZE=1
+Fri May 19 15:11:21 2023 +0000 (UTC) HOME=/home/ac.jhayes
+Fri May 19 15:11:21 2023 +0000 (UTC) COBALT_JOBSIZE=1
+Fri May 19 15:11:21 2023 +0000 (UTC) 
+Fri May 19 15:11:21 2023 +0000 (UTC) Info: stdin received from /dev/null
+Fri May 19 15:11:21 2023 +0000 (UTC) Info: stdout sent to /home/ac.jhayes/source/JuliaChem.jl/example_inputs/benchmarks/Density_Fitting/S22_3_111Thread/./results/.output
+Fri May 19 15:11:21 2023 +0000 (UTC) Info: stderr sent to /home/ac.jhayes/source/JuliaChem.jl/example_inputs/benchmarks/Density_Fitting/S22_3_111Thread/./results/.error
+Fri May 19 15:11:21 2023 +0000 (UTC) 
+Fri May 19 20:11:14 2023 +0000 (UTC) Info: maximum execution time exceeded; initiating job termination
+Jobid: 673256
+qsub -q skylake_8180 -n 1 -t 02:00:00 -O ./results/ ./run.sh
+Fri May 19 20:43:52 2023 +0000 (UTC) submitted with cwd set to: /home/ac.jhayes/source/JuliaChem.jl/example_inputs/benchmarks/Density_Fitting/S22_3_111Thread
+jobid 673256 submitted from terminal /dev/pts/11
+Fri May 19 20:44:10 2023 +0000 (UTC) 
+Fri May 19 20:44:10 2023 +0000 (UTC) Command: '/usr/bin/ssh' 'skylake06' '/usr/libexec/cobalt/cobalt-launcher.py' '--nf' '/var/tmp/cobalt.673256' '--jobid' '673256' '--cwd' '/home/ac.jhayes/source/JuliaChem.jl/example_inputs/benchmarks/Density_Fitting/S22_3_111Thread' '--env' 'COBALT_JOBID=673256' '/home/ac.jhayes/source/JuliaChem.jl/example_inputs/benchmarks/Density_Fitting/S22_3_111Thread/./run.sh'
+Fri May 19 20:44:10 2023 +0000 (UTC) 
+Fri May 19 20:44:10 2023 +0000 (UTC) Environment:
+Fri May 19 20:44:10 2023 +0000 (UTC) SHELL=/bin/bash
+Fri May 19 20:44:10 2023 +0000 (UTC) COBALT_NODEFILE=/tmp/tmpwNheJ9
+Fri May 19 20:44:10 2023 +0000 (UTC) COBALT_PARTNAME=skylake06
+Fri May 19 20:44:10 2023 +0000 (UTC) COBALT_JOBID=673256
+Fri May 19 20:44:10 2023 +0000 (UTC) COBALT_STARTTIME=1684529040
+Fri May 19 20:44:10 2023 +0000 (UTC) LOGNAME=ac.jhayes
+Fri May 19 20:44:10 2023 +0000 (UTC) USER=ac.jhayes
+Fri May 19 20:44:10 2023 +0000 (UTC) COBALT_ENDTIME=1684536240
+Fri May 19 20:44:10 2023 +0000 (UTC) COBALT_PARTSIZE=1
+Fri May 19 20:44:10 2023 +0000 (UTC) HOME=/home/ac.jhayes
+Fri May 19 20:44:10 2023 +0000 (UTC) COBALT_JOBSIZE=1
+Fri May 19 20:44:10 2023 +0000 (UTC) 
+Fri May 19 20:44:10 2023 +0000 (UTC) Info: stdin received from /dev/null
+Fri May 19 20:44:10 2023 +0000 (UTC) Info: stdout sent to /home/ac.jhayes/source/JuliaChem.jl/example_inputs/benchmarks/Density_Fitting/S22_3_111Thread/./results/.output
+Fri May 19 20:44:10 2023 +0000 (UTC) Info: stderr sent to /home/ac.jhayes/source/JuliaChem.jl/example_inputs/benchmarks/Density_Fitting/S22_3_111Thread/./results/.error
+Fri May 19 20:44:10 2023 +0000 (UTC) 
+Fri May 19 21:17:59 2023 +0000 (UTC) Info: task completed normally with an exit code of 0; initiating job cleanup and removal
