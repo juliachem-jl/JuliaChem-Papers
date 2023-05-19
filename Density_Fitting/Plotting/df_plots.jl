@@ -331,16 +331,16 @@ function plot_df_iteration_speedups(number_of_basis_functions, run_times, origin
     if plot_title == ""
         plot_title = "Density Fitting Iteration Speedups vs RHF"
     end
-    plot(gridstyle=:solid,
-        gridlinewidth=1,
-        gridalpha=.5,
-        minorgridstyle=:solid,
-        minorgridalpha=.25,
-        minorgrid=true,
-        minorgridlinewidth=.75,
-        minorticks=4)
-    # plot(title= plot_title)
 
+    plot(grid=true,
+        gridstyle=:solid,
+        gridlinewidth=1.0,
+        gridalpha=0.8,
+        minorgrid=true,
+        minorgridstyle=:dash,
+        minorgridalpha=.5,
+        minorgridlinewidth=.5,
+        minorticks=4)
     plot!(size=(1000,600))
 
     for i in eachindex(df_run_names)
@@ -359,7 +359,7 @@ function plot_df_iteration_speedups(number_of_basis_functions, run_times, origin
     else
         ytick_rankge = 1:max_speedup÷10:max_speedup
     end
-    plot!(xrange=(0,x_limit+1), yrange=(0,max_speedup))
+    plot!(xrange=(0,x_limit), yrange=(0,max_speedup))
 
     println("ytick_range: $ytick_rankge")
     plot!(yticks= ytick_rankge)
@@ -367,6 +367,7 @@ function plot_df_iteration_speedups(number_of_basis_functions, run_times, origin
 
     plot!(margin=30px)
     savefig("$(file_name_prefix)_DF_Speedup.png")
+    Plots.svg("$(file_name_prefix)_DF_Speedup.svg")
 
     data = DataFrame()
     data[:,"S22"] = 1:length(speedups[:,1])
