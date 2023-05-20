@@ -1,0 +1,25 @@
+Jobid: 673615
+qsub -q skylake_8180 -n 1 -t 06:00:00 -O ./results/ ./run.sh
+Sat May 20 12:25:01 2023 +0000 (UTC) submitted with cwd set to: /home/ac.jhayes/source/JuliaChem.jl/example_inputs/benchmarks/Density_Fitting/S22_3_100Thread
+jobid 673615 submitted from terminal /dev/pts/16
+Sat May 20 12:25:19 2023 +0000 (UTC) 
+Sat May 20 12:25:19 2023 +0000 (UTC) Command: '/usr/bin/ssh' 'skylake07' '/usr/libexec/cobalt/cobalt-launcher.py' '--nf' '/var/tmp/cobalt.673615' '--jobid' '673615' '--cwd' '/home/ac.jhayes/source/JuliaChem.jl/example_inputs/benchmarks/Density_Fitting/S22_3_100Thread' '--env' 'COBALT_JOBID=673615' '/home/ac.jhayes/source/JuliaChem.jl/example_inputs/benchmarks/Density_Fitting/S22_3_100Thread/./run.sh'
+Sat May 20 12:25:19 2023 +0000 (UTC) 
+Sat May 20 12:25:19 2023 +0000 (UTC) Environment:
+Sat May 20 12:25:19 2023 +0000 (UTC) SHELL=/bin/bash
+Sat May 20 12:25:19 2023 +0000 (UTC) COBALT_NODEFILE=/tmp/tmpNSmmlv
+Sat May 20 12:25:19 2023 +0000 (UTC) COBALT_PARTNAME=skylake07
+Sat May 20 12:25:19 2023 +0000 (UTC) COBALT_JOBID=673615
+Sat May 20 12:25:19 2023 +0000 (UTC) COBALT_STARTTIME=1684585507
+Sat May 20 12:25:19 2023 +0000 (UTC) LOGNAME=ac.jhayes
+Sat May 20 12:25:19 2023 +0000 (UTC) USER=ac.jhayes
+Sat May 20 12:25:19 2023 +0000 (UTC) COBALT_ENDTIME=1684607107
+Sat May 20 12:25:19 2023 +0000 (UTC) COBALT_PARTSIZE=1
+Sat May 20 12:25:19 2023 +0000 (UTC) HOME=/home/ac.jhayes
+Sat May 20 12:25:19 2023 +0000 (UTC) COBALT_JOBSIZE=1
+Sat May 20 12:25:19 2023 +0000 (UTC) 
+Sat May 20 12:25:19 2023 +0000 (UTC) Info: stdin received from /dev/null
+Sat May 20 12:25:19 2023 +0000 (UTC) Info: stdout sent to /home/ac.jhayes/source/JuliaChem.jl/example_inputs/benchmarks/Density_Fitting/S22_3_100Thread/./results/.output
+Sat May 20 12:25:19 2023 +0000 (UTC) Info: stderr sent to /home/ac.jhayes/source/JuliaChem.jl/example_inputs/benchmarks/Density_Fitting/S22_3_100Thread/./results/.error
+Sat May 20 12:25:19 2023 +0000 (UTC) 
+Sat May 20 16:56:50 2023 +0000 (UTC) Info: task completed normally with an exit code of 0; initiating job cleanup and removal

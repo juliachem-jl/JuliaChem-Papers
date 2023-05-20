@@ -1,0 +1,26 @@
+Jobid: 673616
+qsub -I -t 20 -n 1 -q skylake_8180
+Sat May 20 13:55:41 2023 +0000 (UTC) submitted with cwd set to: /home/ac.jhayes/source/JuliaChem.jl/example_inputs/benchmarks/Density_Fitting/S22_3_100Thread
+jobid 673616 submitted from terminal /dev/pts/16
+Sat May 20 13:55:55 2023 +0000 (UTC) 
+Sat May 20 13:55:55 2023 +0000 (UTC) Command: '/usr/bin/ssh' 'skylake06' '/usr/libexec/cobalt/cobalt-launcher.py' '--nf' '/var/tmp/cobalt.673616' '--jobid' '673616' '--cwd' '/home/ac.jhayes/source/JuliaChem.jl/example_inputs/benchmarks/Density_Fitting/S22_3_100Thread' '--env' 'COBALT_JOBID=673616' '/bin/sleep' '1200'
+Sat May 20 13:55:55 2023 +0000 (UTC) 
+Sat May 20 13:55:55 2023 +0000 (UTC) Environment:
+Sat May 20 13:55:55 2023 +0000 (UTC) SHELL=/bin/bash
+Sat May 20 13:55:55 2023 +0000 (UTC) COBALT_NODEFILE=/tmp/tmpczXKpE
+Sat May 20 13:55:55 2023 +0000 (UTC) COBALT_PARTNAME=skylake06
+Sat May 20 13:55:55 2023 +0000 (UTC) COBALT_JOBID=673616
+Sat May 20 13:55:55 2023 +0000 (UTC) COBALT_STARTTIME=1684590944
+Sat May 20 13:55:55 2023 +0000 (UTC) LOGNAME=ac.jhayes
+Sat May 20 13:55:55 2023 +0000 (UTC) USER=ac.jhayes
+Sat May 20 13:55:55 2023 +0000 (UTC) COBALT_ENDTIME=1684592144
+Sat May 20 13:55:55 2023 +0000 (UTC) COBALT_PARTSIZE=1
+Sat May 20 13:55:55 2023 +0000 (UTC) HOME=/home/ac.jhayes
+Sat May 20 13:55:55 2023 +0000 (UTC) COBALT_JOBSIZE=1
+Sat May 20 13:55:55 2023 +0000 (UTC) 
+Sat May 20 13:55:55 2023 +0000 (UTC) Info: stdin received from /dev/null
+Sat May 20 13:55:55 2023 +0000 (UTC) Info: stdout sent to /home/ac.jhayes/source/JuliaChem.jl/example_inputs/benchmarks/Density_Fitting/S22_3_100Thread/673616.output
+Sat May 20 13:55:55 2023 +0000 (UTC) Info: stderr sent to /home/ac.jhayes/source/JuliaChem.jl/example_inputs/benchmarks/Density_Fitting/S22_3_100Thread/673616.error
+Sat May 20 13:55:55 2023 +0000 (UTC) 
+Sat May 20 14:15:49 2023 +0000 (UTC) Info: maximum execution time exceeded; initiating job termination
+Sat May 20 14:16:00 2023 +0000 (UTC) Info: job is in the process of exiting; user delete request ignored
