@@ -1,0 +1,25 @@
+Jobid: 673259
+qsub -I -t 10 -n 1 -q skylake_8180
+Fri May 19 22:08:52 2023 +0000 (UTC) submitted with cwd set to: /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers
+jobid 673259 submitted from terminal /dev/pts/11
+Fri May 19 22:09:16 2023 +0000 (UTC) 
+Fri May 19 22:09:16 2023 +0000 (UTC) Command: '/usr/bin/ssh' 'skylake07' '/usr/libexec/cobalt/cobalt-launcher.py' '--nf' '/var/tmp/cobalt.673259' '--jobid' '673259' '--cwd' '/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers' '--env' 'COBALT_JOBID=673259' '/bin/sleep' '600'
+Fri May 19 22:09:16 2023 +0000 (UTC) 
+Fri May 19 22:09:16 2023 +0000 (UTC) Environment:
+Fri May 19 22:09:16 2023 +0000 (UTC) SHELL=/bin/bash
+Fri May 19 22:09:16 2023 +0000 (UTC) COBALT_NODEFILE=/tmp/tmpC2Ulec
+Fri May 19 22:09:16 2023 +0000 (UTC) COBALT_PARTNAME=skylake07
+Fri May 19 22:09:16 2023 +0000 (UTC) COBALT_JOBID=673259
+Fri May 19 22:09:16 2023 +0000 (UTC) COBALT_STARTTIME=1684534139
+Fri May 19 22:09:16 2023 +0000 (UTC) LOGNAME=ac.jhayes
+Fri May 19 22:09:16 2023 +0000 (UTC) USER=ac.jhayes
+Fri May 19 22:09:16 2023 +0000 (UTC) COBALT_ENDTIME=1684534739
+Fri May 19 22:09:16 2023 +0000 (UTC) COBALT_PARTSIZE=1
+Fri May 19 22:09:16 2023 +0000 (UTC) HOME=/home/ac.jhayes
+Fri May 19 22:09:16 2023 +0000 (UTC) COBALT_JOBSIZE=1
+Fri May 19 22:09:16 2023 +0000 (UTC) 
+Fri May 19 22:09:16 2023 +0000 (UTC) Info: stdin received from /dev/null
+Fri May 19 22:09:16 2023 +0000 (UTC) Info: stdout sent to /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/673259.output
+Fri May 19 22:09:16 2023 +0000 (UTC) Info: stderr sent to /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/673259.error
+Fri May 19 22:09:16 2023 +0000 (UTC) 
+Fri May 19 22:11:15 2023 +0000 (UTC) Info: user delete requested with signal SIGTERM by user ac.jhayes
