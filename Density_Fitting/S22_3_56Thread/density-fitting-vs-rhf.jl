@@ -1,4 +1,4 @@
-include("../benchmark.jl")
+include("../../benchmark.jl")
 using Serialization
 
 function run_test(input_file_path:: String, results_file_output::String, number_of_samples::Int, basis, aux_basis, startup_file_path)

@@ -282,15 +282,19 @@ function plot_df_scf_speedups(original_run_key, run_times, run_keys,run_names, f
     min_speedup = floor(Int64, minimum(speedups))
     groups = repeat(df_run_names, inner=number_of_files)
     name = repeat(1:number_of_files, outer=number_of_groups)
-    if plot_title == ""
-        plot_title = "Density Fitting Speedups vs RHF"
-    end
+
     bar_colors = reshape([:blue, :gray, :green, :red, :orange, :purple], (1,6))
     groupedbar(name, speedups, group = groups, xlabel = xlabel, ylabel = "Speedup",
         bar_width = .8,
         lw = 0, framestyle = :box,  legend = :topleft, color= bar_colors)
     # plot!(size=(1000,600))
     plot!(xticks= 1:length(speedups[:,1]))
+
+    if plot_title == ""
+        plot_title = "Density Fitting Speedups vs RHF"
+    end
+    plot!(title=plot_title)
+
 
     ytick_rankge = 1:1:2
     if max_speedup <= 1
@@ -328,10 +332,6 @@ function plot_df_iteration_speedups(number_of_basis_functions, run_times, origin
     max_speedup = max(ceil(Int64, maximum(speedups)), 1)
     min_speedup = floor(Int64, minimum(speedups))
 
-    if plot_title == ""
-        plot_title = "Density Fitting Iteration Speedups vs RHF"
-    end
-
     plot(grid=true,
         gridstyle=:solid,
         gridlinewidth=1.0,
@@ -346,6 +346,9 @@ function plot_df_iteration_speedups(number_of_basis_functions, run_times, origin
     for i in eachindex(df_run_names)
         plot!(number_of_basis_functions, speedups[:,i], seriestype=:scatter, label=df_run_names[i])
     end
+
+    plot!(title=plot_title)
+
     max_basis_functions = maximum(number_of_basis_functions)
     x_limit = (div(max_basis_functions, 100)+1)* 100
     plot!(xticks= 0:100:x_limit)
@@ -358,7 +361,7 @@ function plot_df_iteration_speedups(number_of_basis_functions, run_times, origin
         ytick_rankge = 1:1:max_speedup
     else
         y_limit = (div(max_speedup, 10)+1)* 10
-        ytick_rankge = 1:max_speedup÷10:y_limit
+        ytick_rankge = 0:max_speedup÷10:y_limit
     end
     plot!(xrange=(0,x_limit), yrange=(0,max_speedup))
 
@@ -377,10 +380,74 @@ function plot_df_iteration_speedups(number_of_basis_functions, run_times, origin
         data[:,name] = speedups[:,i]
         i+= 1
     end
-    CSV.write("$(file_name_prefix)_DF_Speedup.csv", data)
+    CSV.write("$(file_name_prefix)_vs_Speedup.csv", data)
 
 end
 
+function plot_time_vs_basis_function(number_of_basis_functions, run_times, run_names, file_name_prefix, plot_title)
+
+
+    plot(grid=true,
+        gridstyle=:solid,
+        gridlinewidth=1.0,
+        gridalpha=0.8,
+        minorgrid=true,
+        minorgridstyle=:dash,
+        minorgridalpha=.5,
+        minorgridlinewidth=.5,
+        minorticks=4)
+
+
+        
+
+    plot!(size=(1000,600))
+    
+    if plot_title == ""
+        plot_title = "Density Fitting Speedups vs RHF"
+    end
+    plot!(title=plot_title)
+
+    for i in eachindex(run_names)
+        plot!(number_of_basis_functions, run_times[:,i], seriestype=:scatter, label=run_names[i])
+    end
+    max_basis_functions = maximum(number_of_basis_functions)
+    x_limit = (div(max_basis_functions, 100)+1)* 100
+    plot!(xticks= 0:100:x_limit)
+    plot!(xlabel = "Number of Basis Functions")
+    plot!(legend = :topleft)
+    max_run_time = maximum(run_times)
+    max_run_time += max_run_time * .1
+    ytick_rankge = 1:1:2
+    if max_run_time <= 1
+        ytick_rankge = 0.0:max_run_time/10 :max_run_time
+    elseif max_run_time < 10
+        ytick_rankge = 1:1:max_run_time
+    else
+        y_limit = (div(max_run_time, 10)+1)* 10
+        ytick_rankge = 0:max_run_time÷10:y_limit
+    end
+    plot!(xrange=(0,x_limit), yrange=(0,max_run_time))
+
+    println("ytick_range: $ytick_rankge")
+    plot!(yticks= ytick_rankge)
+    plot!(ylabel= "Time (s)")
+
+    plot!(margin=30px)
+    file_name = "$(file_name_prefix)_vs_basis_count"
+    savefig("$(file_name).png")
+    Plots.svg("$(file_name).svg")
+
+    data = DataFrame()
+    data[:,"S22"] = 1:length(run_times[:,1])
+    data[:,"Basis Count"] = number_of_basis_functions
+    i = 1
+    for name in run_names
+        data[:,name] = run_times[:,i]
+        i+= 1
+    end
+    CSV.write("$(file_name).csv", data)
+
+end
 
 function create_avg_runtime_csv(avg_run_times, run_names, file_name_prefix)
     data = DataFrame()
@@ -455,6 +522,9 @@ function create_run_time_csv(run_times, run_keys, run_names, file_name_prefix)
 end
 
 
+
+
+
 function process_and_plot_results(run_keys, run_names, run_file_paths,
          rhf_run_key, rhf_run_name, df_run_key, result_file_prefix, number_of_samples, scf_speedup_title, test_set_name)
 
@@ -504,5 +574,35 @@ function process_and_plot_results(run_keys, run_names, run_file_paths,
     plot_df_scf_speedups(rhf_run_key, avg_run_times, run_keys,run_names, result_file_prefix, scf_speedup_title, test_set_name)
     plot_df_iteration_speedups(number_of_basis_functions, avg_iteration_one_times, rhf_run_key, run_keys,run_names,"$(result_file_prefix)_iteration1", "$(test_set_name) Density Fitting Speedups vs RHF: Iteration 1")
     plot_df_iteration_speedups(number_of_basis_functions, avg_iteration_two_times, rhf_run_key, run_keys,run_names,"$(result_file_prefix)_iteration2", "$(test_set_name) Density Fitting Speedups vs RHF: Iteration 2")
-    
+    plot_time_vs_basis_function(number_of_basis_functions, avg_run_times, run_names, "$(result_file_prefix)_avg_scf_time", "$(test_set_name) SCF time vs Basis Function Count")
+    plot_time_vs_basis_function(number_of_basis_functions, avg_iteration_one_times, run_names, "$(result_file_prefix)_avg_iteration1_time", "$(test_set_name) Iteration 1 Average Time vs Basis Function Count")
+    plot_time_vs_basis_function(number_of_basis_functions, avg_iteration_two_times, run_names, "$(result_file_prefix)_avg_iteration2_time", "$(test_set_name) Iteration 1 Average Time vs Basis Function Count")
 end 
+
+
+function process_s22_3(path_to_results, result_file_prefix, number_of_samples, threads)
+    
+    DF_RHF_BLAS = "DF_RHF_BLAS"
+    RHF_HCORE = "RHF_HCORE"
+    RHF_run_name = "RHF"
+    
+
+    run_keys = [RHF_HCORE, DF_RHF_BLAS]
+    run_names = [RHF_run_name, "DF BLAS"]
+
+    run_file_names = []
+    validate_results(path_to_results)
+
+    output_files = readdir(path_to_results)
+    output_file_paths = path_to_results .* output_files
+    for data_path in output_file_paths
+        if !contains(data_path, ".data")
+            continue
+        end
+        push!(run_file_names, data_path)
+    end
+
+    process_and_plot_results(run_keys, run_names, run_file_names, RHF_HCORE, RHF_run_name, DF_RHF_BLAS, result_file_prefix, number_of_samples
+    ,"S22_3 Density Fitting Speedups vs RHF: $threads Threads", "S22_3")
+
+end
