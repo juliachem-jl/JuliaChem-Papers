@@ -25,13 +25,13 @@ function run_julia_chem(molecule, driver, model, keywords)
 
 
   #== perform scf calculation ==#
-  @time begin
     start_time = time()
     rhf_energy = JuliaChem.JCRHF.Energy.run(mol, basis, keywords["scf"]; 
       output=0) 
     end_time = time()
     rhf_energy["Timings"].run_time = end_time - start_time
-  end 
+    
+  println("SCF: time $(rhf_energy["Timings"].run_time)")
   keywords["prop"] = Dict()
   keywords["prop"]["mo energies"] = true
   keywords["prop"]["mulliken"] = true
