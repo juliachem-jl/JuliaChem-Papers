@@ -18,11 +18,12 @@ function run_test(input_file_path:: String, results_file_output::String, number_
     start_up_aux_basis = "cc-pVDZ-JKFIT"
 
     for iter in 1:number_of_samples
+        run_df_rhf(startup_file_path, start_up_basis ,start_up_aux_basis, false, guess, contraction_mode_BLAS, load)
+        do_named_run_dfrhf(test_results, iter, DF_RHF_BLAS, input_file_path, basis, aux_basis, guess, false, contraction_mode_BLAS, load)
+
         run_rhf(startup_file_path, start_up_basis, guess, load)
         do_named_run_rhf(test_results, iter, RHF_HCORE, input_file_path, basis, guess, load)
 
-        run_df_rhf(startup_file_path, start_up_basis ,start_up_aux_basis, false, guess, contraction_mode_BLAS, load)
-        do_named_run_dfrhf(test_results, iter, DF_RHF_BLAS, input_file_path, basis, aux_basis, guess, false, contraction_mode_BLAS, load)
     end
 
     serialize(results_file_output, test_results)
@@ -36,8 +37,7 @@ function get_file_paths(inputs_dir)
     return input_file_paths 
 end
 
-function main()
-    water_number = 10
+function main(water_number)
     file_name = "water_$(water_number)"
     file_path = joinpath(@__DIR__, "inputs/$(file_name).json")
     result_path = joinpath(@__DIR__, "results/$(file_name)_results.data")
@@ -49,11 +49,11 @@ function main()
     
     JuliaChem.initialize()
     
-    number_of_samples = 3
+    number_of_samples = 1
 
     run_test(file_path, result_path, number_of_samples, "6-31G", "cc-pVDZ-JKFIT", startup_file_path)
     
     JuliaChem.finalize()
 end
 
-main()
+main(ARGS[1])
