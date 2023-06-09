@@ -42,7 +42,7 @@ function main(water_number)
     
     JuliaChem.initialize()
     
-    number_of_samples = 1
+    number_of_samples = 3
 
     run_test(file_path, result_path, number_of_samples, "6-31G", "cc-pVDZ-JKFIT", startup_file_path)
     
