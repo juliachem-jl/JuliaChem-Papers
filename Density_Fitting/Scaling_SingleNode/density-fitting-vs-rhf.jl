@@ -30,13 +30,6 @@ function run_test(input_file_path:: String, results_file_output::String, number_
 end
 
 
-function get_file_paths(inputs_dir)
-    S22_3_directory = joinpath(@__DIR__, inputs_dir)
-    input_file_paths = readdir(S22_3_directory)
-    input_file_paths .= S22_3_directory .* input_file_paths
-    return input_file_paths 
-end
-
 function main(water_number)
     file_name = "water_$(water_number)"
     file_path = joinpath(@__DIR__, "inputs/$(file_name).json")
