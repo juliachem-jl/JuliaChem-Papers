@@ -9,7 +9,7 @@ function process_s22_static()
     RHF_run_name = "RHF"
 
     run_keys = [RHF_HCORE, RHF_DF_GUESS,  DF_RHF_TENOP, DF_RHF_BLAS, DF_RHF_GPU ]
-    run_names = [RHF_run_name, "DF Guess", "DF Tensor", "DF BLAS", "DF GPU", ]
+    run_names = [RHF_run_name, "DF Guess", "DF Tensor", "DF BLAS", "DF GPU" ]
 
 
     run_file_paths = []

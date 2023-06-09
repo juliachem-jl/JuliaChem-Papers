@@ -2,7 +2,7 @@ using Serialization
 using StatsPlots 
 using Random
 using Plots.PlotMeasures
-using Plots; pythonplot() 
+using Plots; Plots.pythonplot() 
 using DataFrames 
 using CSV
 
@@ -212,6 +212,17 @@ function calculate_average_iteration(results, run_keys, scf_iteration)
     return run_iteration_times
 end
 
+function calculate_scf_iteration_count(results, run_keys)
+    run_iteration_count = []
+    i = 1
+    for run_key in run_keys
+        iteration_count = length(results[run_key][1]["Iteration_Times"])
+        push!(run_iteration_count, iteration_count)
+    end
+    
+    return run_iteration_count
+end
+
 function get_runtimes(results, run_name)
     iteration_keys = collect(keys(results[run_name]))
     run_times = []
@@ -313,7 +324,7 @@ function plot_df_scf_speedups(original_run_key, run_times, run_keys,run_names, f
     savefig("$(file_name_prefix)_DF_Speedup.png")
 
     data = DataFrame()
-    data[:,"S22"] = 1:length(speedups[:,1])
+    data[:,"File Index"] = 1:length(speedups[:,1])
     i = 1
     for name in df_run_names
         data[:,name] = speedups[:,i]
@@ -352,6 +363,8 @@ function plot_df_iteration_speedups(number_of_basis_functions, run_times, origin
     max_basis_functions = maximum(number_of_basis_functions)
     x_limit = (div(max_basis_functions, 100)+1)* 100
     plot!(xticks= 0:100:x_limit)
+    plot!(legend = :topleft)
+
     plot!(xlabel = "Number of Basis Functions")
 
     ytick_rankge = 1:1:2
@@ -374,7 +387,7 @@ function plot_df_iteration_speedups(number_of_basis_functions, run_times, origin
     Plots.svg("$(file_name_prefix)_DF_Speedup.svg")
 
     data = DataFrame()
-    data[:,"S22"] = 1:length(speedups[:,1])
+    data[:,"File Index"] = 1:length(speedups[:,1])
     i = 1
     for name in df_run_names
         data[:,name] = speedups[:,i]
@@ -438,7 +451,7 @@ function plot_time_vs_basis_function(number_of_basis_functions, run_times, run_n
     Plots.svg("$(file_name).svg")
 
     data = DataFrame()
-    data[:,"S22"] = 1:length(run_times[:,1])
+    data[:,"File Index"] = 1:length(run_times[:,1])
     data[:,"Basis Count"] = number_of_basis_functions
     i = 1
     for name in run_names
@@ -451,7 +464,7 @@ end
 
 function create_avg_runtime_csv(avg_run_times, run_names, file_name_prefix)
     data = DataFrame()
-    data[:,"S22"] = 1:length(avg_run_times[:,1])
+    data[:,"File Index"] = 1:length(avg_run_times[:,1])
     i = 1
     for name in run_names
         data[:,name] = avg_run_times[:,i]
@@ -462,7 +475,7 @@ end
 
 function create_iteration_time_csv(avg_iteration_times, run_names, file_name_prefix, iteration)
     data = DataFrame()
-    data[:,"S22"] = 1:length(avg_iteration_times[:,1])
+    data[:,"File Index"] = 1:length(avg_iteration_times[:,1])
     i = 1
     for name in run_names
         data[:,name] = avg_iteration_times[:,i]
@@ -473,7 +486,7 @@ end
 
 function create_basis_count_csv(number_of_basis_functions, number_of_aux_basis_functions, file_name_prefix)
     data = DataFrame()
-    data[:,"S22"] = 1:length(number_of_basis_functions)
+    data[:,"File Index"] = 1:length(number_of_basis_functions)
     data[:,"Basis Count"] = number_of_basis_functions
     data[:,"Aux Basis Count"] = number_of_aux_basis_functions
     CSV.write("$(file_name_prefix)_basis_func_count.csv", data)
@@ -484,7 +497,7 @@ function create_speedup_csv(original_run_key, original_run_name, avg_run_times, 
     original_avg_run_times = avg_run_times[:,original_index]
 
     data = DataFrame()
-    data[:,"S22"] = 1:length(original_avg_run_times)
+    data[:,"File Index"] = 1:length(original_avg_run_times)
     i = 1
     for name in run_names
         data[:, name] = round.(original_avg_run_times ./ avg_run_times[:,i], digits=2)
@@ -497,7 +510,7 @@ function create_Δ_E_csv(original_run_key, original_run_name, energies, run_keys
     original_index = findfirst(x->x == original_run_key, run_keys) 
     original_energies = energies[:,original_index]
     data = DataFrame()
-    data[:,"S22"] = 1:length(original_energies)
+    data[:,"File Index"] = 1:length(original_energies)
     data[:,"$original_run_name Energy"] = original_energies
     i=1
     for run_key in run_keys
@@ -507,6 +520,19 @@ function create_Δ_E_csv(original_run_key, original_run_name, energies, run_keys
         i+=1
     end
     CSV.write("$(file_name_prefix)_DeltaE.csv", data)
+end
+
+function create_iteration_count_csv(scf_iteration_count, run_names, file_name_prefix)
+    data = DataFrame()
+
+    i=1
+    data[:,"File Index"] = 1:size(scf_iteration_count)[1]
+
+    for run_name in run_names
+        data[:, run_name] = scf_iteration_count[:,i]
+        i+=1
+    end
+    CSV.write("$(file_name_prefix)_scf_iteration_count.csv", data)
 end
 
 function create_run_time_csv(run_times, run_keys, run_names, file_name_prefix)
@@ -534,6 +560,7 @@ function process_and_plot_results(run_keys, run_names, run_file_paths,
     avg_run_times = zeros(number_of_files,number_of_runs)
     avg_iteration_one_times = zeros(number_of_files,number_of_runs)
     avg_iteration_two_times = zeros(number_of_files,number_of_runs)
+    scf_iteration_count = zeros(number_of_files,number_of_runs)
 
     energies = zeros(number_of_files,number_of_runs)
     number_of_basis_functions = zeros(Int64, number_of_files)
@@ -553,7 +580,9 @@ function process_and_plot_results(run_keys, run_names, run_file_paths,
                 
         avg_iteration_one_times[file_index, :] = calculate_average_iteration(results, run_keys, 1)
         avg_iteration_two_times[file_index, :] = calculate_average_iteration(results, run_keys, 2)
+        scf_iteration_count[file_index, :] = calculate_scf_iteration_count(results, run_keys)
         
+
         run_index = 1
         for run_key in run_keys
             run_times[run_index, :] .= get_runtimes(results, run_key)
@@ -567,6 +596,7 @@ function process_and_plot_results(run_keys, run_names, run_file_paths,
     end
 
     create_Δ_E_csv(rhf_run_key, rhf_run_name, energies, run_keys, run_names, result_file_prefix)
+    create_iteration_count_csv(scf_iteration_count, run_names, result_file_prefix)
     create_avg_runtime_csv(avg_run_times, run_names, result_file_prefix)
     create_iteration_time_csv(avg_iteration_one_times, run_names, result_file_prefix,1)
     create_iteration_time_csv(avg_iteration_two_times, run_names, result_file_prefix,2)
@@ -576,7 +606,7 @@ function process_and_plot_results(run_keys, run_names, run_file_paths,
     plot_df_iteration_speedups(number_of_basis_functions, avg_iteration_two_times, rhf_run_key, run_keys,run_names,"$(result_file_prefix)_iteration2", "$(test_set_name) Density Fitting Speedups vs RHF: Iteration 2")
     plot_time_vs_basis_function(number_of_basis_functions, avg_run_times, run_names, "$(result_file_prefix)_avg_scf_time", "$(test_set_name) SCF time vs Basis Function Count")
     plot_time_vs_basis_function(number_of_basis_functions, avg_iteration_one_times, run_names, "$(result_file_prefix)_avg_iteration1_time", "$(test_set_name) Iteration 1 Average Time vs Basis Function Count")
-    plot_time_vs_basis_function(number_of_basis_functions, avg_iteration_two_times, run_names, "$(result_file_prefix)_avg_iteration2_time", "$(test_set_name) Iteration 1 Average Time vs Basis Function Count")
+    plot_time_vs_basis_function(number_of_basis_functions, avg_iteration_two_times, run_names, "$(result_file_prefix)_avg_iteration2_time", "$(test_set_name) Iteration 2 Average Time vs Basis Function Count")
 end 
 
 
