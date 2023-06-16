@@ -6,19 +6,8 @@ using MPI
 using Base.Threads
 
 function run_julia_chem(molecule, driver, model, keywords)
-  println("=======================================")
-  comm = MPI.COMM_WORLD
-  if MPI.Comm_rank(comm) == 0
-    println(" ")
-    println("Number of worker processes: ", MPI.Comm_size(comm))
-    println("Number of threads per process: ", Threads.nthreads())
-    println("Number of threads in total: ",
-    MPI.Comm_size(comm)*Threads.nthreads())
-  end
-  println("=======================================")
-
   #== generate basis set ==#
-  mol, basis = JuliaChem.JCBasis.run(molecule, model; output=0)          
+  mol, basis = JuliaChem.JCBasis.run(molecule, model; output=2)          
 
   #== compute molecular inform ation ==#
   JuliaChem.JCMolecule.run(mol)
@@ -28,7 +17,7 @@ function run_julia_chem(molecule, driver, model, keywords)
   @time begin
     start_time = time()
     rhf_energy = JuliaChem.JCRHF.Energy.run(mol, basis, keywords["scf"]; 
-      output=0) 
+      output=2) 
     end_time = time()
     rhf_energy["Timings"].run_time = end_time - start_time
   end 
@@ -39,7 +28,7 @@ function run_julia_chem(molecule, driver, model, keywords)
 
   #== compute molecular properties ==# 
   rhf_properties = JuliaChem.JCRHF.Properties.run(mol, basis, rhf_energy, keywords["prop"],
-    output=0)  
+    output=2)  
   
   return rhf_energy, rhf_properties, basis 
 end
@@ -52,7 +41,7 @@ function run_df_rhf(input_file, basis = "", auxilliary_basis = "", df_is_guess =
   try
     #== read in input file ==#
     molecule, driver, model, keywords = JuliaChem.JCInput.run(input_file;       
-      output=0)       
+      output=2)       
     
     if length(basis) > 0
        model["basis"] = basis
@@ -107,7 +96,7 @@ function run_rhf(input_file, basis = "", guess = "", load="")
   try
     #== read in input file ==#
     molecule, driver, model, keywords = JuliaChem.JCInput.run(input_file;       
-      output=0)   
+      output=2)   
       
     if length(basis) > 0
         model["basis"] = basis
