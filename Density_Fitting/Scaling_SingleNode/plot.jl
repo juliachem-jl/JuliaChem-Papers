@@ -15,7 +15,8 @@ function main()
         println("Aux Basis Count: $(aux_basis_count)")
         println("Density Fitted RHF time: $(results[DF_RHF_BLAS][1]["Run_Time"])")
         println("RHF time: $(results[RHF_HCORE][1]["Run_Time"])")
-
+        molecule = results[DF_RHF_BLAS][1]["Molecule"]
+        println("Molecule #atoms: $(length(molecule["symbols"]))")
     end
 
 end
