@@ -13,14 +13,15 @@ function process_s22_static()
 
 
     run_file_paths = []
-    path_to_results = joinpath(@__DIR__, "./results")
-    for s22_number in 1:3
-        output_file_path = "$path_to_results/summit_results_$(s22_number)_dynamic.data"
+    path_to_results = joinpath(@__DIR__, "./results_new")
+    for s22_number in 1:4
+        output_file_path = "$path_to_results/summit_results_$(s22_number)_dynamic_21_84threads_libint_build.data"
         push!(run_file_paths, output_file_path)
-        compare_results_for_file(output_file_path)
+        # compare_results_for_file(output_file_path)
     end
 
-    result_file_prefix = "S22_42Threads_DYNAMIC_SUMMIT"
+
+    result_file_prefix = "S22_new_libint_build"
     number_of_samples = 3
 
     process_and_plot_results(run_keys, run_names, run_file_paths,

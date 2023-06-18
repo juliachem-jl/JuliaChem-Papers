@@ -13,6 +13,7 @@ RHF_HCORE = "RHF_HCORE"
 
 function get_result_run_energy(results, run_name)
     run = results[run_name]
+
     first_run_energy :: Float64 = run[1]["Energy"]
     for run_iteration_key in keys(run)
         if !isapprox(run[run_iteration_key]["Energy"], first_run_energy)
@@ -570,9 +571,11 @@ function process_and_plot_results(run_keys, run_names, run_file_paths,
     file_results = []
     for path in run_file_paths
         results =  deserialize(path)
+        
         push!(file_results,results)
         run_times = zeros(number_of_runs, number_of_samples)
 
+        
 
         basis_count, aux_basis_count = get_number_of_basis_functions(results, rhf_run_key, df_run_key)
         number_of_basis_functions[file_index] = basis_count
