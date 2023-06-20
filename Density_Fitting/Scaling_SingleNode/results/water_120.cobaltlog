@@ -1,0 +1,50 @@
+Jobid: 681305
+qsub -q skylake_8180 -n 1 -t 06:00:00 -O /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/Scaling_SingleNode/results/water_120 /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/Scaling_SingleNode/run_jlse.sh 56 /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/Scaling_SingleNode/density-fitting-vs-rhf.jl 120
+Wed Jun 14 17:17:07 2023 +0000 (UTC) submitted with cwd set to: /home/ac.jhayes/source/JuliaChem.jl
+jobid 681305 submitted from terminal /dev/pts/46
+Wed Jun 14 17:17:23 2023 +0000 (UTC) 
+Wed Jun 14 17:17:23 2023 +0000 (UTC) Command: '/usr/bin/ssh' 'skylake07' '/usr/libexec/cobalt/cobalt-launcher.py' '--nf' '/var/tmp/cobalt.681305' '--jobid' '681305' '--cwd' '/home/ac.jhayes/source/JuliaChem.jl' '--env' 'COBALT_JOBID=681305' '/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/Scaling_SingleNode/run_jlse.sh' '56' '/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/Scaling_SingleNode/density-fitting-vs-rhf.jl' '120'
+Wed Jun 14 17:17:23 2023 +0000 (UTC) 
+Wed Jun 14 17:17:23 2023 +0000 (UTC) Environment:
+Wed Jun 14 17:17:23 2023 +0000 (UTC) SHELL=/bin/bash
+Wed Jun 14 17:17:23 2023 +0000 (UTC) COBALT_NODEFILE=/tmp/tmpqUgWhi
+Wed Jun 14 17:17:23 2023 +0000 (UTC) COBALT_PARTNAME=skylake07
+Wed Jun 14 17:17:23 2023 +0000 (UTC) COBALT_JOBID=681305
+Wed Jun 14 17:17:23 2023 +0000 (UTC) COBALT_STARTTIME=1686763028
+Wed Jun 14 17:17:23 2023 +0000 (UTC) LOGNAME=ac.jhayes
+Wed Jun 14 17:17:23 2023 +0000 (UTC) USER=ac.jhayes
+Wed Jun 14 17:17:23 2023 +0000 (UTC) COBALT_ENDTIME=1686784628
+Wed Jun 14 17:17:23 2023 +0000 (UTC) COBALT_PARTSIZE=1
+Wed Jun 14 17:17:23 2023 +0000 (UTC) HOME=/home/ac.jhayes
+Wed Jun 14 17:17:23 2023 +0000 (UTC) COBALT_JOBSIZE=1
+Wed Jun 14 17:17:23 2023 +0000 (UTC) 
+Wed Jun 14 17:17:23 2023 +0000 (UTC) Info: stdin received from /dev/null
+Wed Jun 14 17:17:23 2023 +0000 (UTC) Info: stdout sent to /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/Scaling_SingleNode/results/water_120.output
+Wed Jun 14 17:17:23 2023 +0000 (UTC) Info: stderr sent to /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/Scaling_SingleNode/results/water_120.error
+Wed Jun 14 17:17:23 2023 +0000 (UTC) 
+Wed Jun 14 19:16:41 2023 +0000 (UTC) Info: user delete requested with signal SIGTERM by user ac.jhayes
+Jobid: 681336
+qsub -q skylake_8180 -n 1 -t 06:00:00 -O /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/Scaling_SingleNode/results/water_120 /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/Scaling_SingleNode/run_jlse.sh 56 /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/Scaling_SingleNode/density-fitting-vs-rhf.jl 120
+Wed Jun 14 19:26:13 2023 +0000 (UTC) submitted with cwd set to: /home/ac.jhayes/source/JuliaChem.jl
+jobid 681336 submitted from terminal /dev/pts/46
+Wed Jun 14 19:26:25 2023 +0000 (UTC) 
+Wed Jun 14 19:26:25 2023 +0000 (UTC) Command: '/usr/bin/ssh' 'skylake06' '/usr/libexec/cobalt/cobalt-launcher.py' '--nf' '/var/tmp/cobalt.681336' '--jobid' '681336' '--cwd' '/home/ac.jhayes/source/JuliaChem.jl' '--env' 'COBALT_JOBID=681336' '/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/Scaling_SingleNode/run_jlse.sh' '56' '/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/Scaling_SingleNode/density-fitting-vs-rhf.jl' '120'
+Wed Jun 14 19:26:25 2023 +0000 (UTC) 
+Wed Jun 14 19:26:25 2023 +0000 (UTC) Environment:
+Wed Jun 14 19:26:25 2023 +0000 (UTC) SHELL=/bin/bash
+Wed Jun 14 19:26:25 2023 +0000 (UTC) COBALT_NODEFILE=/tmp/tmpvoBdHe
+Wed Jun 14 19:26:25 2023 +0000 (UTC) COBALT_PARTNAME=skylake06
+Wed Jun 14 19:26:25 2023 +0000 (UTC) COBALT_JOBID=681336
+Wed Jun 14 19:26:25 2023 +0000 (UTC) COBALT_STARTTIME=1686770774
+Wed Jun 14 19:26:25 2023 +0000 (UTC) LOGNAME=ac.jhayes
+Wed Jun 14 19:26:25 2023 +0000 (UTC) USER=ac.jhayes
+Wed Jun 14 19:26:25 2023 +0000 (UTC) COBALT_ENDTIME=1686792374
+Wed Jun 14 19:26:25 2023 +0000 (UTC) COBALT_PARTSIZE=1
+Wed Jun 14 19:26:25 2023 +0000 (UTC) HOME=/home/ac.jhayes
+Wed Jun 14 19:26:25 2023 +0000 (UTC) COBALT_JOBSIZE=1
+Wed Jun 14 19:26:25 2023 +0000 (UTC) 
+Wed Jun 14 19:26:25 2023 +0000 (UTC) Info: stdin received from /dev/null
+Wed Jun 14 19:26:25 2023 +0000 (UTC) Info: stdout sent to /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/Scaling_SingleNode/results/water_120.output
+Wed Jun 14 19:26:25 2023 +0000 (UTC) Info: stderr sent to /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/Scaling_SingleNode/results/water_120.error
+Wed Jun 14 19:26:25 2023 +0000 (UTC) 
+Wed Jun 14 22:25:14 2023 +0000 (UTC) Info: task completed normally with an exit code of 0; initiating job cleanup and removal
