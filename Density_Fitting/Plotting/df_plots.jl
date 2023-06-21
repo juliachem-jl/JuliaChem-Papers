@@ -181,11 +181,49 @@ function calculate_iteration_times(results, run_name)
 end
 
 function calculate_speedup(results, run_name1, run_name2)
-    average_runtime_1 = calculate_average_runtime(results, run_name1)
-    average_runtime_2 = calculate_average_runtime(results, run_name2)
+    min_iterations_in_run1 = find_min_scf_convergence_iteration(results, run_name1)
+    min_iterations_in_run2 = find_min_scf_convergence_iteration(results, run_name2)
+    min_iterations_in_runs = min(min_iterations_in_run1,min_iterations_in_run2)
+
+    average_runtime_1 = calculate_average_runtime_for_comparison(results, run_name1, min_iterations_in_runs)
+    average_runtime_2 = calculate_average_runtime_for_comparison(results, run_name2, min_iterations_in_runs)
     speedup = average_runtime_1 / average_runtime_2
-    return speedup
+    return speedup, average_runtime_1, average_runtime_2
 end
+
+function find_min_scf_convergence_iteration(results, run_name)
+    min_iterations = 10000
+    for iteration in keys(results[run_name])
+        number_of_iterations = length(results[run_name][iteration]["Iteration_Times"]) - 1 #-1 to account for the first iteration which is HCORE or SAD guess
+        if number_of_iterations < min_iterations
+            min_iterations = number_of_iterations
+        end
+    end
+    return min_iterations
+end
+
+function calculate_average_runtime_for_comparison(results, run_name, number_of_iterations)
+    run_iteration_keys = collect(keys(results[run_name]))
+    total_run_time = 0.0
+    iterations_in_average = 0
+    for run_iteration in run_iteration_keys
+        guess = results[run_name][run_iteration]["Keywords"]["scf"]["guess"]
+        if guess == "df"
+            guess = "hcore"
+        end
+        scf_iteration = 1
+        total_scf_iterations = length(results[run_name][run_iteration]["Iteration_Times"])
+        total_run_time += results[run_name][run_iteration]["Iteration_Times"]["$guess"] # the guess belongs in the first iteration time
+        while scf_iteration <= number_of_iterations && scf_iteration <= total_scf_iterations
+            total_run_time += results[run_name][run_iteration]["Iteration_Times"]["$scf_iteration"]
+            scf_iteration += 1
+            iterations_in_average += 1
+        end
+    end
+    average_runtime = total_run_time / iterations_in_average
+    return average_runtime
+end
+
 
 function calculate_average_runtime(results, run_name)
     run_iteration_keys = collect(keys(results[run_name]))
@@ -214,13 +252,12 @@ function calculate_average_iteration(results, run_keys, scf_iteration)
 end
 
 function calculate_scf_iteration_count(results, run_keys, number_of_samples)
-    run_iteration_count = zeros(Int64, number_of_samples, length(run_keys))
+    run_iteration_count = zeros(Int64, length(run_keys), number_of_samples)
     i = 1
     for run_key in run_keys
         for j in 1:number_of_samples
-            iteration_count = length(results[run_key][i]["Iteration_Times"])
+            iteration_count = length(results[run_key][j]["Iteration_Times"])
             run_iteration_count[i, j] = iteration_count
-            j += 1
         end
         i += 1
     end    
@@ -285,25 +322,25 @@ function plot_s22_speedup_results(original_run_times, original_run_name, run_tim
 end 
 
 
-function plot_df_scf_speedups(original_run_key, run_times, run_keys,run_names, file_name_prefix, plot_title, xlabel)
-    original_index = findfirst(x->x == original_run_key, run_keys)
-    df_avg_run_times = run_times[:, 1:end .!= original_index]
-    df_run_names = run_names[1:end .!= original_index]
+function plot_df_scf_speedups(speedups, original_run_key, run_keys, run_names, file_name_prefix, plot_title, xlabel)
+    
+    size_of_speedups_array = size(speedups)
 
-    number_of_files = length(run_times[:,1])
-    number_of_groups = size(df_avg_run_times)[2]
-    speedups = run_times[:,original_index] ./ df_avg_run_times
+    number_of_files = size_of_speedups_array[1]
+    number_of_groups = size_of_speedups_array[2]
+    
     max_speedup = max(ceil(Int64, maximum(speedups)), 1)
     min_speedup = floor(Int64, minimum(speedups))
-    groups = repeat(df_run_names, inner=number_of_files)
-    name = repeat(1:number_of_files, outer=number_of_groups)
+
+    groups = repeat(run_names, inner=number_of_files)
+    grouped_name = repeat(1:number_of_files, outer=number_of_groups)
 
     bar_colors = reshape([:blue, :gray, :green, :red, :orange, :purple], (1,6))
-    groupedbar(name, speedups, group = groups, xlabel = xlabel, ylabel = "Speedup",
+    groupedbar(grouped_name, speedups, group = groups, xlabel = xlabel, ylabel = "Speedup",
         bar_width = .8,
         lw = 0, framestyle = :box,  legend = :topleft, color= bar_colors)
     # plot!(size=(1000,600))
-    plot!(xticks= 1:length(speedups[:,1]))
+    plot!(xticks= 1:number_of_files)
 
     if plot_title == ""
         plot_title = "Density Fitting Speedups vs RHF"
@@ -328,9 +365,9 @@ function plot_df_scf_speedups(original_run_key, run_times, run_keys,run_names, f
     savefig("$(file_name_prefix)_DF_Speedup.png")
 
     data = DataFrame()
-    data[:,"File Index"] = 1:length(speedups[:,1])
+    data[:,"File Index"] = 1:1:number_of_files
     i = 1
-    for name in df_run_names
+    for name in run_names
         data[:,name] = speedups[:,i]
         i+= 1
     end
@@ -559,28 +596,30 @@ end
 function process_and_plot_results(run_keys, run_names, run_file_paths,
          rhf_run_key, rhf_run_name, df_run_key, result_file_prefix, number_of_samples, scf_speedup_title, test_set_name)
 
-    number_of_runs = length(run_keys)
+    number_of_run_types = length(run_keys)
     number_of_files = length(run_file_paths)
 
-    avg_run_times = zeros(number_of_files,number_of_runs)
-    avg_iteration_one_times = zeros(number_of_files,number_of_runs)
-    avg_iteration_two_times = zeros(number_of_files,number_of_runs)
-    scf_iteration_count = zeros(number_of_files,number_of_runs, number_of_samples)
+    avg_run_times = zeros(number_of_files,number_of_run_types)
+    avg_iteration_one_times = zeros(number_of_files,number_of_run_types)
+    avg_iteration_two_times = zeros(number_of_files,number_of_run_types)
+    scf_iteration_count = zeros(number_of_files,number_of_run_types, number_of_samples)
 
-    energies = zeros(number_of_files,number_of_runs)
+    energies = zeros(number_of_files,number_of_run_types)
     number_of_basis_functions = zeros(Int64, number_of_files)
     number_of_aux_basis_functions = zeros(Int64, number_of_files)
+    
+    speedups = zeros(number_of_files, number_of_run_types)
+    speedup_iteration_average_runtimes = zeros(number_of_files, number_of_run_types, 2) ## the averate iteration runtimes that went in to the speedup calculation
+
+
+    run_keys_without_rhf = run_keys[1:end .!= findfirst(x->x == rhf_run_key, run_keys)]
 
     file_index = 1
     file_results = []
     for path in run_file_paths
-        if file_index == 15
-            println("15")
-        end
-        results =  deserialize(path)
-        
+        results =  deserialize(path)        
         push!(file_results,results)
-        run_times = zeros(number_of_runs, number_of_samples)
+        run_times = zeros(number_of_run_types, number_of_samples)
 
         basis_count, aux_basis_count = get_number_of_basis_functions(results, rhf_run_key, df_run_key)
         number_of_basis_functions[file_index] = basis_count
@@ -589,13 +628,21 @@ function process_and_plot_results(run_keys, run_names, run_file_paths,
         avg_iteration_one_times[file_index, :] = calculate_average_iteration(results, run_keys, 1)
         avg_iteration_two_times[file_index, :] = calculate_average_iteration(results, run_keys, 2)
         scf_iteration_count[file_index, :,:] = calculate_scf_iteration_count(results, run_keys, number_of_samples)
-
+ 
         run_index = 1
         for run_key in run_keys
             run_times[run_index, :] .= get_runtimes(results, run_key)
             avg_run_times[file_index,run_index] = calculate_average_runtime(results, run_key)            
             energies[file_index,run_index] = get_result_run_energy(results, run_key)
             run_index += 1
+        end
+        speedup_comarison_index = 1
+        for run_key in run_keys_without_rhf
+            speedup, rhf_avg_iteration_runtime, comparison_avg_iteration_runtime = calculate_speedup(results, rhf_run_key, run_key)
+            speedup_iteration_average_runtimes[file_index, speedup_comarison_index, 1] = rhf_avg_iteration_runtime
+            speedup_iteration_average_runtimes[file_index, speedup_comarison_index, 2] = comparison_avg_iteration_runtime
+            speedups[file_index, speedup_comarison_index] = speedup
+            speedup_comarison_index += 1
         end
         file_prefix = "$(result_file_prefix)_$(file_index)" 
         create_run_time_csv(run_times, run_keys, run_names, file_prefix)
@@ -605,15 +652,18 @@ function process_and_plot_results(run_keys, run_names, run_file_paths,
     create_Δ_E_csv(rhf_run_key, rhf_run_name, energies, run_keys, run_names, result_file_prefix)
     create_iteration_count_csv(scf_iteration_count, run_names, result_file_prefix)
     create_avg_runtime_csv(avg_run_times, run_names, result_file_prefix)
-    create_iteration_time_csv(avg_iteration_one_times, run_names, result_file_prefix,1)
-    create_iteration_time_csv(avg_iteration_two_times, run_names, result_file_prefix,2)
-    create_basis_count_csv(number_of_basis_functions, number_of_aux_basis_functions, result_file_prefix)
-    plot_df_scf_speedups(rhf_run_key, avg_run_times, run_keys,run_names, result_file_prefix, scf_speedup_title, test_set_name)
+    # create_iteration_time_csv(avg_iteration_one_times, run_names, result_file_prefix,1)
+    # create_iteration_time_csv(avg_iteration_two_times, run_names, result_file_prefix,2)
     plot_df_iteration_speedups(number_of_basis_functions, avg_iteration_one_times, rhf_run_key, run_keys,run_names,"$(result_file_prefix)_iteration1", "$(test_set_name) Density Fitting Speedups vs RHF: Iteration 1")
     plot_df_iteration_speedups(number_of_basis_functions, avg_iteration_two_times, rhf_run_key, run_keys,run_names,"$(result_file_prefix)_iteration2", "$(test_set_name) Density Fitting Speedups vs RHF: Iteration 2")
-    plot_time_vs_basis_function(number_of_basis_functions, avg_run_times, run_names, "$(result_file_prefix)_avg_scf_time", "$(test_set_name) SCF time vs Basis Function Count")
-    plot_time_vs_basis_function(number_of_basis_functions, avg_iteration_one_times, run_names, "$(result_file_prefix)_avg_iteration1_time", "$(test_set_name) Iteration 1 Average Time vs Basis Function Count")
-    plot_time_vs_basis_function(number_of_basis_functions, avg_iteration_two_times, run_names, "$(result_file_prefix)_avg_iteration2_time", "$(test_set_name) Iteration 2 Average Time vs Basis Function Count")
+
+    create_basis_count_csv(number_of_basis_functions, number_of_aux_basis_functions, result_file_prefix)
+   
+    plot_df_scf_speedups(speedups, rhf_run_key, run_keys, run_keys_without_rhf, result_file_prefix, scf_speedup_title, test_set_name)
+    plot_avg_iter_vs_basis_function()
+    # plot_time_vs_basis_function(number_of_basis_functions, avg_run_times, run_names, "$(result_file_prefix)_avg_scf_time", "$(test_set_name) Iteration Time vs Basis Function Count")
+    # plot_time_vs_basis_function(number_of_basis_functions, avg_iteration_one_times, run_names, "$(result_file_prefix)_avg_iteration1_time", "$(test_set_name) Iteration 1 Average Time vs Basis Function Count")
+    # plot_time_vs_basis_function(number_of_basis_functions, avg_iteration_two_times, run_names, "$(result_file_prefix)_avg_iteration2_time", "$(test_set_name) Iteration 2 Average Time vs Basis Function Count")
 end 
 
 
