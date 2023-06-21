@@ -180,13 +180,13 @@ function calculate_iteration_times(results, run_name)
     return average_df_time, av_first_iteration_df_time, rhf_average_iteration_time
 end
 
-function calculate_speedup(results, run_name1, run_name2)
-    min_iterations_in_run1 = find_min_scf_convergence_iteration(results, run_name1)
-    min_iterations_in_run2 = find_min_scf_convergence_iteration(results, run_name2)
+function calculate_speedup(results, run_key1, run_key2)
+    min_iterations_in_run1 = find_min_scf_convergence_iteration(results, run_key1)
+    min_iterations_in_run2 = find_min_scf_convergence_iteration(results, run_key2)
     min_iterations_in_runs = min(min_iterations_in_run1,min_iterations_in_run2)
 
-    average_runtime_1 = calculate_average_runtime_for_comparison(results, run_name1, min_iterations_in_runs)
-    average_runtime_2 = calculate_average_runtime_for_comparison(results, run_name2, min_iterations_in_runs)
+    average_runtime_1 = calculate_average_runtime_for_comparison(results, run_key1, min_iterations_in_runs)
+    average_runtime_2 = calculate_average_runtime_for_comparison(results, run_key2, min_iterations_in_runs)
     speedup = average_runtime_1 / average_runtime_2
     return speedup, average_runtime_1, average_runtime_2
 end
@@ -212,7 +212,7 @@ function calculate_average_runtime_for_comparison(results, run_name, number_of_i
             guess = "hcore"
         end
         scf_iteration = 1
-        total_scf_iterations = length(results[run_name][run_iteration]["Iteration_Times"])
+        total_scf_iterations = length(results[run_name][run_iteration]["Iteration_Times"]) - 1 
         total_run_time += results[run_name][run_iteration]["Iteration_Times"]["$guess"] # the guess belongs in the first iteration time
         while scf_iteration <= number_of_iterations && scf_iteration <= total_scf_iterations
             total_run_time += results[run_name][run_iteration]["Iteration_Times"]["$scf_iteration"]
@@ -503,7 +503,8 @@ function plot_time_vs_basis_function(number_of_basis_functions, run_times, run_n
 
 end
 
-function create_avg_runtime_csv(avg_run_times, run_names, file_name_prefix)
+
+function get_data_frame_for_avg_run_time(avg_run_times, run_names)
     data = DataFrame()
     data[:,"File Index"] = 1:length(avg_run_times[:,1])
     i = 1
@@ -511,17 +512,20 @@ function create_avg_runtime_csv(avg_run_times, run_names, file_name_prefix)
         data[:,name] = avg_run_times[:,i]
         i+= 1
     end
+    return data
+end
+
+function create_avg_runtime_csv(avg_run_times, run_names, file_name_prefix)
+    data = get_data_frame_for_avg_run_time(avg_run_times, run_names)
     CSV.write("$(file_name_prefix)_avg.csv", data)
+end
+function create_avg_iteration_csv(avg_run_times, run_names, file_name_prefix)
+    data = get_data_frame_for_avg_run_time(avg_run_times, run_names)
+    CSV.write("$(file_name_prefix)_avg_iteration_time.csv", data)
 end
 
 function create_iteration_time_csv(avg_iteration_times, run_names, file_name_prefix, iteration)
-    data = DataFrame()
-    data[:,"File Index"] = 1:length(avg_iteration_times[:,1])
-    i = 1
-    for name in run_names
-        data[:,name] = avg_iteration_times[:,i]
-        i+= 1
-    end
+    data = get_data_frame_for_avg_run_time(avg_iteration_times, run_names)
     CSV.write("$(file_name_prefix)_avg_iteration_$(iteration).csv", data)
 end
 
@@ -600,6 +604,7 @@ function process_and_plot_results(run_keys, run_names, run_file_paths,
     number_of_files = length(run_file_paths)
 
     avg_run_times = zeros(number_of_files,number_of_run_types)
+    avg_iteration_time = zeros(number_of_files, number_of_run_types) #average of all iterations
     avg_iteration_one_times = zeros(number_of_files,number_of_run_types)
     avg_iteration_two_times = zeros(number_of_files,number_of_run_types)
     scf_iteration_count = zeros(number_of_files,number_of_run_types, number_of_samples)
@@ -634,6 +639,7 @@ function process_and_plot_results(run_keys, run_names, run_file_paths,
             run_times[run_index, :] .= get_runtimes(results, run_key)
             avg_run_times[file_index,run_index] = calculate_average_runtime(results, run_key)            
             energies[file_index,run_index] = get_result_run_energy(results, run_key)
+            avg_iteration_time[file_index, run_index] = calculate_average_runtime_for_comparison(results, run_key, 10000) #avg iteration time for all iterations
             run_index += 1
         end
         speedup_comarison_index = 1
@@ -652,6 +658,7 @@ function process_and_plot_results(run_keys, run_names, run_file_paths,
     create_Δ_E_csv(rhf_run_key, rhf_run_name, energies, run_keys, run_names, result_file_prefix)
     create_iteration_count_csv(scf_iteration_count, run_names, result_file_prefix)
     create_avg_runtime_csv(avg_run_times, run_names, result_file_prefix)
+    create_avg_iteration_csv(avg_iteration_time, run_names, result_file_prefix)
     # create_iteration_time_csv(avg_iteration_one_times, run_names, result_file_prefix,1)
     # create_iteration_time_csv(avg_iteration_two_times, run_names, result_file_prefix,2)
     plot_df_iteration_speedups(number_of_basis_functions, avg_iteration_one_times, rhf_run_key, run_keys,run_names,"$(result_file_prefix)_iteration1", "$(test_set_name) Density Fitting Speedups vs RHF: Iteration 1")
@@ -660,7 +667,6 @@ function process_and_plot_results(run_keys, run_names, run_file_paths,
     create_basis_count_csv(number_of_basis_functions, number_of_aux_basis_functions, result_file_prefix)
    
     plot_df_scf_speedups(speedups, rhf_run_key, run_keys, run_keys_without_rhf, result_file_prefix, scf_speedup_title, test_set_name)
-    plot_avg_iter_vs_basis_function()
     # plot_time_vs_basis_function(number_of_basis_functions, avg_run_times, run_names, "$(result_file_prefix)_avg_scf_time", "$(test_set_name) Iteration Time vs Basis Function Count")
     # plot_time_vs_basis_function(number_of_basis_functions, avg_iteration_one_times, run_names, "$(result_file_prefix)_avg_iteration1_time", "$(test_set_name) Iteration 1 Average Time vs Basis Function Count")
     # plot_time_vs_basis_function(number_of_basis_functions, avg_iteration_two_times, run_names, "$(result_file_prefix)_avg_iteration2_time", "$(test_set_name) Iteration 2 Average Time vs Basis Function Count")
