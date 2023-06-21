@@ -75,7 +75,7 @@ function main()
 
     JuliaChem.initialize()
 
-    for s22_number in 5:5
+    for s22_number in 1:5
         output_file_path = joinpath(@__DIR__, "results/S22_1NODE_38threads_results_$(s22_number)_compare_static_dynamic.data")
         run_files(inputs_dir, s22_number, output_file_path, number_of_samples)
     end
