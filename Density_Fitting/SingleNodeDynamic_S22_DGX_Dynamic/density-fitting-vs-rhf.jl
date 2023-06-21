@@ -41,7 +41,7 @@ function run_test(input_file_path:: String, results_file_output::String, number_
     dynamic_load = "dynamic"
     start_up_basis = "6-31G"
     start_up_aux_basis = "cc-pVTZ-JKFIT"
-    small_compile_run_input_file = "../../../density_fitting/start_up.json"
+    small_compile_run_input_file = joinpath(@__DIR__, "../density_fitting/start_up.json")
     
     
     for iter in 1:number_of_samples
