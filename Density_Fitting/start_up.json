@@ -18,14 +18,14 @@
     "scf":{
       "scf_type":"df",
       "guess":"hcore", 
-      "load":"dynamic",
+      "load":"static",
       "contraction_mode":"default",
-      "dele":1E-1,
-      "rmsd":1E-1,
-      "df_dele":1E-1,
-      "df_rmsd":1E-1,
-      "niter":20,
-      "df_niter":20
+      "dele":1,
+      "rmsd":1,
+      "df_dele":1,
+      "df_rmsd":1,
+      "niter":40,
+      "df_niter":40
     },
     "prop":{
       "mo energies":true,

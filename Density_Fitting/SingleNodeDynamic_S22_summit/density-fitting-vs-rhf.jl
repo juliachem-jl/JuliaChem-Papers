@@ -74,43 +74,8 @@ function run_test(input_file_path:: String, results_file_output::String, number_
     serialize(results_file_output, test_results)
 end
 
-function do_named_run_rhf(test_results, iter, name, input_file_path, basis,  guess, load)
-    println("Running $name test: $iter")
-    results = run_rhf(input_file_path, basis, guess, load)
-    collect_run_results(test_results, name, results, iter)
-    flush(stdout)
 
-end
 
-function do_named_run_dfrhf(test_results, iter, name, input_file_path, basis, aux_basis ,guess, df_is_guess, contraction_mode, load)
-    println("Running $name test: $iter")
-    results = run_df_rhf(input_file_path, basis, aux_basis, df_is_guess, guess, contraction_mode, load)
-    collect_run_results(test_results, name, results, iter)
-    flush(stdout)
-end
-
-function collect_run_results(results, run_name, rhf_results, iter)
-    results_dict = Dict()
-    results_dict["Keywords"] = rhf_results.Keywords
-    results_dict["Molecule"] = rhf_results.Molecule
-    results_dict["Model"] = rhf_results.Model
-    results_dict["Energy"] = rhf_results.Energy["Energy"]
-    results_dict["Iteration_Times"] = rhf_results.Energy["Timings"].iteration_times
-    results_dict["Run_Time"] = rhf_results.Energy["Timings"].run_time
-    results_dict["density_fitting_iteration_range_start"] = rhf_results.Energy["Timings"].density_fitting_iteration_range[1]
-    results_dict["density_fitting_iteration_range_end"] = rhf_results.Energy["Timings"].density_fitting_iteration_range[end]
-    results_dict["Properties"] = rhf_results.Properties
-
-    if typeof(rhf_results.Basis) == JuliaChem.JCBasis.CalculationBasisSets
-        results_dict["Basis_Count"] =  rhf_results.Basis.primary.norb
-        results_dict["Aux_Basis_Count"] = rhf_results.Basis.auxillary.norb
-    else
-        results_dict["Basis_Count"] = rhf_results.Basis.norb
-    end
-    results[run_name][iter] = results_dict
-   
-    
-end
 function run_df_vs_rhf_test()
     println("running density fitting vs rhf")
     number_of_samples = 2

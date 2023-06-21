@@ -1,4 +1,4 @@
-include("./benchmark.jl")
+include("../benchmark.jl")
 using Serialization
 using JuliaChem
 
@@ -13,7 +13,7 @@ function run_test(input_file_path:: String, results_file_output::String, number_
 
     guess = "hcore"
     contraction_mode_BLAS = "BLAS"
-    load = "dynamic"
+    load = "static"
     start_up_basis = "6-31G"
     start_up_aux_basis = "cc-pVDZ-JKFIT"
 
@@ -34,8 +34,8 @@ function main(water_number)
     file_name = "water_$(water_number)"
     file_path = joinpath(@__DIR__, "inputs/$(file_name).json")
     result_path = joinpath(@__DIR__, "results/$(file_name)_results.data")
-    startup_file_path = "./start_up.json"
-    startup_df_file_path = "./start_up_df.json"
+    startup_file_path = joinpath(@__DIR__,"../start_up.json")
+    startup_df_file_path = joinpath(@__DIR__,"../start_up_df.json")
     
     startup_file_path = joinpath(@__DIR__, startup_file_path)
     startup_df_file_path = joinpath(@__DIR__, startup_df_file_path)
