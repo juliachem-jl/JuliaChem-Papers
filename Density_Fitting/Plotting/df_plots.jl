@@ -213,14 +213,17 @@ function calculate_average_iteration(results, run_keys, scf_iteration)
     return run_iteration_times
 end
 
-function calculate_scf_iteration_count(results, run_keys)
-    run_iteration_count = []
+function calculate_scf_iteration_count(results, run_keys, number_of_samples)
+    run_iteration_count = zeros(Int64, number_of_samples, length(run_keys))
     i = 1
     for run_key in run_keys
-        iteration_count = length(results[run_key][1]["Iteration_Times"])
-        push!(run_iteration_count, iteration_count)
-    end
-    
+        for j in 1:number_of_samples
+            iteration_count = length(results[run_key][i]["Iteration_Times"])
+            run_iteration_count[i, j] = iteration_count
+            j += 1
+        end
+        i += 1
+    end    
     return run_iteration_count
 end
 
@@ -525,15 +528,16 @@ end
 
 function create_iteration_count_csv(scf_iteration_count, run_names, file_name_prefix)
     data = DataFrame()
-
-    i=1
-    data[:,"File Index"] = 1:size(scf_iteration_count)[1]
-
-    for run_name in run_names
-        data[:, run_name] = scf_iteration_count[:,i]
-        i+=1
+    for sample_index in 1:size(scf_iteration_count)[3]
+        i=1
+        data[:,"File Index"] = 1:size(scf_iteration_count)[1]
+        for run_name in run_names
+            data[:, run_name] = scf_iteration_count[:,i, sample_index]
+            i+=1
+        end
+        
+        CSV.write("$(file_name_prefix)_scf_iteration_count_run_$(sample_index).csv", data)
     end
-    CSV.write("$(file_name_prefix)_scf_iteration_count.csv", data)
 end
 
 function create_run_time_csv(run_times, run_keys, run_names, file_name_prefix)
@@ -561,7 +565,7 @@ function process_and_plot_results(run_keys, run_names, run_file_paths,
     avg_run_times = zeros(number_of_files,number_of_runs)
     avg_iteration_one_times = zeros(number_of_files,number_of_runs)
     avg_iteration_two_times = zeros(number_of_files,number_of_runs)
-    scf_iteration_count = zeros(number_of_files,number_of_runs)
+    scf_iteration_count = zeros(number_of_files,number_of_runs, number_of_samples)
 
     energies = zeros(number_of_files,number_of_runs)
     number_of_basis_functions = zeros(Int64, number_of_files)
@@ -570,12 +574,13 @@ function process_and_plot_results(run_keys, run_names, run_file_paths,
     file_index = 1
     file_results = []
     for path in run_file_paths
+        if file_index == 15
+            println("15")
+        end
         results =  deserialize(path)
         
         push!(file_results,results)
         run_times = zeros(number_of_runs, number_of_samples)
-
-        
 
         basis_count, aux_basis_count = get_number_of_basis_functions(results, rhf_run_key, df_run_key)
         number_of_basis_functions[file_index] = basis_count
@@ -583,8 +588,7 @@ function process_and_plot_results(run_keys, run_names, run_file_paths,
                 
         avg_iteration_one_times[file_index, :] = calculate_average_iteration(results, run_keys, 1)
         avg_iteration_two_times[file_index, :] = calculate_average_iteration(results, run_keys, 2)
-        scf_iteration_count[file_index, :] = calculate_scf_iteration_count(results, run_keys)
-        
+        scf_iteration_count[file_index, :,:] = calculate_scf_iteration_count(results, run_keys, number_of_samples)
 
         run_index = 1
         for run_key in run_keys
@@ -617,8 +621,7 @@ function process_s22_3(path_to_results, result_file_prefix, number_of_samples, t
     
     DF_RHF_BLAS = "DF_RHF_BLAS"
     RHF_HCORE = "RHF_HCORE"
-    RHF_run_name = "RHF"
-    
+    RHF_run_name = "RHF"    
 
     run_keys = [RHF_HCORE, DF_RHF_BLAS]
     run_names = [RHF_run_name, "DF BLAS"]
