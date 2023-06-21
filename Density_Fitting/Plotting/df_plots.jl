@@ -322,7 +322,7 @@ function plot_s22_speedup_results(original_run_times, original_run_name, run_tim
 end 
 
 
-function plot_df_scf_speedups(speedups, original_run_key, run_keys, run_names, file_name_prefix, plot_title, xlabel)
+function plot_df_scf_speedups(speedups, run_names, file_name_prefix, plot_title, xlabel)
     
     size_of_speedups_array = size(speedups)
 
@@ -437,6 +437,7 @@ function plot_df_iteration_speedups(number_of_basis_functions, run_times, origin
     CSV.write("$(file_name_prefix)_vs_Speedup.csv", data)
 
 end
+
 
 function plot_time_vs_basis_function(number_of_basis_functions, run_times, run_names, file_name_prefix, plot_title)
 
@@ -618,6 +619,7 @@ function process_and_plot_results(run_keys, run_names, run_file_paths,
 
 
     run_keys_without_rhf = run_keys[1:end .!= findfirst(x->x == rhf_run_key, run_keys)]
+    run_keys_without_rhf_and_GPU = run_keys_without_rhf[1:end .!= findfirst(x->contains(x, "GPU"), run_keys_without_rhf)]
 
     file_index = 1
     file_results = []
@@ -655,21 +657,18 @@ function process_and_plot_results(run_keys, run_names, run_file_paths,
         file_index += 1
     end
 
+    speedups_without_GPU = speedups[:,1:end .!= findfirst(x->contains(x, "GPU"), run_keys)]
     create_Δ_E_csv(rhf_run_key, rhf_run_name, energies, run_keys, run_names, result_file_prefix)
     create_iteration_count_csv(scf_iteration_count, run_names, result_file_prefix)
     create_avg_runtime_csv(avg_run_times, run_names, result_file_prefix)
     create_avg_iteration_csv(avg_iteration_time, run_names, result_file_prefix)
-    # create_iteration_time_csv(avg_iteration_one_times, run_names, result_file_prefix,1)
-    # create_iteration_time_csv(avg_iteration_two_times, run_names, result_file_prefix,2)
-    plot_df_iteration_speedups(number_of_basis_functions, avg_iteration_one_times, rhf_run_key, run_keys,run_names,"$(result_file_prefix)_iteration1", "$(test_set_name) Density Fitting Speedups vs RHF: Iteration 1")
-    plot_df_iteration_speedups(number_of_basis_functions, avg_iteration_two_times, rhf_run_key, run_keys,run_names,"$(result_file_prefix)_iteration2", "$(test_set_name) Density Fitting Speedups vs RHF: Iteration 2")
-
+    create_iteration_time_csv(avg_iteration_one_times, run_names, result_file_prefix,1)
+    create_iteration_time_csv(avg_iteration_two_times, run_names, result_file_prefix,2)
     create_basis_count_csv(number_of_basis_functions, number_of_aux_basis_functions, result_file_prefix)
-   
-    plot_df_scf_speedups(speedups, rhf_run_key, run_keys, run_keys_without_rhf, result_file_prefix, scf_speedup_title, test_set_name)
-    # plot_time_vs_basis_function(number_of_basis_functions, avg_run_times, run_names, "$(result_file_prefix)_avg_scf_time", "$(test_set_name) Iteration Time vs Basis Function Count")
-    # plot_time_vs_basis_function(number_of_basis_functions, avg_iteration_one_times, run_names, "$(result_file_prefix)_avg_iteration1_time", "$(test_set_name) Iteration 1 Average Time vs Basis Function Count")
-    # plot_time_vs_basis_function(number_of_basis_functions, avg_iteration_two_times, run_names, "$(result_file_prefix)_avg_iteration2_time", "$(test_set_name) Iteration 2 Average Time vs Basis Function Count")
+    plot_df_scf_speedups(speedups, run_keys_without_rhf, result_file_prefix, scf_speedup_title, test_set_name)
+    plot_df_scf_speedups(speedups_without_GPU, run_keys_without_rhf_and_GPU, "$(result_file_prefix)_withoutGPU", scf_speedup_title, test_set_name)
+    plot_time_vs_basis_function(number_of_basis_functions, avg_iteration_time, run_names, "$(result_file_prefix)_avg_iteration_time", "$(test_set_name) Average Iteration Time vs Basis Function Count")
+ 
 end 
 
 
