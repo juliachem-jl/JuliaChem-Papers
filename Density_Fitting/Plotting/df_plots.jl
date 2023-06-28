@@ -256,12 +256,26 @@ function calculate_scf_iteration_count(results, run_keys, number_of_samples)
     i = 1
     for run_key in run_keys
         for j in 1:number_of_samples
-            iteration_count = length(results[run_key][j]["Iteration_Times"])
+            iteration_count = length(results[run_key][j]["Iteration_Times"]) - 1 # remove hcore
             run_iteration_count[i, j] = iteration_count
         end
         i += 1
     end    
     return run_iteration_count
+end
+
+function calculate_df_scf_iteration_count(results, run_keys, number_of_samples)
+    df_run_iteration_count = zeros(Int64, length(run_keys), number_of_samples)
+    i = 1
+    for run_key in run_keys
+        for j in 1:number_of_samples
+            df_end  = results[run_key][j]["density_fitting_iteration_range_end"]
+            iteration_count = length(results[run_key][j]["Iteration_Times"])
+            df_run_iteration_count[i, j] = iteration_count - df_end
+        end
+        i += 1
+    end    
+    return df_run_iteration_count
 end
 
 function get_runtimes(results, run_name)
@@ -462,8 +476,12 @@ function plot_time_vs_basis_function(number_of_basis_functions, run_times, run_n
     end
     plot!(title=plot_title)
 
+    marker_shapes = [ :circle, :rect, :star5, :diamond, :cross, :xcross ]
+    marker_colors = [ :blue, :green, :red, :black, :orange, :purple ]
     for i in eachindex(run_names)
-        plot!(number_of_basis_functions, run_times[:,i], seriestype=:scatter, label=run_names[i])
+        plot!(number_of_basis_functions, run_times[:,i], seriestype=:scatter,
+         label=run_names[i], markershape=marker_shapes[i%6], markercolor=marker_colors[i%6],
+         markerstrokewidth=0, markersize=5)
     end
     max_basis_functions = maximum(number_of_basis_functions)
     x_limit = (div(max_basis_functions, 100)+1)* 100
@@ -490,7 +508,6 @@ function plot_time_vs_basis_function(number_of_basis_functions, run_times, run_n
     plot!(margin=30px)
     file_name = "$(file_name_prefix)_vs_basis_count"
     savefig("$(file_name).png")
-    Plots.svg("$(file_name).svg")
 
     data = DataFrame()
     data[:,"File Index"] = 1:length(run_times[:,1])
@@ -599,7 +616,7 @@ end
 
 
 function process_and_plot_results(run_keys, run_names, run_file_paths,
-         rhf_run_key, rhf_run_name, df_run_key, result_file_prefix, number_of_samples, scf_speedup_title, test_set_name)
+         rhf_run_key, rhf_run_name, df_run_key, result_file_prefix, number_of_samples, scf_speedup_title, test_set_name, n_threads = 0, n_gpu = 0)
 
     number_of_run_types = length(run_keys)
     number_of_files = length(run_file_paths)
@@ -609,7 +626,7 @@ function process_and_plot_results(run_keys, run_names, run_file_paths,
     avg_iteration_one_times = zeros(number_of_files,number_of_run_types)
     avg_iteration_two_times = zeros(number_of_files,number_of_run_types)
     scf_iteration_count = zeros(number_of_files,number_of_run_types, number_of_samples)
-
+    df_iteration_count = zeros(number_of_files,number_of_run_types, number_of_samples)
     energies = zeros(number_of_files,number_of_run_types)
     number_of_basis_functions = zeros(Int64, number_of_files)
     number_of_aux_basis_functions = zeros(Int64, number_of_files)
@@ -618,8 +635,10 @@ function process_and_plot_results(run_keys, run_names, run_file_paths,
     speedup_iteration_average_runtimes = zeros(number_of_files, number_of_run_types, 2) ## the averate iteration runtimes that went in to the speedup calculation
 
 
+
+
     run_keys_without_rhf = run_keys[1:end .!= findfirst(x->x == rhf_run_key, run_keys)]
-    run_keys_without_rhf_and_GPU = run_keys_without_rhf[1:end .!= findfirst(x->contains(x, "GPU"), run_keys_without_rhf)]
+
 
     file_index = 1
     file_results = []
@@ -635,6 +654,7 @@ function process_and_plot_results(run_keys, run_names, run_file_paths,
         avg_iteration_one_times[file_index, :] = calculate_average_iteration(results, run_keys, 1)
         avg_iteration_two_times[file_index, :] = calculate_average_iteration(results, run_keys, 2)
         scf_iteration_count[file_index, :,:] = calculate_scf_iteration_count(results, run_keys, number_of_samples)
+        df_iteration_count[file_index, :,:] = calculate_df_scf_iteration_count(results, run_keys, number_of_samples)
  
         run_index = 1
         for run_key in run_keys
@@ -657,17 +677,36 @@ function process_and_plot_results(run_keys, run_names, run_file_paths,
         file_index += 1
     end
 
-    speedups_without_GPU = speedups[:,1:end .!= findfirst(x->contains(x, "GPU"), run_keys)]
+
     create_Δ_E_csv(rhf_run_key, rhf_run_name, energies, run_keys, run_names, result_file_prefix)
-    create_iteration_count_csv(scf_iteration_count, run_names, result_file_prefix)
+    create_iteration_count_csv(scf_iteration_count, run_names, "$(result_file_prefix)")
+    create_iteration_count_csv(df_iteration_count, run_names, "$(result_file_prefix)_df")
     create_avg_runtime_csv(avg_run_times, run_names, result_file_prefix)
     create_avg_iteration_csv(avg_iteration_time, run_names, result_file_prefix)
     create_iteration_time_csv(avg_iteration_one_times, run_names, result_file_prefix,1)
     create_iteration_time_csv(avg_iteration_two_times, run_names, result_file_prefix,2)
     create_basis_count_csv(number_of_basis_functions, number_of_aux_basis_functions, result_file_prefix)
-    plot_df_scf_speedups(speedups, run_keys_without_rhf, result_file_prefix, scf_speedup_title, test_set_name)
-    plot_df_scf_speedups(speedups_without_GPU, run_keys_without_rhf_and_GPU, "$(result_file_prefix)_withoutGPU", scf_speedup_title, test_set_name)
-    plot_time_vs_basis_function(number_of_basis_functions, avg_iteration_time, run_names, "$(result_file_prefix)_avg_iteration_time", "$(test_set_name) Average Iteration Time vs Basis Function Count")
+    
+    run_keys_without_rhf_and_GUESS = run_keys_without_rhf[1:end .!= findfirst(x->contains(x, "RHF_DF_GUESS"), run_keys_without_rhf)]
+    speedups_without_Guess = speedups[:,1:end .!= findfirst(x->contains(x, "RHF_DF_GUESS"), run_keys_without_rhf)]
+
+    run_keys_without_without_GPU_AND_GUESS = run_keys_without_rhf_and_GUESS[1:end .!= findfirst(x->contains(x, "GPU"), run_keys_without_rhf_and_GUESS)]
+    speedups_without_GPU_AND_GUESS = speedups_without_Guess[:,1:end .!= findfirst(x->contains(x, "GPU"), run_keys_without_rhf_and_GUESS)]
+
+    run_keys_without_TENOP_AND_GUESS = run_keys_without_rhf_and_GUESS[1:end .!= findfirst(x->contains(x, "TENOP"), run_keys_without_rhf_and_GUESS)]
+    speedups_without_TENOP_AND_GUESS = speedups_without_Guess[:,1:end .!= findfirst(x->contains(x, "TENOP"), run_keys_without_rhf_and_GUESS)]
+
+    plot_df_scf_speedups(speedups, run_keys_without_rhf, result_file_prefix, 
+    "RHF vs DF-RHF Speedup: $(n_threads) threads, $(n_gpu) GPUs", 
+    test_set_name)
+    plot_df_scf_speedups(speedups_without_GPU_AND_GUESS, run_keys_without_without_GPU_AND_GUESS, "$(result_file_prefix)_withoutGPUandGUESS",
+     "RHF vs. DF-RHF Speedup CPU Algorithms: $(n_threads) threads",
+     test_set_name)
+    plot_df_scf_speedups(speedups_without_TENOP_AND_GUESS, run_keys_without_TENOP_AND_GUESS,  "$(result_file_prefix)_GPU", 
+    "RHF vs. DF-RHF Speedup CPU Algorithms: $(n_threads) threads, $(n_gpu) GPU",
+     test_set_name)
+
+    plot_time_vs_basis_function(number_of_basis_functions, avg_iteration_time, run_names, "$(result_file_prefix)_avg_iteration_time", "$(test_set_name) Average Iteration Times: $(n_threads) threads")
  
 end 
 
@@ -694,6 +733,6 @@ function process_s22_3(path_to_results, result_file_prefix, number_of_samples, t
     end
 
     process_and_plot_results(run_keys, run_names, run_file_names, RHF_HCORE, RHF_run_name, DF_RHF_BLAS, result_file_prefix, number_of_samples
-    ,"S22_3 Density Fitting Speedups vs RHF: $threads Threads", "S22_3")
+    ,"S22_3 Density Fitting Speedups vs RHF:", "S22_3", threads, 0)
 
 end

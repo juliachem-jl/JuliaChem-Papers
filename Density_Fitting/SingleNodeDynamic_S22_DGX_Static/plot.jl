@@ -24,7 +24,7 @@ function process_s22()
 
     process_and_plot_results(run_keys, run_names, run_file_paths,
         RHF_HCORE, RHF_run_name, DF_RHF_BLAS, result_file_prefix, number_of_samples,
-        "S22 Density Fitting Speedups vs RHF: 38 Threads One GPU", "S22")
+        "S22 Density Fitting Speedups vs RHF: 38 Threads One GPU", "S22", 38, 1)
 
 
 end

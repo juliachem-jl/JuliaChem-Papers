@@ -1,0 +1,1 @@
+used the wrong df_rmsd = 1E-6 which didn't allow for > 2 RHF iterations after SCF
