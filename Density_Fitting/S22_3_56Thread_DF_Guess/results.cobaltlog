@@ -1,0 +1,125 @@
+Jobid: 685852
+qsub -q skylake_8180 -n 1 -t 06:00:00 -O /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/S22_3_56Thread_DF_Guess/results /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/S22_3_56Thread_DF_Guess/run.sh
+Wed Jun 28 22:10:47 2023 +0000 (UTC) submitted with cwd set to: /home/ac.jhayes/source/JuliaChem.jl
+jobid 685852 submitted from terminal /dev/pts/37
+Wed Jun 28 22:11:16 2023 +0000 (UTC) 
+Wed Jun 28 22:11:16 2023 +0000 (UTC) Command: '/usr/bin/ssh' 'skylake07' '/usr/libexec/cobalt/cobalt-launcher.py' '--nf' '/var/tmp/cobalt.685852' '--jobid' '685852' '--cwd' '/home/ac.jhayes/source/JuliaChem.jl' '--env' 'COBALT_JOBID=685852' '/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/S22_3_56Thread_DF_Guess/run.sh'
+Wed Jun 28 22:11:16 2023 +0000 (UTC) 
+Wed Jun 28 22:11:16 2023 +0000 (UTC) Environment:
+Wed Jun 28 22:11:16 2023 +0000 (UTC) SHELL=/bin/bash
+Wed Jun 28 22:11:16 2023 +0000 (UTC) COBALT_NODEFILE=/tmp/tmpqci_Ul
+Wed Jun 28 22:11:16 2023 +0000 (UTC) COBALT_PARTNAME=skylake07
+Wed Jun 28 22:11:16 2023 +0000 (UTC) COBALT_JOBID=685852
+Wed Jun 28 22:11:16 2023 +0000 (UTC) COBALT_STARTTIME=1687990256
+Wed Jun 28 22:11:16 2023 +0000 (UTC) LOGNAME=ac.jhayes
+Wed Jun 28 22:11:16 2023 +0000 (UTC) USER=ac.jhayes
+Wed Jun 28 22:11:16 2023 +0000 (UTC) COBALT_ENDTIME=1688011856
+Wed Jun 28 22:11:16 2023 +0000 (UTC) COBALT_PARTSIZE=1
+Wed Jun 28 22:11:16 2023 +0000 (UTC) HOME=/home/ac.jhayes
+Wed Jun 28 22:11:16 2023 +0000 (UTC) COBALT_JOBSIZE=1
+Wed Jun 28 22:11:16 2023 +0000 (UTC) 
+Wed Jun 28 22:11:16 2023 +0000 (UTC) Info: stdin received from /dev/null
+Wed Jun 28 22:11:16 2023 +0000 (UTC) Info: stdout sent to /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/S22_3_56Thread_DF_Guess/results.output
+Wed Jun 28 22:11:16 2023 +0000 (UTC) Info: stderr sent to /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/S22_3_56Thread_DF_Guess/results.error
+Wed Jun 28 22:11:16 2023 +0000 (UTC) 
+Wed Jun 28 22:11:28 2023 +0000 (UTC) Info: task completed normally with an exit code of 1; initiating job cleanup and removal
+Jobid: 685853
+qsub -q skylake_8180 -n 1 -t 06:00:00 -O /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/S22_3_56Thread_DF_Guess/results /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/S22_3_56Thread_DF_Guess/run.sh
+Wed Jun 28 22:14:03 2023 +0000 (UTC) submitted with cwd set to: /home/ac.jhayes/source/JuliaChem.jl
+jobid 685853 submitted from terminal /dev/pts/37
+Wed Jun 28 22:14:28 2023 +0000 (UTC) 
+Wed Jun 28 22:14:28 2023 +0000 (UTC) Command: '/usr/bin/ssh' 'skylake07' '/usr/libexec/cobalt/cobalt-launcher.py' '--nf' '/var/tmp/cobalt.685853' '--jobid' '685853' '--cwd' '/home/ac.jhayes/source/JuliaChem.jl' '--env' 'COBALT_JOBID=685853' '/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/S22_3_56Thread_DF_Guess/run.sh'
+Wed Jun 28 22:14:28 2023 +0000 (UTC) 
+Wed Jun 28 22:14:28 2023 +0000 (UTC) Environment:
+Wed Jun 28 22:14:28 2023 +0000 (UTC) SHELL=/bin/bash
+Wed Jun 28 22:14:28 2023 +0000 (UTC) COBALT_NODEFILE=/tmp/tmpQE6YSI
+Wed Jun 28 22:14:28 2023 +0000 (UTC) COBALT_PARTNAME=skylake07
+Wed Jun 28 22:14:28 2023 +0000 (UTC) COBALT_JOBID=685853
+Wed Jun 28 22:14:28 2023 +0000 (UTC) COBALT_STARTTIME=1687990449
+Wed Jun 28 22:14:28 2023 +0000 (UTC) LOGNAME=ac.jhayes
+Wed Jun 28 22:14:28 2023 +0000 (UTC) USER=ac.jhayes
+Wed Jun 28 22:14:28 2023 +0000 (UTC) COBALT_ENDTIME=1688012049
+Wed Jun 28 22:14:28 2023 +0000 (UTC) COBALT_PARTSIZE=1
+Wed Jun 28 22:14:28 2023 +0000 (UTC) HOME=/home/ac.jhayes
+Wed Jun 28 22:14:28 2023 +0000 (UTC) COBALT_JOBSIZE=1
+Wed Jun 28 22:14:28 2023 +0000 (UTC) 
+Wed Jun 28 22:14:28 2023 +0000 (UTC) Info: stdin received from /dev/null
+Wed Jun 28 22:14:28 2023 +0000 (UTC) Info: stdout sent to /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/S22_3_56Thread_DF_Guess/results.output
+Wed Jun 28 22:14:28 2023 +0000 (UTC) Info: stderr sent to /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/S22_3_56Thread_DF_Guess/results.error
+Wed Jun 28 22:14:28 2023 +0000 (UTC) 
+Wed Jun 28 22:15:09 2023 +0000 (UTC) Info: task completed normally with an exit code of 1; initiating job cleanup and removal
+Jobid: 685854
+qsub -q skylake_8180 -n 1 -t 06:00:00 -O /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/S22_3_56Thread_DF_Guess/results /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/S22_3_56Thread_DF_Guess/run.sh
+Wed Jun 28 22:18:05 2023 +0000 (UTC) submitted with cwd set to: /home/ac.jhayes/source/JuliaChem.jl
+jobid 685854 submitted from terminal /dev/pts/37
+Wed Jun 28 22:18:30 2023 +0000 (UTC) 
+Wed Jun 28 22:18:30 2023 +0000 (UTC) Command: '/usr/bin/ssh' 'skylake07' '/usr/libexec/cobalt/cobalt-launcher.py' '--nf' '/var/tmp/cobalt.685854' '--jobid' '685854' '--cwd' '/home/ac.jhayes/source/JuliaChem.jl' '--env' 'COBALT_JOBID=685854' '/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/S22_3_56Thread_DF_Guess/run.sh'
+Wed Jun 28 22:18:30 2023 +0000 (UTC) 
+Wed Jun 28 22:18:30 2023 +0000 (UTC) Environment:
+Wed Jun 28 22:18:30 2023 +0000 (UTC) SHELL=/bin/bash
+Wed Jun 28 22:18:30 2023 +0000 (UTC) COBALT_NODEFILE=/tmp/tmplCNMke
+Wed Jun 28 22:18:30 2023 +0000 (UTC) COBALT_PARTNAME=skylake07
+Wed Jun 28 22:18:30 2023 +0000 (UTC) COBALT_JOBID=685854
+Wed Jun 28 22:18:30 2023 +0000 (UTC) COBALT_STARTTIME=1687990692
+Wed Jun 28 22:18:30 2023 +0000 (UTC) LOGNAME=ac.jhayes
+Wed Jun 28 22:18:30 2023 +0000 (UTC) USER=ac.jhayes
+Wed Jun 28 22:18:30 2023 +0000 (UTC) COBALT_ENDTIME=1688012292
+Wed Jun 28 22:18:30 2023 +0000 (UTC) COBALT_PARTSIZE=1
+Wed Jun 28 22:18:30 2023 +0000 (UTC) HOME=/home/ac.jhayes
+Wed Jun 28 22:18:30 2023 +0000 (UTC) COBALT_JOBSIZE=1
+Wed Jun 28 22:18:30 2023 +0000 (UTC) 
+Wed Jun 28 22:18:30 2023 +0000 (UTC) Info: stdin received from /dev/null
+Wed Jun 28 22:18:30 2023 +0000 (UTC) Info: stdout sent to /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/S22_3_56Thread_DF_Guess/results.output
+Wed Jun 28 22:18:30 2023 +0000 (UTC) Info: stderr sent to /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/S22_3_56Thread_DF_Guess/results.error
+Wed Jun 28 22:18:30 2023 +0000 (UTC) 
+Wed Jun 28 22:23:16 2023 +0000 (UTC) Info: user delete requested with signal SIGTERM by user ac.jhayes
+Jobid: 685855
+qsub -q skylake_8180 -n 1 -t 06:00:00 -O /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/S22_3_56Thread_DF_Guess/results /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/S22_3_56Thread_DF_Guess/run.sh
+Wed Jun 28 22:24:30 2023 +0000 (UTC) submitted with cwd set to: /home/ac.jhayes/source/JuliaChem.jl
+jobid 685855 submitted from terminal /dev/pts/37
+Wed Jun 28 22:24:55 2023 +0000 (UTC) 
+Wed Jun 28 22:24:55 2023 +0000 (UTC) Command: '/usr/bin/ssh' 'skylake07' '/usr/libexec/cobalt/cobalt-launcher.py' '--nf' '/var/tmp/cobalt.685855' '--jobid' '685855' '--cwd' '/home/ac.jhayes/source/JuliaChem.jl' '--env' 'COBALT_JOBID=685855' '/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/S22_3_56Thread_DF_Guess/run.sh'
+Wed Jun 28 22:24:55 2023 +0000 (UTC) 
+Wed Jun 28 22:24:55 2023 +0000 (UTC) Environment:
+Wed Jun 28 22:24:55 2023 +0000 (UTC) SHELL=/bin/bash
+Wed Jun 28 22:24:55 2023 +0000 (UTC) COBALT_NODEFILE=/tmp/tmpzSPWjH
+Wed Jun 28 22:24:55 2023 +0000 (UTC) COBALT_PARTNAME=skylake07
+Wed Jun 28 22:24:55 2023 +0000 (UTC) COBALT_JOBID=685855
+Wed Jun 28 22:24:55 2023 +0000 (UTC) COBALT_STARTTIME=1687991078
+Wed Jun 28 22:24:55 2023 +0000 (UTC) LOGNAME=ac.jhayes
+Wed Jun 28 22:24:55 2023 +0000 (UTC) USER=ac.jhayes
+Wed Jun 28 22:24:55 2023 +0000 (UTC) COBALT_ENDTIME=1688012678
+Wed Jun 28 22:24:55 2023 +0000 (UTC) COBALT_PARTSIZE=1
+Wed Jun 28 22:24:55 2023 +0000 (UTC) HOME=/home/ac.jhayes
+Wed Jun 28 22:24:55 2023 +0000 (UTC) COBALT_JOBSIZE=1
+Wed Jun 28 22:24:55 2023 +0000 (UTC) 
+Wed Jun 28 22:24:55 2023 +0000 (UTC) Info: stdin received from /dev/null
+Wed Jun 28 22:24:55 2023 +0000 (UTC) Info: stdout sent to /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/S22_3_56Thread_DF_Guess/results.output
+Wed Jun 28 22:24:55 2023 +0000 (UTC) Info: stderr sent to /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/S22_3_56Thread_DF_Guess/results.error
+Wed Jun 28 22:24:55 2023 +0000 (UTC) 
+Thu Jun 29 04:24:46 2023 +0000 (UTC) Info: maximum execution time exceeded; initiating job termination
+Jobid: 686182
+qsub -q skylake_8180 -n 1 -t 06:00:00 -O /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/S22_3_56Thread_DF_Guess/results /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/S22_3_56Thread_DF_Guess/run.sh
+Thu Jun 29 14:31:05 2023 +0000 (UTC) submitted with cwd set to: /home/ac.jhayes/source/JuliaChem.jl
+jobid 686182 submitted from terminal /dev/pts/20
+Thu Jun 29 14:31:28 2023 +0000 (UTC) 
+Thu Jun 29 14:31:28 2023 +0000 (UTC) Command: '/usr/bin/ssh' 'skylake09' '/usr/libexec/cobalt/cobalt-launcher.py' '--nf' '/var/tmp/cobalt.686182' '--jobid' '686182' '--cwd' '/home/ac.jhayes/source/JuliaChem.jl' '--env' 'COBALT_JOBID=686182' '/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/S22_3_56Thread_DF_Guess/run.sh'
+Thu Jun 29 14:31:28 2023 +0000 (UTC) 
+Thu Jun 29 14:31:28 2023 +0000 (UTC) Environment:
+Thu Jun 29 14:31:28 2023 +0000 (UTC) SHELL=/bin/bash
+Thu Jun 29 14:31:28 2023 +0000 (UTC) COBALT_NODEFILE=/tmp/tmpmCzQ2I
+Thu Jun 29 14:31:28 2023 +0000 (UTC) COBALT_PARTNAME=skylake09
+Thu Jun 29 14:31:28 2023 +0000 (UTC) COBALT_JOBID=686182
+Thu Jun 29 14:31:28 2023 +0000 (UTC) COBALT_STARTTIME=1688049070
+Thu Jun 29 14:31:28 2023 +0000 (UTC) LOGNAME=ac.jhayes
+Thu Jun 29 14:31:28 2023 +0000 (UTC) USER=ac.jhayes
+Thu Jun 29 14:31:28 2023 +0000 (UTC) COBALT_ENDTIME=1688070670
+Thu Jun 29 14:31:28 2023 +0000 (UTC) COBALT_PARTSIZE=1
+Thu Jun 29 14:31:28 2023 +0000 (UTC) HOME=/home/ac.jhayes
+Thu Jun 29 14:31:28 2023 +0000 (UTC) COBALT_JOBSIZE=1
+Thu Jun 29 14:31:28 2023 +0000 (UTC) 
+Thu Jun 29 14:31:28 2023 +0000 (UTC) Info: stdin received from /dev/null
+Thu Jun 29 14:31:28 2023 +0000 (UTC) Info: stdout sent to /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/S22_3_56Thread_DF_Guess/results.output
+Thu Jun 29 14:31:28 2023 +0000 (UTC) Info: stderr sent to /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/S22_3_56Thread_DF_Guess/results.error
+Thu Jun 29 14:31:28 2023 +0000 (UTC) 
+Thu Jun 29 17:18:18 2023 +0000 (UTC) Info: task completed normally with an exit code of 0; initiating job cleanup and removal
