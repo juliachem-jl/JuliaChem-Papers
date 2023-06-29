@@ -1,0 +1,25 @@
+Jobid: 684018
+qsub -q skylake_8180 -n 4 -t 06:00:00 -O /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/Scaling_Multinode/results/water_10_4_ranks /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/Scaling_Multinode/run_jlse.sh 56 /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/Scaling_Multinode/density-fitting-vs-rhf.jl 10
+Thu Jun 22 13:49:59 2023 +0000 (UTC) submitted with cwd set to: /home/ac.jhayes/source/JuliaChem.jl
+jobid 684018 submitted from terminal /dev/pts/8
+Thu Jun 22 13:50:18 2023 +0000 (UTC) 
+Thu Jun 22 13:50:18 2023 +0000 (UTC) Command: '/usr/bin/ssh' 'skylake09' '/usr/libexec/cobalt/cobalt-launcher.py' '--nf' '/var/tmp/cobalt.684018' '--jobid' '684018' '--cwd' '/home/ac.jhayes/source/JuliaChem.jl' '--env' 'COBALT_JOBID=684018' '/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/Scaling_Multinode/run_jlse.sh' '56' '/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/Scaling_Multinode/density-fitting-vs-rhf.jl' '10'
+Thu Jun 22 13:50:18 2023 +0000 (UTC) 
+Thu Jun 22 13:50:18 2023 +0000 (UTC) Environment:
+Thu Jun 22 13:50:18 2023 +0000 (UTC) SHELL=/bin/bash
+Thu Jun 22 13:50:18 2023 +0000 (UTC) COBALT_NODEFILE=/tmp/tmp1aud9U
+Thu Jun 22 13:50:18 2023 +0000 (UTC) COBALT_PARTNAME=skylake09
+Thu Jun 22 13:50:18 2023 +0000 (UTC) COBALT_JOBID=684018
+Thu Jun 22 13:50:18 2023 +0000 (UTC) COBALT_STARTTIME=1687441807
+Thu Jun 22 13:50:18 2023 +0000 (UTC) LOGNAME=ac.jhayes
+Thu Jun 22 13:50:18 2023 +0000 (UTC) USER=ac.jhayes
+Thu Jun 22 13:50:18 2023 +0000 (UTC) COBALT_ENDTIME=1687463407
+Thu Jun 22 13:50:18 2023 +0000 (UTC) COBALT_PARTSIZE=4
+Thu Jun 22 13:50:18 2023 +0000 (UTC) HOME=/home/ac.jhayes
+Thu Jun 22 13:50:18 2023 +0000 (UTC) COBALT_JOBSIZE=4
+Thu Jun 22 13:50:18 2023 +0000 (UTC) 
+Thu Jun 22 13:50:18 2023 +0000 (UTC) Info: stdin received from /dev/null
+Thu Jun 22 13:50:18 2023 +0000 (UTC) Info: stdout sent to /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/Scaling_Multinode/results/water_10_4_ranks.output
+Thu Jun 22 13:50:18 2023 +0000 (UTC) Info: stderr sent to /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/Density_Fitting/Scaling_Multinode/results/water_10_4_ranks.error
+Thu Jun 22 13:50:18 2023 +0000 (UTC) 
+Thu Jun 22 13:51:00 2023 +0000 (UTC) Info: task completed normally with an exit code of 0; initiating job cleanup and removal
