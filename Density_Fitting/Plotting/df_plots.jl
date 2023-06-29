@@ -278,6 +278,9 @@ function calculate_df_scf_iteration_count(results, run_keys, number_of_samples)
     return df_run_iteration_count
 end
 
+
+
+
 function get_runtimes(results, run_name)
     iteration_keys = collect(keys(results[run_name]))
     run_times = []
@@ -555,6 +558,15 @@ function create_basis_count_csv(number_of_basis_functions, number_of_aux_basis_f
     CSV.write("$(file_name_prefix)_basis_func_count.csv", data)
 end
 
+function create_df_guess_speedup_csv(guess_speedups, result_file_prefix)
+    data = DataFrame()
+    data[:,"File Index"] = 1:length(guess_speedups)
+    data[:,"Speedup"] = guess_speedups
+
+    
+    CSV.write("$(result_file_prefix)_df_guess_speedup.csv", data)
+end
+
 function create_speedup_csv(original_run_key, original_run_name, avg_run_times, run_names, file_name_prefix)
     original_index = findfirst(x->x == original_run_key, run_keys)
     original_avg_run_times = avg_run_times[:,original_index]
@@ -616,7 +628,8 @@ end
 
 
 function process_and_plot_results(run_keys, run_names, run_file_paths,
-         rhf_run_key, rhf_run_name, df_run_key, result_file_prefix, number_of_samples, scf_speedup_title, test_set_name, n_threads = 0, n_gpu = 0)
+         rhf_run_key, rhf_run_name, df_run_key, result_file_prefix, number_of_samples,
+          scf_speedup_title, test_set_name, n_threads = 0, n_gpu = 0, df_guess_key = "RHF_DF_GUESS")
 
     number_of_run_types = length(run_keys)
     number_of_files = length(run_file_paths)
@@ -633,8 +646,6 @@ function process_and_plot_results(run_keys, run_names, run_file_paths,
     
     speedups = zeros(number_of_files, number_of_run_types)
     speedup_iteration_average_runtimes = zeros(number_of_files, number_of_run_types, 2) ## the averate iteration runtimes that went in to the speedup calculation
-
-
 
 
     run_keys_without_rhf = run_keys[1:end .!= findfirst(x->x == rhf_run_key, run_keys)]
@@ -655,7 +666,7 @@ function process_and_plot_results(run_keys, run_names, run_file_paths,
         avg_iteration_two_times[file_index, :] = calculate_average_iteration(results, run_keys, 2)
         scf_iteration_count[file_index, :,:] = calculate_scf_iteration_count(results, run_keys, number_of_samples)
         df_iteration_count[file_index, :,:] = calculate_df_scf_iteration_count(results, run_keys, number_of_samples)
- 
+        
         run_index = 1
         for run_key in run_keys
             run_times[run_index, :] .= get_runtimes(results, run_key)
@@ -686,7 +697,8 @@ function process_and_plot_results(run_keys, run_names, run_file_paths,
     create_iteration_time_csv(avg_iteration_one_times, run_names, result_file_prefix,1)
     create_iteration_time_csv(avg_iteration_two_times, run_names, result_file_prefix,2)
     create_basis_count_csv(number_of_basis_functions, number_of_aux_basis_functions, result_file_prefix)
-    
+
+
     run_keys_without_rhf_and_GUESS = run_keys_without_rhf[1:end .!= findfirst(x->contains(x, "RHF_DF_GUESS"), run_keys_without_rhf)]
     speedups_without_Guess = speedups[:,1:end .!= findfirst(x->contains(x, "RHF_DF_GUESS"), run_keys_without_rhf)]
 
@@ -703,7 +715,7 @@ function process_and_plot_results(run_keys, run_names, run_file_paths,
      "RHF vs. DF-RHF Speedup CPU Algorithms: $(n_threads) threads",
      test_set_name)
     plot_df_scf_speedups(speedups_without_TENOP_AND_GUESS, run_keys_without_TENOP_AND_GUESS,  "$(result_file_prefix)_GPU", 
-    "RHF vs. DF-RHF Speedup CPU Algorithms: $(n_threads) threads, $(n_gpu) GPU",
+    "RHF vs DF-RHF Speedup GPU Algorithm: $(n_threads) threads, $(n_gpu) GPU",
      test_set_name)
 
     plot_time_vs_basis_function(number_of_basis_functions, avg_iteration_time, run_names, "$(result_file_prefix)_avg_iteration_time", "$(test_set_name) Average Iteration Times: $(n_threads) threads")
