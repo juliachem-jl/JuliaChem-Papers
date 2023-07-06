@@ -16,16 +16,14 @@
   },
   "keywords": {
     "scf":{
-      "scf_type":"df",
       "guess":"hcore", 
       "load":"static",
-      "contraction_mode":"default",
       "dele":1,
       "rmsd":1,
       "df_dele":1,
       "df_rmsd":1,
-      "niter":40,
-      "df_niter":40
+      "niter":2,
+      "df_niter":2
     },
     "prop":{
       "mo energies":true,

@@ -6,11 +6,6 @@ using Plots; Plots.pythonplot()
 using DataFrames 
 using CSV
 
-DF_RHF_BLAS = "DF_RHF_BLAS"
-DF_RHF_TENOP = "DF_RHF_TENOP"
-DF_RHF_GPU = "DF_RHF_GPU"
-RHF_HCORE = "RHF_HCORE"
-
 function get_result_run_energy(results, run_name)
     run = results[run_name]
 
@@ -707,9 +702,15 @@ function process_and_plot_results(run_keys, run_names, run_file_paths,
 
     run_keys_without_TENOP_AND_GUESS = run_keys_without_rhf_and_GUESS[1:end .!= findfirst(x->contains(x, "TENOP"), run_keys_without_rhf_and_GUESS)]
     speedups_without_TENOP_AND_GUESS = speedups_without_Guess[:,1:end .!= findfirst(x->contains(x, "TENOP"), run_keys_without_rhf_and_GUESS)]
+    all_runs_title = ""
+    if n_gpu > 0
+        all_runs_title = "RHF vs DF-RHF Speedup: $(n_threads) threads, $(n_gpu) GPUs"
+    else
+        all_runs_title = "RHF vs DF-RHF Speedup: $(n_threads) threads"
+    end
 
     plot_df_scf_speedups(speedups, run_keys_without_rhf, result_file_prefix, 
-    "RHF vs DF-RHF Speedup: $(n_threads) threads, $(n_gpu) GPUs", 
+    all_runs_title, 
     test_set_name)
     plot_df_scf_speedups(speedups_without_GPU_AND_GUESS, run_keys_without_without_GPU_AND_GUESS, "$(result_file_prefix)_withoutGPUandGUESS",
      "RHF vs. DF-RHF Speedup CPU Algorithms: $(n_threads) threads",
@@ -723,14 +724,9 @@ function process_and_plot_results(run_keys, run_names, run_file_paths,
 end 
 
 
-function process_s22_3(path_to_results, result_file_prefix, number_of_samples, threads)
+function process_s22_3(path_to_results, result_file_prefix, number_of_samples, threads, run_keys, run_names, RHF_run_name, RHF_key, df_key)
     
-    DF_RHF_BLAS = "DF_RHF_BLAS"
-    RHF_HCORE = "RHF_HCORE"
-    RHF_run_name = "RHF"    
 
-    run_keys = [RHF_HCORE, DF_RHF_BLAS]
-    run_names = [RHF_run_name, "DF BLAS"]
 
     run_file_names = []
     validate_results(path_to_results)
@@ -744,7 +740,7 @@ function process_s22_3(path_to_results, result_file_prefix, number_of_samples, t
         push!(run_file_names, data_path)
     end
 
-    process_and_plot_results(run_keys, run_names, run_file_names, RHF_HCORE, RHF_run_name, DF_RHF_BLAS, result_file_prefix, number_of_samples
+    process_and_plot_results(run_keys, run_names, run_file_names, RHF_key, RHF_run_name, df_key, result_file_prefix, number_of_samples
     ,"S22_3 Density Fitting Speedups vs RHF:", "S22_3", threads, 0)
 
 end

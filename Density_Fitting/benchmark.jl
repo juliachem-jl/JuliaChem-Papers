@@ -92,12 +92,14 @@ end
 #================================#
 #== JuliaChem execution script ==#
 #================================#
-function run_rhf(input_file, basis = "", guess = "", load="")
+function run_rhf(input_file, basis = "", guess = "", load="", maxiter=0)
   try
     #== read in input file ==#
     molecule, driver, model, keywords = JuliaChem.JCInput.run(input_file;       
       output=2)   
-      
+    if maxiter > 0
+      keywords["scf"]["niter"] = maxiter
+    end
     if length(basis) > 0
         model["basis"] = basis
     end 
@@ -126,9 +128,9 @@ function run_rhf(input_file, basis = "", guess = "", load="")
   end   
 end
 
-function do_named_run_rhf(test_results, iter, name, input_file_path, basis,  guess, load)
+function do_named_run_rhf(test_results, iter, name, input_file_path, basis,  guess, load, maxiter=0)
   println("Running $name test: $iter")
-  results = run_rhf(input_file_path, basis, guess, load)
+  results = run_rhf(input_file_path, basis, guess, load, maxiter)
   collect_run_results(test_results, name, results, iter)
   flush(stdout)
 end
