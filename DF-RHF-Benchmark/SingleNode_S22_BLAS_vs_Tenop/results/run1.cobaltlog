@@ -1,0 +1,25 @@
+Jobid: 714377
+qsub --mode script -n 1 -t 6:00:00 -O DFRHF_TENOPVSBLAS -q skylake_8180 -q skylake_8180 -n 1 -t 06:00:00 -O /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_BLAS_vs_Tenop/results/run1 /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_BLAS_vs_Tenop/run_jlse.sh
+Mon Oct 02 18:42:57 2023 +0000 (UTC) submitted with cwd set to: /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_BLAS_vs_Tenop
+jobid 714377 submitted from terminal /dev/pts/13
+Mon Oct 02 18:43:17 2023 +0000 (UTC) 
+Mon Oct 02 18:43:17 2023 +0000 (UTC) Command: '/usr/bin/ssh' 'skylake10' '/usr/libexec/cobalt/cobalt-launcher.py' '--nf' '/var/tmp/cobalt.714377' '--jobid' '714377' '--cwd' '/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_BLAS_vs_Tenop' '--env' 'COBALT_JOBID=714377' '/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_BLAS_vs_Tenop/run_jlse.sh'
+Mon Oct 02 18:43:17 2023 +0000 (UTC) 
+Mon Oct 02 18:43:17 2023 +0000 (UTC) Environment:
+Mon Oct 02 18:43:17 2023 +0000 (UTC) SHELL=/bin/bash
+Mon Oct 02 18:43:17 2023 +0000 (UTC) COBALT_NODEFILE=/tmp/tmpk1lF56
+Mon Oct 02 18:43:17 2023 +0000 (UTC) COBALT_PARTNAME=skylake10
+Mon Oct 02 18:43:17 2023 +0000 (UTC) COBALT_JOBID=714377
+Mon Oct 02 18:43:17 2023 +0000 (UTC) COBALT_STARTTIME=1696272177
+Mon Oct 02 18:43:17 2023 +0000 (UTC) LOGNAME=ac.jhayes
+Mon Oct 02 18:43:17 2023 +0000 (UTC) USER=ac.jhayes
+Mon Oct 02 18:43:17 2023 +0000 (UTC) COBALT_ENDTIME=1696293777
+Mon Oct 02 18:43:17 2023 +0000 (UTC) COBALT_PARTSIZE=1
+Mon Oct 02 18:43:17 2023 +0000 (UTC) HOME=/home/ac.jhayes
+Mon Oct 02 18:43:17 2023 +0000 (UTC) COBALT_JOBSIZE=1
+Mon Oct 02 18:43:17 2023 +0000 (UTC) 
+Mon Oct 02 18:43:17 2023 +0000 (UTC) Info: stdin received from /dev/null
+Mon Oct 02 18:43:17 2023 +0000 (UTC) Info: stdout sent to /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_BLAS_vs_Tenop/results/run1.output
+Mon Oct 02 18:43:17 2023 +0000 (UTC) Info: stderr sent to /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_BLAS_vs_Tenop/results/run1.error
+Mon Oct 02 18:43:17 2023 +0000 (UTC) 
+Mon Oct 02 22:05:35 2023 +0000 (UTC) Info: task completed normally with an exit code of 0; initiating job cleanup and removal
