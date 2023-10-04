@@ -1,0 +1,25 @@
+Jobid: 714745
+qsub --mode script -n 1 -t 1:00:00 -O density_fitting -q skylake_8180 -q skylake_8180 -n 1 -t 06:00:00 -O /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_55Thread/results/run2 /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_55Thread/run_jlse.sh
+Tue Oct 03 22:32:28 2023 +0000 (UTC) submitted with cwd set to: /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_55Thread
+jobid 714745 submitted from terminal /dev/pts/15
+Tue Oct 03 22:32:52 2023 +0000 (UTC) 
+Tue Oct 03 22:32:52 2023 +0000 (UTC) Command: '/usr/bin/ssh' 'skylake10' '/usr/libexec/cobalt/cobalt-launcher.py' '--nf' '/var/tmp/cobalt.714745' '--jobid' '714745' '--cwd' '/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_55Thread' '--env' 'COBALT_JOBID=714745' '/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_55Thread/run_jlse.sh'
+Tue Oct 03 22:32:52 2023 +0000 (UTC) 
+Tue Oct 03 22:32:52 2023 +0000 (UTC) Environment:
+Tue Oct 03 22:32:52 2023 +0000 (UTC) SHELL=/bin/bash
+Tue Oct 03 22:32:52 2023 +0000 (UTC) COBALT_NODEFILE=/tmp/tmpzucojq
+Tue Oct 03 22:32:52 2023 +0000 (UTC) COBALT_PARTNAME=skylake10
+Tue Oct 03 22:32:52 2023 +0000 (UTC) COBALT_JOBID=714745
+Tue Oct 03 22:32:52 2023 +0000 (UTC) COBALT_STARTTIME=1696372358
+Tue Oct 03 22:32:52 2023 +0000 (UTC) LOGNAME=ac.jhayes
+Tue Oct 03 22:32:52 2023 +0000 (UTC) USER=ac.jhayes
+Tue Oct 03 22:32:52 2023 +0000 (UTC) COBALT_ENDTIME=1696393958
+Tue Oct 03 22:32:52 2023 +0000 (UTC) COBALT_PARTSIZE=1
+Tue Oct 03 22:32:52 2023 +0000 (UTC) HOME=/home/ac.jhayes
+Tue Oct 03 22:32:52 2023 +0000 (UTC) COBALT_JOBSIZE=1
+Tue Oct 03 22:32:52 2023 +0000 (UTC) 
+Tue Oct 03 22:32:52 2023 +0000 (UTC) Info: stdin received from /dev/null
+Tue Oct 03 22:32:52 2023 +0000 (UTC) Info: stdout sent to /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_55Thread/results/run2.output
+Tue Oct 03 22:32:52 2023 +0000 (UTC) Info: stderr sent to /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_55Thread/results/run2.error
+Tue Oct 03 22:32:52 2023 +0000 (UTC) 
+Tue Oct 03 23:01:42 2023 +0000 (UTC) Info: task completed normally with an exit code of 0; initiating job cleanup and removal

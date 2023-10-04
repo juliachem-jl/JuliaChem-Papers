@@ -1,0 +1,316 @@
+Testing the following JuliaChem Version
+Testing the following JuliaChem Version
+Status `~/.julia/environments/v1.9/Project.toml`
+  [0a8e60a0] JuliaChem v0.2.0 `../../../source/JuliaChem.jl`
+["/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/2-pyrodixine_2-aminopyridine_2.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/2-pyrodixine_2_2-aminopyridine.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/adenine_thymine_2.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/ammonia_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_2_ammonia.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_2_hcn.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_2_methane.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_2_water.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_ammonia_2.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_hcn_2.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_methane_2.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_sandwich_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_t_shaped_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_water_2.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/ethene_2_ethyne.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/ethene_ethyne_2.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/ethene_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/formamide_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/formic_acid_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/indole_benzene_2_stacked.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/indole_benzene_2_t_shaped.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/methane_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/phenol_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/pyrazine_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/uracil_trimer.json"]
+Status `~/.julia/environments/v1.9/Project.toml`
+  [0a8e60a0] JuliaChem v0.2.0 `../../../source/JuliaChem.jl`
+["/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/2-pyrodixine_2-aminopyridine_2.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/2-pyrodixine_2_2-aminopyridine.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/adenine_thymine_2.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/ammonia_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_2_ammonia.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_2_hcn.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_2_methane.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_2_water.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_ammonia_2.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_hcn_2.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_methane_2.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_sandwich_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_t_shaped_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_water_2.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/ethene_2_ethyne.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/ethene_ethyne_2.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/ethene_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/formamide_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/formic_acid_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/indole_benzene_2_stacked.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/indole_benzene_2_t_shaped.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/methane_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/phenol_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/pyrazine_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/uracil_trimer.json"]
+Running RHF vs DF-RHF vs DF guess RHF test: /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/adenine_thymine_2.json
+ 
+Running RHF vs DF-RHF vs DF guess RHF test: /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/adenine_thymine_2.json
+Number of worker processes: 2
+Number of threads per process: 55
+Number of threads in total: 110
+using non default contraction mode BLAS
+using non default contraction mode BLAS
+---------------------------------------------------------------------------------
+                       ========================================          
+                             MOLECULAR COORDINATE ANALYSIS               
+                       ========================================          
+
+----------------------------------------          
+         Printing coordinates                     
+            in xyz format...                      
+----------------------------------------          
+ 
+3
+
+O         0.0     -0.14320516549977125     0.0
+H         1.638033383417192     1.1365739651651092     0.0
+H         -1.638033383417192     1.1365739651651092     0.0
+
+                       ========================================          
+                                END COORDINATE ANALYSIS                  
+                       ========================================          
+
+SCF Options:
+------------------------------
+Density Fitting: true
+Contraction Mode: BLAS
+Integral Load: static
+Guess: hcore
+Energy Convergence: 1.0e-6
+Density Convergence: 1.0e-6
+DF Energy Convergence: 1.0e-6
+DF Density Convergence: 1.0e-6
+Max Iterations: 40
+DF Max Iterations: 40
+------------------------------
+ 
+----------------------------------------
+   The SCF calculation has converged!   
+----------------------------------------
+Total SCF Energy: -75.9525127825 h
+ 
+  5.587950 seconds (3.46 M allocations: 231.443 MiB, 1.37% gc time, 508.10% compilation time)
+  5.824140 seconds (3.54 M allocations: 237.044 MiB, 1.06% gc time, 442.42% compilation time)
+  1           O           8.777773          -0.777773     
+  2           H           0.611113          0.388887     
+  3           H           0.611113          0.388887     
+
+          -0.000000   2.663239    0.000000    2.663239     
+
+Running DF_RHF_BLAS test: 1
+using non default contraction mode BLAS
+  1           O           8.777773          -0.777773     
+  2           H           0.611113          0.388887     
+  3           H           0.611113          0.388887     
+
+          -0.000000   2.663239    0.000000    2.663239     
+
+Running DF_RHF_BLAS test: 1
+ 
+Number of worker processes: 2
+Number of threads per process: 55
+Number of threads in total: 110
+using non default contraction mode BLAS
+
+---------------------------------------------------------------------------------
+                       ========================================          
+                             MOLECULAR COORDINATE ANALYSIS               
+                       ========================================          
+
+----------------------------------------          
+         Printing coordinates                     
+            in xyz format...                      
+----------------------------------------          
+ 
+45
+
+N         -1.271297755482793     1.1129178931257466     0.6572271208038272
+C         -1.8126551528603854     -0.6240116827773488     -1.1520396484592934
+H         -2.323379246324627     -0.10011417263653666     -3.0360892343624624
+N         -1.632989001799382     -2.9198400721210507     -0.3730758462701167
+C         -0.928214461443332     -2.703141978118161     2.1309608941662264
+C         -0.4549942544906571     -4.456016640496759     4.037258970375637
+N         -0.604165949822175     -6.967979236978545     3.660424493295616
+H         -0.5628751788538823     -8.069147078447331     5.175079971684261
+H         -1.5217601192566539     -7.5903943759004004     2.1531311783514395
+N         0.2094029587397716     -3.616383108181979     6.300747551791885
+C         0.39166464787799293     -1.1547911063133989     6.659890388663556
+H         0.9428268904326063     -0.5884986280740525     8.528825418883375
+N         -0.021202574047702205     0.6727047533232287     5.036314420433784
+C         -0.6920396550254582     -0.20040029165661433     2.7763019024776368
+H         -1.2422097353116557     2.9971387930831956     0.4879461337080033
+N         -1.2029219121298036     -5.855061930639663     -5.257087195986773
+C         -0.13604541127715708     -8.190945803718622     -5.5865085975121795
+H         0.4630335199416358     -9.09241669458764     -3.873691205415786
+C         0.1569353505047702     -9.28001015848385     -7.826693383805507
+C         1.3241856166246952     -11.827716985140245     -8.238626813697039
+H         0.00926499692810101     -13.08252224227035     -9.176907020590086
+H         2.975418580730649     -11.68053627733042     -9.437538974057624
+H         1.8802960048219277     -12.669541952558605     -6.459401648873323
+C         -0.7205492803384648     -7.872778976550963     -10.046960894525977
+O         -0.5905399345118876     -8.615929976267589     -12.168478648572194
+N         -1.749154947875647     -5.5257240627507915     -9.530160119563014
+H         -2.3404433809089626     -4.519163852792812     -11.002388198186754
+C         -2.0184544742718926     -4.414583027597698     -7.215677714359452
+O         -2.8975293900361225     -2.3475819713903103     -6.956886817742712
+H         -1.3659893866365616     -5.104205538437144     -3.5291928923045957
+O         -0.6370662916736137     6.485922905687197     1.156392687311771
+C         0.33823406230273023     7.511610632019957     2.93728464147926
+H         0.5271431135583744     10.94254223822092     1.3246807167535106
+N         0.9399074266759562     10.01038614249224     2.903277493352909
+C         2.085045431702259     11.383056803680395     4.8181395412873105
+H         0.5448715994550634     4.446884316916291     5.199389909646401
+N         0.9230745306797792     6.301943331282166     5.107028515859736
+O         2.522598125119332     13.570920541894345     4.535762354976662
+C         2.0599158592969853     7.498855953677882     7.107622183899038
+C         2.6701320057087297     9.930633465746194     7.103248372282375
+H         2.4242715128646894     6.30299940578424     8.701126477613599
+C         3.91385834682644     11.283239177590344     9.258659441896786
+H         2.7533915488264227     12.84102060882896     9.898965539686575
+H         4.231730004652967     10.012072338188071     10.828649028926826
+H         5.710074730779311     12.069676248340633     8.676510891212807
+
+                       ========================================          
+                                END COORDINATE ANALYSIS                  
+                       ========================================          
+SCF Options:
+------------------------------
+Density Fitting: true
+Contraction Mode: BLAS
+Integral Load: static
+Guess: hcore
+Energy Convergence: 1.0e-6
+Density Convergence: 1.0e-6
+DF Energy Convergence: 1.0e-6
+DF Density Convergence: 1.0e-6
+Max Iterations: 50
+DF Max Iterations: 50
+------------------------------
+InexactError: trunc(Int32, 2153335492)
+Stacktrace:
+  [1] throw_inexacterror(f::Symbol, #unused#::Type{Int32}, val::Int64)
+    @ Core ./boot.jl:634
+  [2] checked_trunc_sint
+    @ ./boot.jl:656 [inlined]
+  [3] toInt32
+    @ ./boot.jl:693 [inlined]
+  [4] Int32
+    @ ./boot.jl:783 [inlined]
+  [5] convert
+    @ ./number.jl:7 [inlined]
+  [6] setindex!
+    @ ./array.jl:969 [inlined]
+  [7] _unsafe_copyto!(dest::Vector{Int32}, doffs::Int64, src::Vector{Int64}, soffs::Int64, n::Int64)
+    @ Base ./array.jl:250
+  [8] unsafe_copyto!
+    @ ./array.jl:304 [inlined]
+  [9] _copyto_impl!
+    @ ./array.jl:327 [inlined]
+ [10] copyto!
+    @ ./array.jl:314 [inlined]
+ [11] copyto!
+    @ ./array.jl:339 [inlined]
+ [12] copyto_axcheck!
+    @ ./abstractarray.jl:1180 [inlined]
+ [13] Vector{Int32}(x::Vector{Int64})
+    @ Base ./array.jl:621
+ [14] convert
+    @ ./array.jl:613 [inlined]
+ [15] VBuffer(arr::Array{Float64, 3}, counts::Vector{Int64})
+    @ MPI ~/.julia/packages/MPI/lHqju/src/buffers.jl:266
+ [16] gather_and_reduce_three_center_integrals(three_center_integrals::Array{Float64, 3}, load_balance_indicies::Vector{Tuple{Vector{Int64}, Vector{Int64}}}, rank_basis_indicies::Vector{Int64}, comm::MPI.Comm)
+    @ JuliaChem.JCRHF.Energy ~/source/JuliaChem.jl/src/rhf/energy/DensityFitting/ThreeCenterIntegrals.jl:159
+ [17] calculate_three_center_integrals_static
+    @ ~/source/JuliaChem.jl/src/rhf/energy/DensityFitting/ThreeCenterIntegrals.jl:148 [inlined]
+ [18] calculate_three_center_integrals
+    @ ~/source/JuliaChem.jl/src/rhf/energy/DensityFitting/ThreeCenterIntegrals.jl:28 [inlined]
+ [19] df_rhf_fock_build_BLAS!
+    @ ~/source/JuliaChem.jl/src/rhf/energy/DensityFitting/DensityFitting.jl:101 [inlined]
+ [20] df_rhf_fock_build!(scf_data::JuliaChem.Shared.SCFData, jeri_engine_thread::Vector{JuliaChem.JERI.DFRHFTEIEngineAllocated}, basis_sets::JuliaChem.JCModules.CalculationBasisSets, occupied_orbital_coefficients::Matrix{Float64}, iteration::Int64, scf_options::JuliaChem.Shared.SCFOptions)
+    @ JuliaChem.JCRHF.Energy ~/source/JuliaChem.jl/src/rhf/energy/DensityFitting/DensityFitting.jl:22
+ [21] scf_cycles_kernel(F::Matrix{Float64}, D::Matrix{Float64}, W::Matrix{Float64}, C::Matrix{Float64}, E::Float64, H::Matrix{Float64}, ortho::Matrix{Float64}, S::Matrix{Float64}, E_nuc::Float64, E_elec::Float64, E_old::Float64, basis_sets::JuliaChem.JCModules.CalculationBasisSets, F_array::Vector{Matrix{Float64}}, e_array::Vector{Matrix{Float64}}, e_array_old::Vector{Matrix{Float64}}, F_array_old::Vector{Matrix{Float64}}, F_eval::Vector{Float64}, F_evec::Matrix{Float64}, F_old::Matrix{Float64}, workspace_a::Matrix{Float64}, workspace_b::Matrix{Float64}, workspace_c::Vector{Matrix{Float64}}, ΔF::Matrix{Float64}, F_cumul::Matrix{Float64}, D_old::Matrix{Float64}, ΔD::Matrix{Float64}, D_input::Matrix{Float64}, FDS::Matrix{Float64}, schwarz_bounds::Matrix{Float64}, Dsh::Matrix{Float64}; output::Int64, debug::Bool, ndiis::Int64, dele::Float64, rmsd::Float64, fdiff::Bool, scf_options::JuliaChem.Shared.SCFOptions, timings::JuliaChem.Shared.JCTiming)
+    @ JuliaChem.JCRHF.Energy ~/source/JuliaChem.jl/src/rhf/energy/SCF.jl:480
+ [22] scf_cycles_kernel
+    @ ~/source/JuliaChem.jl/src/rhf/energy/SCF.jl:333 [inlined]
+ [23] scf_cycles(F::Matrix{Float64}, D::Matrix{Float64}, W::Matrix{Float64}, C::Matrix{Float64}, E::Float64, H::Matrix{Float64}, ortho::Matrix{Float64}, S::Matrix{Float64}, F_eval::Vector{Float64}, F_evec::Matrix{Float64}, F_old::Matrix{Float64}, workspace_a::Matrix{Float64}, workspace_b::Matrix{Float64}, workspace_c::Vector{Matrix{Float64}}, E_nuc::Float64, E_elec::Float64, E_old::Float64, basis_sets::JuliaChem.JCModules.CalculationBasisSets; output::Int64, debug::Bool, ndiis::Int64, dele::Float64, rmsd::Float64, fdiff::Bool, scf_options::JuliaChem.Shared.SCFOptions, timings::JuliaChem.Shared.JCTiming)
+    @ JuliaChem.JCRHF.Energy ~/source/JuliaChem.jl/src/rhf/energy/SCF.jl:314
+ [24] scf_cycles
+    @ ~/source/JuliaChem.jl/src/rhf/energy/SCF.jl:257 [inlined]
+ [25] rhf_kernel(mol::JuliaChem.JCModules.Molecule, basis_sets::JuliaChem.JCModules.CalculationBasisSets; output::Int64, debug::Bool, ndiis::Int64, dele::Float64, rmsd::Float64, fdiff::Bool, scf_options::JuliaChem.Shared.SCFOptions, timings::JuliaChem.Shared.JCTiming)
+    @ JuliaChem.JCRHF.Energy ~/source/JuliaChem.jl/src/rhf/energy/SCF.jl:188
+ [26] rhf_kernel
+    @ ~/source/JuliaChem.jl/src/rhf/energy/SCF.jl:62 [inlined]
+ [27] rhf_energy(mol::JuliaChem.JCModules.Molecule, basis_sets::JuliaChem.JCModules.CalculationBasisSets, scf_flags::Dict{String, Any}; output::Int64)
+    @ JuliaChem.JCRHF.Energy ~/source/JuliaChem.jl/src/rhf/energy/SCF.jl:37
+ [28] rhf_energy
+    @ ~/source/JuliaChem.jl/src/rhf/energy/SCF.jl:15 [inlined]
+ [29] run(mol::JuliaChem.JCModules.Molecule, basis_sets::JuliaChem.JCModules.CalculationBasisSets, scf_flags::Dict{String, Any}; output::Int64)
+    @ JuliaChem.JCRHF.Energy ~/source/JuliaChem.jl/src/rhf/energy/Energy.jl:67
+ [30] macro expansion
+    @ ~/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/benchmark.jl:19 [inlined]
+ [31] macro expansion
+    @ ./timing.jl:273 [inlined]
+ [32] run_julia_chem(molecule::Dict{Any, Any}, driver::String, model::Dict{Any, Any}, keywords::Dict{Any, Any})
+    @ Main ~/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/benchmark.jl:17
+ [33] run_df_rhf(input_file::String, basis::String, auxilliary_basis::String, df_is_guess::Bool, guess::String, contraction_mode::String, load::String)
+    @ Main ~/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/benchmark.jl:79
+ [34] do_named_run_dfrhf(test_results::Dict{Any, Any}, iter::Int64, name::String, input_file_path::String, basis::String, aux_basis::String, guess::String, df_is_guess::Bool, contraction_mode::String, load::String)
+    @ Main ~/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/benchmark.jl:138
+ [35] run_test(input_file_path::String, results_file_output::String, number_of_samples::Int64, basis::String, aux_basis::String, startup_file_path::String)
+    @ Main ~/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/density-fitting-vs-rhf.jl:26
+ [36] main()
+    @ Main ~/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/density-fitting-vs-rhf.jl:67
+ [37] top-level scope
+    @ ~/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/density-fitting-vs-rhf.jl:73
+ [38] include(mod::Module, _path::String)
+    @ Base ./Base.jl:457
+ [39] exec_options(opts::Base.JLOptions)
+    @ Base ./client.jl:307
+ [40] _start()
+    @ Base ./client.jl:522
+InexactError: trunc(Int32, 2153335492)
+Stacktrace:
+  [1] throw_inexacterror(f::Symbol, #unused#::Type{Int32}, val::Int64)
+    @ Core ./boot.jl:634
+  [2] checked_trunc_sint
+    @ ./boot.jl:656 [inlined]
+  [3] toInt32
+    @ ./boot.jl:693 [inlined]
+  [4] Int32
+    @ ./boot.jl:783 [inlined]
+  [5] convert
+    @ ./number.jl:7 [inlined]
+  [6] setindex!
+    @ ./array.jl:969 [inlined]
+  [7] _unsafe_copyto!(dest::Vector{Int32}, doffs::Int64, src::Vector{Int64}, soffs::Int64, n::Int64)
+    @ Base ./array.jl:250
+  [8] unsafe_copyto!
+    @ ./array.jl:304 [inlined]
+  [9] _copyto_impl!
+    @ ./array.jl:327 [inlined]
+ [10] copyto!
+    @ ./array.jl:314 [inlined]
+ [11] copyto!
+    @ ./array.jl:339 [inlined]
+ [12] copyto_axcheck!
+    @ ./abstractarray.jl:1180 [inlined]
+ [13] Vector{Int32}(x::Vector{Int64})
+    @ Base ./array.jl:621
+ [14] convert
+    @ ./array.jl:613 [inlined]
+ [15] VBuffer(arr::Array{Float64, 3}, counts::Vector{Int64})
+    @ MPI ~/.julia/packages/MPI/lHqju/src/buffers.jl:266
+ [16] gather_and_reduce_three_center_integrals(three_center_integrals::Array{Float64, 3}, load_balance_indicies::Vector{Tuple{Vector{Int64}, Vector{Int64}}}, rank_basis_indicies::Vector{Int64}, comm::MPI.Comm)
+    @ JuliaChem.JCRHF.Energy ~/source/JuliaChem.jl/src/rhf/energy/DensityFitting/ThreeCenterIntegrals.jl:159
+ [17] calculate_three_center_integrals_static
+    @ ~/source/JuliaChem.jl/src/rhf/energy/DensityFitting/ThreeCenterIntegrals.jl:148 [inlined]
+ [18] calculate_three_center_integrals
+    @ ~/source/JuliaChem.jl/src/rhf/energy/DensityFitting/ThreeCenterIntegrals.jl:28 [inlined]
+ [19] df_rhf_fock_build_BLAS!
+    @ ~/source/JuliaChem.jl/src/rhf/energy/DensityFitting/DensityFitting.jl:101 [inlined]
+ [20] df_rhf_fock_build!(scf_data::JuliaChem.Shared.SCFData, jeri_engine_thread::Vector{JuliaChem.JERI.DFRHFTEIEngineAllocated}, basis_sets::JuliaChem.JCModules.CalculationBasisSets, occupied_orbital_coefficients::Matrix{Float64}, iteration::Int64, scf_options::JuliaChem.Shared.SCFOptions)
+    @ JuliaChem.JCRHF.Energy ~/source/JuliaChem.jl/src/rhf/energy/DensityFitting/DensityFitting.jl:22
+ [21] scf_cycles_kernel(F::Matrix{Float64}, D::Matrix{Float64}, W::Matrix{Float64}, C::Matrix{Float64}, E::Float64, H::Matrix{Float64}, ortho::Matrix{Float64}, S::Matrix{Float64}, E_nuc::Float64, E_elec::Float64, E_old::Float64, basis_sets::JuliaChem.JCModules.CalculationBasisSets, F_array::Vector{Matrix{Float64}}, e_array::Vector{Matrix{Float64}}, e_array_old::Vector{Matrix{Float64}}, F_array_old::Vector{Matrix{Float64}}, F_eval::Vector{Float64}, F_evec::Matrix{Float64}, F_old::Matrix{Float64}, workspace_a::Matrix{Float64}, workspace_b::Matrix{Float64}, workspace_c::Vector{Matrix{Float64}}, ΔF::Matrix{Float64}, F_cumul::Matrix{Float64}, D_old::Matrix{Float64}, ΔD::Matrix{Float64}, D_input::Matrix{Float64}, FDS::Matrix{Float64}, schwarz_bounds::Matrix{Float64}, Dsh::Matrix{Float64}; output::Int64, debug::Bool, ndiis::Int64, dele::Float64, rmsd::Float64, fdiff::Bool, scf_options::JuliaChem.Shared.SCFOptions, timings::JuliaChem.Shared.JCTiming)
+    @ JuliaChem.JCRHF.Energy ~/source/JuliaChem.jl/src/rhf/energy/SCF.jl:480
+ [22] scf_cycles_kernel
+    @ ~/source/JuliaChem.jl/src/rhf/energy/SCF.jl:333 [inlined]
+ [23] scf_cycles(F::Matrix{Float64}, D::Matrix{Float64}, W::Matrix{Float64}, C::Matrix{Float64}, E::Float64, H::Matrix{Float64}, ortho::Matrix{Float64}, S::Matrix{Float64}, F_eval::Vector{Float64}, F_evec::Matrix{Float64}, F_old::Matrix{Float64}, workspace_a::Matrix{Float64}, workspace_b::Matrix{Float64}, workspace_c::Vector{Matrix{Float64}}, E_nuc::Float64, E_elec::Float64, E_old::Float64, basis_sets::JuliaChem.JCModules.CalculationBasisSets; output::Int64, debug::Bool, ndiis::Int64, dele::Float64, rmsd::Float64, fdiff::Bool, scf_options::JuliaChem.Shared.SCFOptions, timings::JuliaChem.Shared.JCTiming)
+    @ JuliaChem.JCRHF.Energy ~/source/JuliaChem.jl/src/rhf/energy/SCF.jl:314
+ [24] scf_cycles
+    @ ~/source/JuliaChem.jl/src/rhf/energy/SCF.jl:257 [inlined]
+ [25] rhf_kernel(mol::JuliaChem.JCModules.Molecule, basis_sets::JuliaChem.JCModules.CalculationBasisSets; output::Int64, debug::Bool, ndiis::Int64, dele::Float64, rmsd::Float64, fdiff::Bool, scf_options::JuliaChem.Shared.SCFOptions, timings::JuliaChem.Shared.JCTiming)
+    @ JuliaChem.JCRHF.Energy ~/source/JuliaChem.jl/src/rhf/energy/SCF.jl:188
+ [26] rhf_kernel
+    @ ~/source/JuliaChem.jl/src/rhf/energy/SCF.jl:62 [inlined]
+ [27] rhf_energy(mol::JuliaChem.JCModules.Molecule, basis_sets::JuliaChem.JCModules.CalculationBasisSets, scf_flags::Dict{String, Any}; output::Int64)
+    @ JuliaChem.JCRHF.Energy ~/source/JuliaChem.jl/src/rhf/energy/SCF.jl:37
+ [28] rhf_energy
+    @ ~/source/JuliaChem.jl/src/rhf/energy/SCF.jl:15 [inlined]
+ [29] run(mol::JuliaChem.JCModules.Molecule, basis_sets::JuliaChem.JCModules.CalculationBasisSets, scf_flags::Dict{String, Any}; output::Int64)
+    @ JuliaChem.JCRHF.Energy ~/source/JuliaChem.jl/src/rhf/energy/Energy.jl:67
+ [30] macro expansion
+    @ ~/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/benchmark.jl:19 [inlined]
+ [31] macro expansion
+    @ ./timing.jl:273 [inlined]
+ [32] run_julia_chem(molecule::Dict{Any, Any}, driver::String, model::Dict{Any, Any}, keywords::Dict{Any, Any})
+    @ Main ~/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/benchmark.jl:17
+ [33] run_df_rhf(input_file::String, basis::String, auxilliary_basis::String, df_is_guess::Bool, guess::String, contraction_mode::String, load::String)
+    @ Main ~/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/benchmark.jl:79
+ [34] do_named_run_dfrhf(test_results::Dict{Any, Any}, iter::Int64, name::String, input_file_path::String, basis::String, aux_basis::String, guess::String, df_is_guess::Bool, contraction_mode::String, load::String)
+    @ Main ~/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/benchmark.jl:138
+ [35] run_test(input_file_path::String, results_file_output::String, number_of_samples::Int64, basis::String, aux_basis::String, startup_file_path::String)
+    @ Main ~/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/density-fitting-vs-rhf.jl:26
+ [36] main()
+    @ Main ~/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/density-fitting-vs-rhf.jl:67
+ [37] top-level scope
+    @ ~/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/density-fitting-vs-rhf.jl:73
+ [38] include(mod::Module, _path::String)
+    @ Base ./Base.jl:457
+ [39] exec_options(opts::Base.JLOptions)
+    @ Base ./client.jl:307
+ [40] _start()
+    @ Base ./client.jl:522
