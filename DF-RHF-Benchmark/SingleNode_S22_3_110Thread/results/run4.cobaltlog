@@ -1,0 +1,57 @@
+Jobid: 714726
+qsub --mode script -n 1 -t 1:00:00 -O density_fitting -q skylake_8180 -q skylake_8180 -n 1 -t 06:00:00 -O /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/results/run4 /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/run_jlse.sh
+Tue Oct 03 17:44:51 2023 +0000 (UTC) submitted with cwd set to: /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread
+jobid 714726 submitted from terminal /dev/pts/5
+Tue Oct 03 17:45:07 2023 +0000 (UTC) Info: user delete requested with signal SIGTERM by user ac.jhayes now pending
+Tue Oct 03 17:45:18 2023 +0000 (UTC) Info: pending user delete; releasing resources
+Tue Oct 03 17:45:19 2023 +0000 (UTC) Info: resources released; starting job epilogue scripts
+Jobid: 714728
+qsub --mode script -n 1 -t 1:00:00 -O density_fitting -q skylake_8180 -q skylake_8180 -n 1 -t 06:00:00 -O /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/results/run4 /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/run_jlse.sh
+Tue Oct 03 17:46:53 2023 +0000 (UTC) submitted with cwd set to: /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread
+jobid 714728 submitted from terminal /dev/pts/5
+Tue Oct 03 17:47:16 2023 +0000 (UTC) 
+Tue Oct 03 17:47:16 2023 +0000 (UTC) Command: '/usr/bin/ssh' 'skylake10' '/usr/libexec/cobalt/cobalt-launcher.py' '--nf' '/var/tmp/cobalt.714728' '--jobid' '714728' '--cwd' '/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread' '--env' 'COBALT_JOBID=714728' '/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/run_jlse.sh'
+Tue Oct 03 17:47:16 2023 +0000 (UTC) 
+Tue Oct 03 17:47:16 2023 +0000 (UTC) Environment:
+Tue Oct 03 17:47:16 2023 +0000 (UTC) SHELL=/bin/bash
+Tue Oct 03 17:47:16 2023 +0000 (UTC) COBALT_NODEFILE=/tmp/tmpw_LRBW
+Tue Oct 03 17:47:16 2023 +0000 (UTC) COBALT_PARTNAME=skylake10
+Tue Oct 03 17:47:16 2023 +0000 (UTC) COBALT_JOBID=714728
+Tue Oct 03 17:47:16 2023 +0000 (UTC) COBALT_STARTTIME=1696355221
+Tue Oct 03 17:47:16 2023 +0000 (UTC) LOGNAME=ac.jhayes
+Tue Oct 03 17:47:16 2023 +0000 (UTC) USER=ac.jhayes
+Tue Oct 03 17:47:16 2023 +0000 (UTC) COBALT_ENDTIME=1696376821
+Tue Oct 03 17:47:16 2023 +0000 (UTC) COBALT_PARTSIZE=1
+Tue Oct 03 17:47:16 2023 +0000 (UTC) HOME=/home/ac.jhayes
+Tue Oct 03 17:47:16 2023 +0000 (UTC) COBALT_JOBSIZE=1
+Tue Oct 03 17:47:16 2023 +0000 (UTC) 
+Tue Oct 03 17:47:16 2023 +0000 (UTC) Info: stdin received from /dev/null
+Tue Oct 03 17:47:16 2023 +0000 (UTC) Info: stdout sent to /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/results/run4.output
+Tue Oct 03 17:47:16 2023 +0000 (UTC) Info: stderr sent to /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/results/run4.error
+Tue Oct 03 17:47:16 2023 +0000 (UTC) 
+Tue Oct 03 19:25:38 2023 +0000 (UTC) Info: task completed normally with an exit code of 137; initiating job cleanup and removal
+Jobid: 714733
+qsub --mode script -n 1 -t 1:00:00 -O density_fitting -q skylake_8180 -q skylake_8180 -n 1 -t 06:00:00 -O /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/results/run4 /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/run_jlse.sh
+Tue Oct 03 19:48:35 2023 +0000 (UTC) submitted with cwd set to: /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread
+jobid 714733 submitted from terminal /dev/pts/5
+Tue Oct 03 19:48:57 2023 +0000 (UTC) 
+Tue Oct 03 19:48:57 2023 +0000 (UTC) Command: '/usr/bin/ssh' 'skylake10' '/usr/libexec/cobalt/cobalt-launcher.py' '--nf' '/var/tmp/cobalt.714733' '--jobid' '714733' '--cwd' '/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread' '--env' 'COBALT_JOBID=714733' '/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/run_jlse.sh'
+Tue Oct 03 19:48:57 2023 +0000 (UTC) 
+Tue Oct 03 19:48:57 2023 +0000 (UTC) Environment:
+Tue Oct 03 19:48:57 2023 +0000 (UTC) SHELL=/bin/bash
+Tue Oct 03 19:48:57 2023 +0000 (UTC) COBALT_NODEFILE=/tmp/tmp30aEqg
+Tue Oct 03 19:48:57 2023 +0000 (UTC) COBALT_PARTNAME=skylake10
+Tue Oct 03 19:48:57 2023 +0000 (UTC) COBALT_JOBID=714733
+Tue Oct 03 19:48:57 2023 +0000 (UTC) COBALT_STARTTIME=1696362519
+Tue Oct 03 19:48:57 2023 +0000 (UTC) LOGNAME=ac.jhayes
+Tue Oct 03 19:48:57 2023 +0000 (UTC) USER=ac.jhayes
+Tue Oct 03 19:48:57 2023 +0000 (UTC) COBALT_ENDTIME=1696384119
+Tue Oct 03 19:48:57 2023 +0000 (UTC) COBALT_PARTSIZE=1
+Tue Oct 03 19:48:57 2023 +0000 (UTC) HOME=/home/ac.jhayes
+Tue Oct 03 19:48:57 2023 +0000 (UTC) COBALT_JOBSIZE=1
+Tue Oct 03 19:48:57 2023 +0000 (UTC) 
+Tue Oct 03 19:48:57 2023 +0000 (UTC) Info: stdin received from /dev/null
+Tue Oct 03 19:48:57 2023 +0000 (UTC) Info: stdout sent to /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/results/run4.output
+Tue Oct 03 19:48:57 2023 +0000 (UTC) Info: stderr sent to /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/results/run4.error
+Tue Oct 03 19:48:57 2023 +0000 (UTC) 
+Tue Oct 03 20:56:00 2023 +0000 (UTC) Info: task completed normally with an exit code of 137; initiating job cleanup and removal
