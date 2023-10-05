@@ -1,3 +1,72 @@
+┌ Error: libmpi could not be loaded, see error message below.
+│ Use `MPIPreferences.use_system_binary` or `MPIPreferences.use_jll_binary` to reconfigure the package and then restart Julia.
+│   error =
+│    could not load library "libmpi"
+│    libmpi.so: cannot open shared object file: No such file or directory
+└ @ MPIPreferences.System ~/.julia/packages/MPIPreferences/4rwMa/src/system.jl:14
+ERROR: LoadError: InitError: could not load library "libmpi"
+libmpi.so: cannot open shared object file: No such file or directory
+Stacktrace:
+  [1] dlopen(s::String, flags::UInt32; throw_error::Bool)
+    @ Base.Libc.Libdl ./libdl.jl:117
+  [2] dlopen
+    @ ./libdl.jl:116 [inlined]
+  [3] __init__()
+    @ MPI ~/.julia/packages/MPI/lHqju/src/MPI.jl:125
+  [4] register_restored_modules(sv::Core.SimpleVector, pkg::Base.PkgId, path::String)
+    @ Base ./loading.jl:1115
+  [5] _include_from_serialized(pkg::Base.PkgId, path::String, ocachepath::String, depmods::Vector{Any})
+    @ Base ./loading.jl:1061
+  [6] _require_search_from_serialized(pkg::Base.PkgId, sourcepath::String, build_id::UInt128)
+    @ Base ./loading.jl:1506
+  [7] _require(pkg::Base.PkgId, env::String)
+    @ Base ./loading.jl:1783
+  [8] _require_prelocked(uuidkey::Base.PkgId, env::String)
+    @ Base ./loading.jl:1660
+  [9] macro expansion
+    @ ./loading.jl:1648 [inlined]
+ [10] macro expansion
+    @ ./lock.jl:267 [inlined]
+ [11] require(into::Module, mod::Symbol)
+    @ Base ./loading.jl:1611
+ [12] include(mod::Module, _path::String)
+    @ Base ./Base.jl:457
+ [13] top-level scope
+    @ ~/source/JuliaChem.jl/src/JuliaChem.jl:8
+ [14] include
+    @ ./Base.jl:457 [inlined]
+ [15] include_package_for_output(pkg::Base.PkgId, input::String, depot_path::Vector{String}, dl_load_path::Vector{String}, load_path::Vector{String}, concrete_deps::Vector{Pair{Base.PkgId, UInt128}}, source::String)
+    @ Base ./loading.jl:2045
+ [16] top-level scope
+    @ stdin:3
+during initialization of module MPI
+in expression starting at /home/ac.jhayes/source/JuliaChem.jl/src/basis/JCBasis.jl:2
+in expression starting at /home/ac.jhayes/source/JuliaChem.jl/src/JuliaChem.jl:1
+in expression starting at stdin:3
+ERROR: LoadError: Failed to precompile JuliaChem [0a8e60a0-aa30-11e9-2bf2-3fef263b0d75] to "/home/ac.jhayes/.julia/compiled/v1.9/JuliaChem/jl_8dm2tF".
+Stacktrace:
+  [1] error(s::String)
+    @ Base ./error.jl:35
+  [2] compilecache(pkg::Base.PkgId, path::String, internal_stderr::IO, internal_stdout::IO, keep_loaded_modules::Bool)
+    @ Base ./loading.jl:2296
+  [3] compilecache
+    @ ./loading.jl:2163 [inlined]
+  [4] _require(pkg::Base.PkgId, env::String)
+    @ Base ./loading.jl:1805
+  [5] _require_prelocked(uuidkey::Base.PkgId, env::String)
+    @ Base ./loading.jl:1660
+  [6] macro expansion
+    @ ./loading.jl:1648 [inlined]
+  [7] macro expansion
+    @ ./lock.jl:267 [inlined]
+  [8] require(into::Module, mod::Symbol)
+    @ Base ./loading.jl:1611
+  [9] include(fname::String)
+    @ Base.MainInclude ./client.jl:478
+ [10] top-level scope
+    @ ~/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_BLAS_vs_Tenop/density-fitting-vs-rhf.jl:1
+in expression starting at /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/benchmark.jl:4
+in expression starting at /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_BLAS_vs_Tenop/density-fitting-vs-rhf.jl:1
 loading depenency gcc module
 loading depenency cuda module
 

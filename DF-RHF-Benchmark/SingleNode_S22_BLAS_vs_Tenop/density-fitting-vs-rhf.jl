@@ -22,7 +22,7 @@ function run_files(input_file_path:: String, results_file_output::String, number
 
     RHF_HCORE_STATIC = "RHF_HCORE_STATIC"
     DF_RHF_BLAS_STATIC = "DF_RHF_BLAS_STATIC"
-    DF_RHF_TENOP_STATIC = "DF_RHF_BLAS_STATIC"
+    DF_RHF_TENOP_STATIC = "DF_RHF_TENOP_STATIC"
 
 
     test_results[RHF_HCORE_STATIC] = Dict()
@@ -72,7 +72,7 @@ function main()
 
     JuliaChem.initialize()
 
-    for s22_number in 1:22
+    for s22_number in 13:22
         output_file_path = joinpath(@__DIR__, "results/S22_BLASvTensor_22_$(s22_number).data")
         run_files(inputs_dir, s22_number, output_file_path, number_of_samples)
     end
