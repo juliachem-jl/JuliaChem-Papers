@@ -26,7 +26,7 @@ function run_test(input_file_path:: String, results_file_output::String, number_
         do_named_run_dfrhf(test_results, iter, DF_RHF_BLAS, input_file_path, basis, aux_basis, guess, false, contraction_mode_BLAS, dynamic_load)
        
         run_df_rhf(startup_file_path, start_up_basis, start_up_aux_basis, true, guess, contraction_mode_BLAS, dynamic_load)
-        do_named_run_dfrhf(test_results, iter, DF_RHF_BLAS, input_file_path, basis, aux_basis, guess, true, contraction_mode_BLAS, dynamic_load)
+        do_named_run_dfrhf(test_results, iter, DF_GUESS, input_file_path, basis, aux_basis, guess, true, contraction_mode_BLAS, dynamic_load)
        
         run_rhf(startup_file_path, start_up_basis, guess, dynamic_load)
         do_named_run_rhf(test_results, iter, RHF_HCORE, input_file_path, basis, guess, dynamic_load)
@@ -61,7 +61,7 @@ function main()
 
     JuliaChem.initialize()
     found_start_file = false
-    for file in input_file_paths[3:3]
+    for file in input_file_paths[25:end]
         file_name = split(file, "/")[end]
         file_name = split(file_name, ".")[1]
         run_test(file, joinpath(@__DIR__, "results/$(file_name)_results.data"), number_of_samples,"6-311++G(2d,2p)", "aug-cc-pVTZ-JKFIT", startup_file_path)

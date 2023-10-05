@@ -2,17 +2,235 @@ Testing the following JuliaChem Version
 Testing the following JuliaChem Version
 Status `~/.julia/environments/v1.9/Project.toml`
   [0a8e60a0] JuliaChem v0.2.0 `../../../source/JuliaChem.jl`
-["/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/2-pyrodixine_2-aminopyridine_2.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/2-pyrodixine_2_2-aminopyridine.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/adenine_thymine_2.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/ammonia_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_2_ammonia.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_2_hcn.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_2_methane.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_2_water.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_ammonia_2.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_hcn_2.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_methane_2.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_sandwich_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_t_shaped_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_water_2.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/ethene_2_ethyne.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/ethene_ethyne_2.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/ethene_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/formamide_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/formic_acid_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/indole_benzene_2_stacked.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/indole_benzene_2_t_shaped.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/methane_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/phenol_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/pyrazine_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/uracil_trimer.json"]
 Status `~/.julia/environments/v1.9/Project.toml`
   [0a8e60a0] JuliaChem v0.2.0 `../../../source/JuliaChem.jl`
 ["/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/2-pyrodixine_2-aminopyridine_2.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/2-pyrodixine_2_2-aminopyridine.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/adenine_thymine_2.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/ammonia_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_2_ammonia.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_2_hcn.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_2_methane.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_2_water.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_ammonia_2.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_hcn_2.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_methane_2.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_sandwich_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_t_shaped_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_water_2.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/ethene_2_ethyne.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/ethene_ethyne_2.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/ethene_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/formamide_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/formic_acid_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/indole_benzene_2_stacked.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/indole_benzene_2_t_shaped.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/methane_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/phenol_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/pyrazine_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/uracil_trimer.json"]
-Running RHF vs DF-RHF vs DF guess RHF test: /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/adenine_thymine_2.json
+["/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/2-pyrodixine_2-aminopyridine_2.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/2-pyrodixine_2_2-aminopyridine.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/adenine_thymine_2.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/ammonia_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_2_ammonia.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_2_hcn.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_2_methane.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_2_water.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_ammonia_2.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_hcn_2.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_methane_2.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_sandwich_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_t_shaped_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/benzene_water_2.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/ethene_2_ethyne.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/ethene_ethyne_2.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/ethene_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/formamide_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/formic_acid_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/indole_benzene_2_stacked.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/indole_benzene_2_t_shaped.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/methane_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/phenol_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/pyrazine_trimer.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/uracil_trimer.json"]
+Running RHF vs DF-RHF vs DF guess RHF test: /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/uracil_trimer.json
  
-Running RHF vs DF-RHF vs DF guess RHF test: /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/adenine_thymine_2.json
+Running RHF vs DF-RHF vs DF guess RHF test: /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/../S22_3/6-311++G_2d_2p/uracil_trimer.json
 Number of worker processes: 2
 Number of threads per process: 55
 Number of threads in total: 110
 using non default contraction mode BLAS
+using non default contraction mode BLAS
+---------------------------------------------------------------------------------
+                       ========================================          
+                             MOLECULAR COORDINATE ANALYSIS               
+                       ========================================          
+
+----------------------------------------          
+         Printing coordinates                     
+            in xyz format...                      
+----------------------------------------          
+ 
+
+3
+
+O         0.0     -0.14320516549977125     0.0
+H         1.638033383417192     1.1365739651651092     0.0
+H         -1.638033383417192     1.1365739651651092     0.0
+
+                       ========================================          
+                                END COORDINATE ANALYSIS                  
+                       ========================================          
+SCF Options:
+------------------------------
+Density Fitting: true
+Contraction Mode: BLAS
+Integral Load: static
+Guess: hcore
+Energy Convergence: 1.0e-6
+Density Convergence: 1.0e-6
+DF Energy Convergence: 1.0e-6
+DF Density Convergence: 1.0e-6
+Max Iterations: 40
+DF Max Iterations: 40
+------------------------------
+ 
+----------------------------------------
+   The SCF calculation has converged!   
+----------------------------------------
+Total SCF Energy: -75.9525127825 h
+ 
+  5.666985 seconds (3.44 M allocations: 230.189 MiB, 0.68% gc time, 415.53% compilation time)
+  5.824528 seconds (3.54 M allocations: 237.035 MiB, 1.26% gc time, 451.13% compilation time)
+  1           O           8.777773          -0.777773     
+  2           H           0.611113          0.388887     
+  3           H           0.611113          0.388887     
+
+          -0.000000   2.663239    0.000000    2.663239     
+
+Running DF_RHF_BLAS test: 1
+using non default contraction mode BLAS
+  1           O           8.777773          -0.777773     
+  2           H           0.611113          0.388887     
+  3           H           0.611113          0.388887     
+
+          -0.000000   2.663239    0.000000    2.663239     
+
+Running DF_RHF_BLAS test: 1
+ 
+Number of worker processes: 2
+Number of threads per process: 55
+Number of threads in total: 110
+using non default contraction mode BLAS
+
+---------------------------------------------------------------------------------
+                       ========================================          
+                             MOLECULAR COORDINATE ANALYSIS               
+                       ========================================          
+
+----------------------------------------          
+         Printing coordinates                     
+            in xyz format...                      
+----------------------------------------          
+ 
+36
+
+O         0.08213393746541664     -2.1522333118540877     -0.0
+C         1.589437307830546     -0.449012965562845     -0.0
+N         4.122381324273123     -0.8633379103991676     0.0
+C         5.834580276894897     1.0590111884348907     0.0
+C         5.145907945604407     3.4734054635760456     -0.0
+C         2.46632787420776     4.076989994390106     0.0
+N         0.8743827112025888     2.014746594532487     0.0
+O         1.6233531130277192     6.1788890199008275     0.0
+H         6.4779069176167505     4.988648178472772     0.0
+H         4.68935214932446     -2.669950102198844     0.0
+H         -0.9901336307547277     2.3700297658517666     0.0
+H         7.774326216982471     0.4790510354979123     0.0
+O         5.390606355987639     -6.183447333174397     0.0
+C         3.842109992478329     -7.8515041944013735     -0.0
+N         1.3220383576617258     -7.407582653674934     0.0
+C         -0.41643135172437695     -9.314453326307255     -0.0
+C         0.22931222718186905     -11.739431862219341     0.0
+C         2.9005007781449033     -12.40598084917329     -0.0
+N         4.512922657251461     -10.330289444870619     -0.0
+O         3.7433552106447303     -14.489156932769502     -0.0
+H         -1.1337106560503512     -13.22715235139507     0.0
+H         0.7729572552195825     -5.592124123513729     0.0
+H         6.356882728477897     -10.691571908496133     -0.0
+H         -2.3463975038346088     -8.703393845075956     -0.0
+O         -2.899757332928837     12.127325595586596     -0.0
+C         -4.347033709416923     10.411725717277662     -0.0
+N         -6.917473121832204     10.779112767040692     -0.0
+H         -7.4780074978394975     12.565882000899377     -0.0
+H         -10.566002489776276     9.3941654637457     -0.0
+C         -8.617268296118029     8.843779246427601     0.0
+C         -7.896886666621503     6.442012171359007     0.0
+H         -9.210538932848701     4.91096394080186     -0.0
+O         -4.363020814894625     3.761948961466956     -0.0
+C         -5.204500003275312     5.866740340347363     0.0
+N         -3.6296747236608407     7.930668378388653     -0.0
+H         -1.7631219940818954     7.587502613494554     -0.0
+
+                       ========================================          
+                                END COORDINATE ANALYSIS                  
+                       ========================================          
+SCF Options:
+------------------------------
+Density Fitting: true
+Contraction Mode: BLAS
+Integral Load: static
+Guess: hcore
+Energy Convergence: 1.0e-6
+Density Convergence: 1.0e-6
+DF Energy Convergence: 1.0e-6
+DF Density Convergence: 1.0e-6
+Max Iterations: 50
+DF Max Iterations: 50
+------------------------------
+ 
+----------------------------------------
+   The SCF calculation has converged!   
+----------------------------------------
+Total SCF Energy: -1237.8407930994 h
+ 
+112.609548 seconds (20.54 M allocations: 58.878 GiB, 0.27% gc time, 0.02% compilation time)
+112.724270 seconds (21.46 M allocations: 59.774 GiB, 0.30% gc time, 0.02% compilation time)
+  1           O           8.599327          -0.599327     
+  2           C           5.413287          0.586713     
+  3           N           7.357471          -0.357471     
+  4           C           5.885286          0.114714     
+  5           C           6.265086          -0.265086     
+  6           C           5.503775          0.496225     
+  7           N           7.469597          -0.469597     
+  8           O           8.540603          -0.540603     
+  9           H           0.871756          0.128244     
+  10           H           0.614088          0.385912     
+  11           H           0.622719          0.377281     
+  12           H           0.857702          0.142298     
+  13           O           8.614400          -0.614400     
+  14           C           5.415003          0.584997     
+  15           N           7.335598          -0.335598     
+  16           C           5.897008          0.102992     
+  17           C           6.150547          -0.150547     
+  18           C           5.643844          0.356156     
+  19           N           7.330946          -0.330946     
+  20           O           8.534180          -0.534180     
+  21           H           0.869531          0.130469     
+  22           H           0.614470          0.385530     
+  23           H           0.748874          0.251126     
+  24           H           0.856382          0.143618     
+  25           O           8.558752          -0.558752     
+  26           C           5.555041          0.444959     
+  27           N           7.223446          -0.223446     
+  28           H           0.766261          0.233739     
+  29           H           0.859654          0.140346     
+  30           C           5.899993          0.100007     
+  31           C           6.279154          -0.279154     
+  32           H           0.878879          0.121121     
+  33           O           8.555872          -0.555872     
+  34           C           5.407217          0.592783     
+  35           N           7.383743          -0.383743     
+  36           H           0.620506          0.379494     
+
+  1           O           8.599327          -0.599327     
+  2           C           5.413287          0.586713     
+  3           N           7.357471          -0.357471     
+  4           C           5.885286          0.114714     
+  5           C           6.265086          -0.265086     
+  6           C           5.503775          0.496225     
+  7           N           7.469597          -0.469597     
+  8           O           8.540603          -0.540603     
+  9           H           0.871756          0.128244     
+  10           H           0.614088          0.385912     
+  11           H           0.622719          0.377281     
+  12           H           0.857702          0.142298     
+  13           O           8.614400          -0.614400     
+  14           C           5.415003          0.584997     
+  15           N           7.335598          -0.335598     
+  16           C           5.897008          0.102992     
+  17           C           6.150547          -0.150547     
+  18           C           5.643844          0.356156     
+  19           N           7.330946          -0.330946     
+  20           O           8.534180          -0.534180     
+  21           H           0.869531          0.130469     
+  22           H           0.614470          0.385530     
+  23           H           0.748874          0.251126     
+  24           H           0.856382          0.143618     
+  25           O           8.558752          -0.558752     
+  26           C           5.555041          0.444959     
+  27           N           7.223446          -0.223446     
+  28           H           0.766261          0.233739     
+  29           H           0.859654          0.140346     
+  30           C           5.899993          0.100007     
+  31           C           6.279154          -0.279154     
+  32           H           0.878879          0.121121     
+  33           O           8.555872          -0.555872     
+  34           C           5.407217          0.592783     
+  35           N           7.383743          -0.383743     
+  36           H           0.620506          0.379494     
+
+          -4.348013   2.409055    0.000000    4.970791     
+
+          -4.348013   2.409055    0.000000    4.970791     
+
+ 
+Number of worker processes: 2
+Number of threads per process: 55
+Number of threads in total: 110
 using non default contraction mode BLAS
 ---------------------------------------------------------------------------------
                        ========================================          
@@ -33,43 +251,44 @@ H         -1.638033383417192     1.1365739651651092     0.0
                        ========================================          
                                 END COORDINATE ANALYSIS                  
                        ========================================          
-
 SCF Options:
 ------------------------------
-Density Fitting: true
+Density Fitting: false
 Contraction Mode: BLAS
 Integral Load: static
-Guess: hcore
+Guess: df
 Energy Convergence: 1.0e-6
 Density Convergence: 1.0e-6
-DF Energy Convergence: 1.0e-6
-DF Density Convergence: 1.0e-6
+DF Energy Convergence: 0.001
+DF Density Convergence: 0.001
 Max Iterations: 40
 DF Max Iterations: 40
 ------------------------------
+using non default contraction mode BLAS
+
  
-----------------------------------------
+----------------------------------------  1.006779 seconds (1.75 M allocations: 117.819 MiB, 1655.32% compilation time)
+
    The SCF calculation has converged!   
 ----------------------------------------
-Total SCF Energy: -75.9525127825 h
- 
-  5.587950 seconds (3.46 M allocations: 231.443 MiB, 1.37% gc time, 508.10% compilation time)
-  5.824140 seconds (3.54 M allocations: 237.044 MiB, 1.06% gc time, 442.42% compilation time)
-  1           O           8.777773          -0.777773     
-  2           H           0.611113          0.388887     
-  3           H           0.611113          0.388887     
+Total SCF Energy: -75.9525290416 h
+  1           O           8.777778          -0.777778     
+   2           H           0.611111          0.388889     
 
-          -0.000000   2.663239    0.000000    2.663239     
+  3           H           0.611111          0.388889     
 
-Running DF_RHF_BLAS test: 1
+  1.032969 seconds (1.75 M allocations: 117.801 MiB, 1580.39% compilation time)          -0.000000   2.663249    0.000000    2.663249     
+
+
+Running DF_RHF_GUESS test: 1
+  1           O           8.777778          -0.777778     
+  2           H           0.611111          0.388889     
+  3           H           0.611111          0.388889     
+
+          -0.000000   2.663249    0.000000    2.663249     
+
+Running DF_RHF_GUESS test: 1
 using non default contraction mode BLAS
-  1           O           8.777773          -0.777773     
-  2           H           0.611113          0.388887     
-  3           H           0.611113          0.388887     
-
-          -0.000000   2.663239    0.000000    2.663239     
-
-Running DF_RHF_BLAS test: 1
  
 Number of worker processes: 2
 Number of threads per process: 55
@@ -86,53 +305,478 @@ using non default contraction mode BLAS
             in xyz format...                      
 ----------------------------------------          
  
-45
+36
 
-N         -1.271297755482793     1.1129178931257466     0.6572271208038272
-C         -1.8126551528603854     -0.6240116827773488     -1.1520396484592934
-H         -2.323379246324627     -0.10011417263653666     -3.0360892343624624
-N         -1.632989001799382     -2.9198400721210507     -0.3730758462701167
-C         -0.928214461443332     -2.703141978118161     2.1309608941662264
-C         -0.4549942544906571     -4.456016640496759     4.037258970375637
-N         -0.604165949822175     -6.967979236978545     3.660424493295616
-H         -0.5628751788538823     -8.069147078447331     5.175079971684261
-H         -1.5217601192566539     -7.5903943759004004     2.1531311783514395
-N         0.2094029587397716     -3.616383108181979     6.300747551791885
-C         0.39166464787799293     -1.1547911063133989     6.659890388663556
-H         0.9428268904326063     -0.5884986280740525     8.528825418883375
-N         -0.021202574047702205     0.6727047533232287     5.036314420433784
-C         -0.6920396550254582     -0.20040029165661433     2.7763019024776368
-H         -1.2422097353116557     2.9971387930831956     0.4879461337080033
-N         -1.2029219121298036     -5.855061930639663     -5.257087195986773
-C         -0.13604541127715708     -8.190945803718622     -5.5865085975121795
-H         0.4630335199416358     -9.09241669458764     -3.873691205415786
-C         0.1569353505047702     -9.28001015848385     -7.826693383805507
-C         1.3241856166246952     -11.827716985140245     -8.238626813697039
-H         0.00926499692810101     -13.08252224227035     -9.176907020590086
-H         2.975418580730649     -11.68053627733042     -9.437538974057624
-H         1.8802960048219277     -12.669541952558605     -6.459401648873323
-C         -0.7205492803384648     -7.872778976550963     -10.046960894525977
-O         -0.5905399345118876     -8.615929976267589     -12.168478648572194
-N         -1.749154947875647     -5.5257240627507915     -9.530160119563014
-H         -2.3404433809089626     -4.519163852792812     -11.002388198186754
-C         -2.0184544742718926     -4.414583027597698     -7.215677714359452
-O         -2.8975293900361225     -2.3475819713903103     -6.956886817742712
-H         -1.3659893866365616     -5.104205538437144     -3.5291928923045957
-O         -0.6370662916736137     6.485922905687197     1.156392687311771
-C         0.33823406230273023     7.511610632019957     2.93728464147926
-H         0.5271431135583744     10.94254223822092     1.3246807167535106
-N         0.9399074266759562     10.01038614249224     2.903277493352909
-C         2.085045431702259     11.383056803680395     4.8181395412873105
-H         0.5448715994550634     4.446884316916291     5.199389909646401
-N         0.9230745306797792     6.301943331282166     5.107028515859736
-O         2.522598125119332     13.570920541894345     4.535762354976662
-C         2.0599158592969853     7.498855953677882     7.107622183899038
-C         2.6701320057087297     9.930633465746194     7.103248372282375
-H         2.4242715128646894     6.30299940578424     8.701126477613599
-C         3.91385834682644     11.283239177590344     9.258659441896786
-H         2.7533915488264227     12.84102060882896     9.898965539686575
-H         4.231730004652967     10.012072338188071     10.828649028926826
-H         5.710074730779311     12.069676248340633     8.676510891212807
+O         0.08213393746541664     -2.1522333118540877     -0.0
+C         1.589437307830546     -0.449012965562845     -0.0
+N         4.122381324273123     -0.8633379103991676     0.0
+C         5.834580276894897     1.0590111884348907     0.0
+C         5.145907945604407     3.4734054635760456     -0.0
+C         2.46632787420776     4.076989994390106     0.0
+N         0.8743827112025888     2.014746594532487     0.0
+O         1.6233531130277192     6.1788890199008275     0.0
+H         6.4779069176167505     4.988648178472772     0.0
+H         4.68935214932446     -2.669950102198844     0.0
+H         -0.9901336307547277     2.3700297658517666     0.0
+H         7.774326216982471     0.4790510354979123     0.0
+O         5.390606355987639     -6.183447333174397     0.0
+C         3.842109992478329     -7.8515041944013735     -0.0
+N         1.3220383576617258     -7.407582653674934     0.0
+C         -0.41643135172437695     -9.314453326307255     -0.0
+C         0.22931222718186905     -11.739431862219341     0.0
+C         2.9005007781449033     -12.40598084917329     -0.0
+N         4.512922657251461     -10.330289444870619     -0.0
+O         3.7433552106447303     -14.489156932769502     -0.0
+H         -1.1337106560503512     -13.22715235139507     0.0
+H         0.7729572552195825     -5.592124123513729     0.0
+H         6.356882728477897     -10.691571908496133     -0.0
+H         -2.3463975038346088     -8.703393845075956     -0.0
+O         -2.899757332928837     12.127325595586596     -0.0
+C         -4.347033709416923     10.411725717277662     -0.0
+N         -6.917473121832204     10.779112767040692     -0.0
+H         -7.4780074978394975     12.565882000899377     -0.0
+H         -10.566002489776276     9.3941654637457     -0.0
+C         -8.617268296118029     8.843779246427601     0.0
+C         -7.896886666621503     6.442012171359007     0.0
+H         -9.210538932848701     4.91096394080186     -0.0
+O         -4.363020814894625     3.761948961466956     -0.0
+C         -5.204500003275312     5.866740340347363     0.0
+N         -3.6296747236608407     7.930668378388653     -0.0
+H         -1.7631219940818954     7.587502613494554     -0.0
+
+                       ========================================          
+                                END COORDINATE ANALYSIS                  
+                       ========================================          
+SCF Options:
+------------------------------
+Density Fitting: false
+Contraction Mode: BLAS
+Integral Load: static
+Guess: df
+Energy Convergence: 1.0e-6
+Density Convergence: 1.0e-6
+DF Energy Convergence: 0.001
+DF Density Convergence: 0.001
+Max Iterations: 50
+DF Max Iterations: 50
+------------------------------
+ 
+----------------------------------------
+   The SCF calculation has converged!   
+----------------------------------------
+Total SCF Energy: -1237.8411259423 h
+ 
+197.605128 seconds (21.57 M allocations: 59.135 GiB, 0.24% gc time, 0.03% compilation time)
+197.747232 seconds (22.49 M allocations: 60.031 GiB, 0.10% gc time, 0.03% compilation time)
+  1           O           8.599439          -0.599439     
+  2           C           5.412780          0.587220     
+  3           N           7.357863          -0.357863     
+  4           C           5.885056          0.114944     
+  5           C           6.265282          -0.265282     
+  6           C           5.503322          0.496678     
+  7           N           7.470077          -0.470077     
+  8           O           8.540752          -0.540752     
+  9           H           0.871682          0.128318     
+  10           H           0.614048          0.385952     
+  11           H           0.622687          0.377313     
+  12           H           0.857712          0.142288     
+  13           O           8.614517          -0.614517     
+  14           C           5.414502          0.585498     
+  15           N           7.336051          -0.336051     
+  16           C           5.896879          0.103121     
+  17           C           6.150419          -0.150419     
+  18           C           5.643650          0.356350     
+  19           N           7.331253          -0.331253     
+  20           O           8.534320          -0.534320     
+  21           H           0.869462          0.130538     
+  22           H           0.614428          0.385572     
+  23           H           0.748904          0.251096     
+  24           H           0.856395          0.143605     
+  25           O           8.558857          -0.558857     
+  26           C           5.554615          0.445385     
+  27           N           7.223712          -0.223712     
+  28           H           0.766279          0.233721     
+  29           H           0.859663          0.140337     
+  30           C           5.899773          0.100227     
+  31           C           6.279399          -0.279399     
+  32           H           0.878805          0.121195     
+  33           O           8.556029          -0.556029     
+  34           C           5.406704          0.593296     
+  35           N           7.384201          -0.384201     
+  36           H           0.620483          0.379517     
+
+  1           O           8.599439          -0.599439     
+  2           C           5.412780          0.587220     
+  3           N           7.357863          -0.357863     
+  4           C           5.885056          0.114944     
+  5           C           6.265282          -0.265282     
+  6           C           5.503322          0.496678     
+  7           N           7.470077          -0.470077     
+  8           O           8.540752          -0.540752     
+  9           H           0.871682          0.128318     
+  10           H           0.614048          0.385952     
+  11           H           0.622687          0.377313     
+  12           H           0.857712          0.142288     
+  13           O           8.614517          -0.614517     
+  14           C           5.414502          0.585498     
+  15           N           7.336051          -0.336051     
+  16           C           5.896879          0.103121     
+  17           C           6.150419          -0.150419     
+  18           C           5.643650          0.356350     
+  19           N           7.331253          -0.331253     
+  20           O           8.534320          -0.534320     
+  21           H           0.869462          0.130538     
+  22           H           0.614428          0.385572     
+  23           H           0.748904          0.251096     
+  24           H           0.856395          0.143605     
+  25           O           8.558857          -0.558857     
+  26           C           5.554615          0.445385     
+  27           N           7.223712          -0.223712     
+  28           H           0.766279          0.233721     
+  29           H           0.859663          0.140337     
+  30           C           5.899773          0.100227     
+  31           C           6.279399          -0.279399     
+  32           H           0.878805          0.121195     
+  33           O           8.556029          -0.556029     
+  34           C           5.406704          0.593296     
+  35           N           7.384201          -0.384201     
+  36           H           0.620483          0.379517     
+
+          -4.347837   2.409000    -0.000000    4.970611     
+
+ 
+Number of worker processes: 2
+Number of threads per process: 55
+Number of threads in total: 110
+---------------------------------------------------------------------------------
+                       ========================================          
+                             MOLECULAR COORDINATE ANALYSIS               
+                       ========================================          
+
+----------------------------------------          
+         Printing coordinates                     
+            in xyz format...                      
+----------------------------------------          
+ 
+3
+
+O         0.0     -0.14320516549977125     0.0
+H         1.638033383417192     1.1365739651651092     0.0
+H         -1.638033383417192     1.1365739651651092     0.0
+
+                       ========================================          
+                                END COORDINATE ANALYSIS                  
+                       ========================================          
+          -4.347837   2.409000    -0.000000    4.970611     
+
+SCF Options:
+------------------------------
+Density Fitting: false
+Contraction Mode: none
+Integral Load: static
+Guess: hcore
+Energy Convergence: 1.0e-6
+Density Convergence: 1.0e-6
+DF Energy Convergence: 1.0
+DF Density Convergence: 1.0
+Max Iterations: 40
+DF Max Iterations: 0
+------------------------------
+
+ 
+  0.059802 seconds (22.28 k allocations: 2.805 MiB, 15.54% compilation time)
+----------------------------------------
+   The SCF calculation has converged!   
+----------------------------------------  1           O           8.777778          -0.777778     
+
+  2           H           0.611111          0.388889     
+Total SCF Energy: -75.9525290480 h
+  3           H           0.611111          0.388889     
+
+ 
+          0.000000   2.663249    -0.000000    2.663249     
+
+Running RHF_HCORE test: 1
+  0.083888 seconds (22.97 k allocations: 2.829 MiB, 14.24% compilation time)
+  1           O           8.777778          -0.777778     
+  2           H           0.611111          0.388889     
+  3           H           0.611111          0.388889     
+
+          0.000000   2.663249    -0.000000    2.663249     
+
+Running RHF_HCORE test: 1
+ 
+Number of worker processes: 2
+Number of threads per process: 55
+Number of threads in total: 110
+
+---------------------------------------------------------------------------------
+                       ========================================          
+                             MOLECULAR COORDINATE ANALYSIS               
+                       ========================================          
+
+----------------------------------------          
+         Printing coordinates                     
+            in xyz format...                      
+----------------------------------------          
+ 
+36
+
+O         0.08213393746541664     -2.1522333118540877     -0.0
+C         1.589437307830546     -0.449012965562845     -0.0
+N         4.122381324273123     -0.8633379103991676     0.0
+C         5.834580276894897     1.0590111884348907     0.0
+C         5.145907945604407     3.4734054635760456     -0.0
+C         2.46632787420776     4.076989994390106     0.0
+N         0.8743827112025888     2.014746594532487     0.0
+O         1.6233531130277192     6.1788890199008275     0.0
+H         6.4779069176167505     4.988648178472772     0.0
+H         4.68935214932446     -2.669950102198844     0.0
+H         -0.9901336307547277     2.3700297658517666     0.0
+H         7.774326216982471     0.4790510354979123     0.0
+O         5.390606355987639     -6.183447333174397     0.0
+C         3.842109992478329     -7.8515041944013735     -0.0
+N         1.3220383576617258     -7.407582653674934     0.0
+C         -0.41643135172437695     -9.314453326307255     -0.0
+C         0.22931222718186905     -11.739431862219341     0.0
+C         2.9005007781449033     -12.40598084917329     -0.0
+N         4.512922657251461     -10.330289444870619     -0.0
+O         3.7433552106447303     -14.489156932769502     -0.0
+H         -1.1337106560503512     -13.22715235139507     0.0
+H         0.7729572552195825     -5.592124123513729     0.0
+H         6.356882728477897     -10.691571908496133     -0.0
+H         -2.3463975038346088     -8.703393845075956     -0.0
+O         -2.899757332928837     12.127325595586596     -0.0
+C         -4.347033709416923     10.411725717277662     -0.0
+N         -6.917473121832204     10.779112767040692     -0.0
+H         -7.4780074978394975     12.565882000899377     -0.0
+H         -10.566002489776276     9.3941654637457     -0.0
+C         -8.617268296118029     8.843779246427601     0.0
+C         -7.896886666621503     6.442012171359007     0.0
+H         -9.210538932848701     4.91096394080186     -0.0
+O         -4.363020814894625     3.761948961466956     -0.0
+C         -5.204500003275312     5.866740340347363     0.0
+N         -3.6296747236608407     7.930668378388653     -0.0
+H         -1.7631219940818954     7.587502613494554     -0.0
+
+                       ========================================          
+                                END COORDINATE ANALYSIS                  
+                       ========================================          
+SCF Options:
+------------------------------
+Density Fitting: false
+Contraction Mode: none
+Integral Load: static
+Guess: hcore
+Energy Convergence: 1.0e-6
+Density Convergence: 1.0e-6
+DF Energy Convergence: 0.001
+DF Density Convergence: 0.001
+Max Iterations: 50
+DF Max Iterations: 0
+------------------------------
+249.768628 seconds (2.63 M allocations: 1.387 GiB, 0.07% gc time, 0.04% compilation time)
+ 
+----------------------------------------
+   The SCF calculation has converged!   
+----------------------------------------
+Total SCF Energy: -1237.8411261181 h
+ 
+249.755141 seconds (2.63 M allocations: 1.387 GiB, 0.09% gc time, 0.05% compilation time)
+  1           O           8.599439          -0.599439     
+  2           C           5.412780          0.587220     
+  3           N           7.357863          -0.357863     
+  4           C           5.885056          0.114944     
+  5           C           6.265282          -0.265282     
+  6           C           5.503322          0.496678     
+  7           N           7.470077          -0.470077     
+  8           O           8.540752          -0.540752     
+  9           H           0.871682          0.128318     
+  10           H           0.614048          0.385952     
+  11           H           0.622687          0.377313     
+  12           H           0.857712          0.142288     
+  13           O           8.614517          -0.614517     
+  14           C           5.414502          0.585498     
+  15           N           7.336051          -0.336051     
+  16           C           5.896879          0.103121     
+  17           C           6.150419          -0.150419     
+  18           C           5.643650          0.356350     
+  19           N           7.331253          -0.331253     
+  20           O           8.534320          -0.534320     
+  21           H           0.869462          0.130538     
+  22           H           0.614428          0.385572     
+  23           H           0.748904          0.251096     
+  24           H           0.856395          0.143605     
+  25           O           8.558857          -0.558857     
+  26           C           5.554615          0.445385     
+  27           N           7.223712          -0.223712     
+  28           H           0.766279          0.233721     
+  29           H           0.859663          0.140337     
+  30           C           5.899773          0.100227     
+  31           C           6.279399          -0.279399     
+  32           H           0.878805          0.121195     
+  33           O           8.556029          -0.556029     
+  34           C           5.406704          0.593296     
+  35           N           7.384201          -0.384201     
+  36           H           0.620483          0.379517     
+
+  1           O           8.599439          -0.599439     
+  2           C           5.412780          0.587220     
+  3           N           7.357863          -0.357863     
+  4           C           5.885056          0.114944     
+  5           C           6.265282          -0.265282     
+  6           C           5.503322          0.496678     
+  7           N           7.470077          -0.470077     
+  8           O           8.540752          -0.540752     
+  9           H           0.871682          0.128318     
+  10           H           0.614048          0.385952     
+  11           H           0.622687          0.377313     
+  12           H           0.857712          0.142288     
+  13           O           8.614517          -0.614517     
+  14           C           5.414502          0.585498     
+  15           N           7.336051          -0.336051     
+  16           C           5.896879          0.103121     
+  17           C           6.150419          -0.150419     
+  18           C           5.643650          0.356350     
+  19           N           7.331253          -0.331253     
+  20           O           8.534320          -0.534320     
+  21           H           0.869462          0.130538     
+  22           H           0.614428          0.385572     
+  23           H           0.748904          0.251096     
+  24           H           0.856395          0.143605     
+  25           O           8.558857          -0.558857     
+  26           C           5.554615          0.445385     
+  27           N           7.223712          -0.223712     
+  28           H           0.766279          0.233721     
+  29           H           0.859663          0.140337     
+  30           C           5.899773          0.100227     
+  31           C           6.279399          -0.279399     
+  32           H           0.878805          0.121195     
+  33           O           8.556029          -0.556029     
+  34           C           5.406704          0.593296     
+  35           N           7.384201          -0.384201     
+  36           H           0.620483          0.379517     
+
+          -4.347837   2.409000    -0.000000    4.970611     
+
+          -4.347837   2.409000    -0.000000    4.970611     
+
+using non default contraction mode BLAS
+ 
+Number of worker processes: 2
+Number of threads per process: 55
+Number of threads in total: 110
+using non default contraction mode BLAS
+
+---------------------------------------------------------------------------------
+                       ========================================          
+                             MOLECULAR COORDINATE ANALYSIS               
+                       ========================================          
+
+----------------------------------------          
+         Printing coordinates                     
+            in xyz format...                      
+----------------------------------------          
+ 
+3
+
+O         0.0     -0.14320516549977125     0.0
+H         1.638033383417192     1.1365739651651092     0.0
+H         -1.638033383417192     1.1365739651651092     0.0
+
+                       ========================================          
+                                END COORDINATE ANALYSIS                  
+                       ========================================          
+SCF Options:
+------------------------------
+Density Fitting: true
+Contraction Mode: BLAS
+Integral Load: static
+Guess: hcore
+Energy Convergence: 1.0e-6
+Density Convergence: 1.0e-6
+DF Energy Convergence: 1.0e-6
+DF Density Convergence: 1.0e-6
+Max Iterations: 40
+DF Max Iterations: 40
+------------------------------
+  0.077552 seconds (19.64 k allocations: 2.027 MiB)
+  1           O           8.777773          -0.777773     
+  2           H           0.611113          0.388887     
+  3           H           0.611113          0.388887     
+
+ 
+----------------------------------------          -0.000000   2.663239    0.000000    2.663239     
+
+
+   The SCF calculation has converged!   Running DF_RHF_BLAS test: 2
+
+----------------------------------------
+Total SCF Energy: -75.9525127825 h
+ 
+  0.070331 seconds (19.06 k allocations: 2.010 MiB)
+  1           O           8.777773          -0.777773     
+  2           H           0.611113          0.388887     
+  3           H           0.611113          0.388887     
+using non default contraction mode BLAS
+
+          -0.000000   2.663239    0.000000    2.663239     
+
+Running DF_RHF_BLAS test: 2
+ 
+Number of worker processes: 2
+Number of threads per process: 55
+Number of threads in total: 110
+using non default contraction mode BLAS
+
+---------------------------------------------------------------------------------
+                       ========================================          
+                             MOLECULAR COORDINATE ANALYSIS               
+                       ========================================          
+
+----------------------------------------          
+         Printing coordinates                     
+            in xyz format...                      
+----------------------------------------          
+ 
+36
+
+O         0.08213393746541664     -2.1522333118540877     -0.0
+C         1.589437307830546     -0.449012965562845     -0.0
+N         4.122381324273123     -0.8633379103991676     0.0
+C         5.834580276894897     1.0590111884348907     0.0
+C         5.145907945604407     3.4734054635760456     -0.0
+C         2.46632787420776     4.076989994390106     0.0
+N         0.8743827112025888     2.014746594532487     0.0
+O         1.6233531130277192     6.1788890199008275     0.0
+H         6.4779069176167505     4.988648178472772     0.0
+H         4.68935214932446     -2.669950102198844     0.0
+H         -0.9901336307547277     2.3700297658517666     0.0
+H         7.774326216982471     0.4790510354979123     0.0
+O         5.390606355987639     -6.183447333174397     0.0
+C         3.842109992478329     -7.8515041944013735     -0.0
+N         1.3220383576617258     -7.407582653674934     0.0
+C         -0.41643135172437695     -9.314453326307255     -0.0
+C         0.22931222718186905     -11.739431862219341     0.0
+C         2.9005007781449033     -12.40598084917329     -0.0
+N         4.512922657251461     -10.330289444870619     -0.0
+O         3.7433552106447303     -14.489156932769502     -0.0
+H         -1.1337106560503512     -13.22715235139507     0.0
+H         0.7729572552195825     -5.592124123513729     0.0
+H         6.356882728477897     -10.691571908496133     -0.0
+H         -2.3463975038346088     -8.703393845075956     -0.0
+O         -2.899757332928837     12.127325595586596     -0.0
+C         -4.347033709416923     10.411725717277662     -0.0
+N         -6.917473121832204     10.779112767040692     -0.0
+H         -7.4780074978394975     12.565882000899377     -0.0
+H         -10.566002489776276     9.3941654637457     -0.0
+C         -8.617268296118029     8.843779246427601     0.0
+C         -7.896886666621503     6.442012171359007     0.0
+H         -9.210538932848701     4.91096394080186     -0.0
+O         -4.363020814894625     3.761948961466956     -0.0
+C         -5.204500003275312     5.866740340347363     0.0
+N         -3.6296747236608407     7.930668378388653     -0.0
+H         -1.7631219940818954     7.587502613494554     -0.0
 
                        ========================================          
                                 END COORDINATE ANALYSIS                  
@@ -150,167 +794,1176 @@ DF Density Convergence: 1.0e-6
 Max Iterations: 50
 DF Max Iterations: 50
 ------------------------------
-InexactError: trunc(Int32, 2153335492)
-Stacktrace:
-  [1] throw_inexacterror(f::Symbol, #unused#::Type{Int32}, val::Int64)
-    @ Core ./boot.jl:634
-  [2] checked_trunc_sint
-    @ ./boot.jl:656 [inlined]
-  [3] toInt32
-    @ ./boot.jl:693 [inlined]
-  [4] Int32
-    @ ./boot.jl:783 [inlined]
-  [5] convert
-    @ ./number.jl:7 [inlined]
-  [6] setindex!
-    @ ./array.jl:969 [inlined]
-  [7] _unsafe_copyto!(dest::Vector{Int32}, doffs::Int64, src::Vector{Int64}, soffs::Int64, n::Int64)
-    @ Base ./array.jl:250
-  [8] unsafe_copyto!
-    @ ./array.jl:304 [inlined]
-  [9] _copyto_impl!
-    @ ./array.jl:327 [inlined]
- [10] copyto!
-    @ ./array.jl:314 [inlined]
- [11] copyto!
-    @ ./array.jl:339 [inlined]
- [12] copyto_axcheck!
-    @ ./abstractarray.jl:1180 [inlined]
- [13] Vector{Int32}(x::Vector{Int64})
-    @ Base ./array.jl:621
- [14] convert
-    @ ./array.jl:613 [inlined]
- [15] VBuffer(arr::Array{Float64, 3}, counts::Vector{Int64})
-    @ MPI ~/.julia/packages/MPI/lHqju/src/buffers.jl:266
- [16] gather_and_reduce_three_center_integrals(three_center_integrals::Array{Float64, 3}, load_balance_indicies::Vector{Tuple{Vector{Int64}, Vector{Int64}}}, rank_basis_indicies::Vector{Int64}, comm::MPI.Comm)
-    @ JuliaChem.JCRHF.Energy ~/source/JuliaChem.jl/src/rhf/energy/DensityFitting/ThreeCenterIntegrals.jl:159
- [17] calculate_three_center_integrals_static
-    @ ~/source/JuliaChem.jl/src/rhf/energy/DensityFitting/ThreeCenterIntegrals.jl:148 [inlined]
- [18] calculate_three_center_integrals
-    @ ~/source/JuliaChem.jl/src/rhf/energy/DensityFitting/ThreeCenterIntegrals.jl:28 [inlined]
- [19] df_rhf_fock_build_BLAS!
-    @ ~/source/JuliaChem.jl/src/rhf/energy/DensityFitting/DensityFitting.jl:101 [inlined]
- [20] df_rhf_fock_build!(scf_data::JuliaChem.Shared.SCFData, jeri_engine_thread::Vector{JuliaChem.JERI.DFRHFTEIEngineAllocated}, basis_sets::JuliaChem.JCModules.CalculationBasisSets, occupied_orbital_coefficients::Matrix{Float64}, iteration::Int64, scf_options::JuliaChem.Shared.SCFOptions)
-    @ JuliaChem.JCRHF.Energy ~/source/JuliaChem.jl/src/rhf/energy/DensityFitting/DensityFitting.jl:22
- [21] scf_cycles_kernel(F::Matrix{Float64}, D::Matrix{Float64}, W::Matrix{Float64}, C::Matrix{Float64}, E::Float64, H::Matrix{Float64}, ortho::Matrix{Float64}, S::Matrix{Float64}, E_nuc::Float64, E_elec::Float64, E_old::Float64, basis_sets::JuliaChem.JCModules.CalculationBasisSets, F_array::Vector{Matrix{Float64}}, e_array::Vector{Matrix{Float64}}, e_array_old::Vector{Matrix{Float64}}, F_array_old::Vector{Matrix{Float64}}, F_eval::Vector{Float64}, F_evec::Matrix{Float64}, F_old::Matrix{Float64}, workspace_a::Matrix{Float64}, workspace_b::Matrix{Float64}, workspace_c::Vector{Matrix{Float64}}, ΔF::Matrix{Float64}, F_cumul::Matrix{Float64}, D_old::Matrix{Float64}, ΔD::Matrix{Float64}, D_input::Matrix{Float64}, FDS::Matrix{Float64}, schwarz_bounds::Matrix{Float64}, Dsh::Matrix{Float64}; output::Int64, debug::Bool, ndiis::Int64, dele::Float64, rmsd::Float64, fdiff::Bool, scf_options::JuliaChem.Shared.SCFOptions, timings::JuliaChem.Shared.JCTiming)
-    @ JuliaChem.JCRHF.Energy ~/source/JuliaChem.jl/src/rhf/energy/SCF.jl:480
- [22] scf_cycles_kernel
-    @ ~/source/JuliaChem.jl/src/rhf/energy/SCF.jl:333 [inlined]
- [23] scf_cycles(F::Matrix{Float64}, D::Matrix{Float64}, W::Matrix{Float64}, C::Matrix{Float64}, E::Float64, H::Matrix{Float64}, ortho::Matrix{Float64}, S::Matrix{Float64}, F_eval::Vector{Float64}, F_evec::Matrix{Float64}, F_old::Matrix{Float64}, workspace_a::Matrix{Float64}, workspace_b::Matrix{Float64}, workspace_c::Vector{Matrix{Float64}}, E_nuc::Float64, E_elec::Float64, E_old::Float64, basis_sets::JuliaChem.JCModules.CalculationBasisSets; output::Int64, debug::Bool, ndiis::Int64, dele::Float64, rmsd::Float64, fdiff::Bool, scf_options::JuliaChem.Shared.SCFOptions, timings::JuliaChem.Shared.JCTiming)
-    @ JuliaChem.JCRHF.Energy ~/source/JuliaChem.jl/src/rhf/energy/SCF.jl:314
- [24] scf_cycles
-    @ ~/source/JuliaChem.jl/src/rhf/energy/SCF.jl:257 [inlined]
- [25] rhf_kernel(mol::JuliaChem.JCModules.Molecule, basis_sets::JuliaChem.JCModules.CalculationBasisSets; output::Int64, debug::Bool, ndiis::Int64, dele::Float64, rmsd::Float64, fdiff::Bool, scf_options::JuliaChem.Shared.SCFOptions, timings::JuliaChem.Shared.JCTiming)
-    @ JuliaChem.JCRHF.Energy ~/source/JuliaChem.jl/src/rhf/energy/SCF.jl:188
- [26] rhf_kernel
-    @ ~/source/JuliaChem.jl/src/rhf/energy/SCF.jl:62 [inlined]
- [27] rhf_energy(mol::JuliaChem.JCModules.Molecule, basis_sets::JuliaChem.JCModules.CalculationBasisSets, scf_flags::Dict{String, Any}; output::Int64)
-    @ JuliaChem.JCRHF.Energy ~/source/JuliaChem.jl/src/rhf/energy/SCF.jl:37
- [28] rhf_energy
-    @ ~/source/JuliaChem.jl/src/rhf/energy/SCF.jl:15 [inlined]
- [29] run(mol::JuliaChem.JCModules.Molecule, basis_sets::JuliaChem.JCModules.CalculationBasisSets, scf_flags::Dict{String, Any}; output::Int64)
-    @ JuliaChem.JCRHF.Energy ~/source/JuliaChem.jl/src/rhf/energy/Energy.jl:67
- [30] macro expansion
-    @ ~/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/benchmark.jl:19 [inlined]
- [31] macro expansion
-    @ ./timing.jl:273 [inlined]
- [32] run_julia_chem(molecule::Dict{Any, Any}, driver::String, model::Dict{Any, Any}, keywords::Dict{Any, Any})
-    @ Main ~/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/benchmark.jl:17
- [33] run_df_rhf(input_file::String, basis::String, auxilliary_basis::String, df_is_guess::Bool, guess::String, contraction_mode::String, load::String)
-    @ Main ~/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/benchmark.jl:79
- [34] do_named_run_dfrhf(test_results::Dict{Any, Any}, iter::Int64, name::String, input_file_path::String, basis::String, aux_basis::String, guess::String, df_is_guess::Bool, contraction_mode::String, load::String)
-    @ Main ~/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/benchmark.jl:138
- [35] run_test(input_file_path::String, results_file_output::String, number_of_samples::Int64, basis::String, aux_basis::String, startup_file_path::String)
-    @ Main ~/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/density-fitting-vs-rhf.jl:26
- [36] main()
-    @ Main ~/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/density-fitting-vs-rhf.jl:67
- [37] top-level scope
-    @ ~/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/density-fitting-vs-rhf.jl:73
- [38] include(mod::Module, _path::String)
-    @ Base ./Base.jl:457
- [39] exec_options(opts::Base.JLOptions)
-    @ Base ./client.jl:307
- [40] _start()
-    @ Base ./client.jl:522
-InexactError: trunc(Int32, 2153335492)
-Stacktrace:
-  [1] throw_inexacterror(f::Symbol, #unused#::Type{Int32}, val::Int64)
-    @ Core ./boot.jl:634
-  [2] checked_trunc_sint
-    @ ./boot.jl:656 [inlined]
-  [3] toInt32
-    @ ./boot.jl:693 [inlined]
-  [4] Int32
-    @ ./boot.jl:783 [inlined]
-  [5] convert
-    @ ./number.jl:7 [inlined]
-  [6] setindex!
-    @ ./array.jl:969 [inlined]
-  [7] _unsafe_copyto!(dest::Vector{Int32}, doffs::Int64, src::Vector{Int64}, soffs::Int64, n::Int64)
-    @ Base ./array.jl:250
-  [8] unsafe_copyto!
-    @ ./array.jl:304 [inlined]
-  [9] _copyto_impl!
-    @ ./array.jl:327 [inlined]
- [10] copyto!
-    @ ./array.jl:314 [inlined]
- [11] copyto!
-    @ ./array.jl:339 [inlined]
- [12] copyto_axcheck!
-    @ ./abstractarray.jl:1180 [inlined]
- [13] Vector{Int32}(x::Vector{Int64})
-    @ Base ./array.jl:621
- [14] convert
-    @ ./array.jl:613 [inlined]
- [15] VBuffer(arr::Array{Float64, 3}, counts::Vector{Int64})
-    @ MPI ~/.julia/packages/MPI/lHqju/src/buffers.jl:266
- [16] gather_and_reduce_three_center_integrals(three_center_integrals::Array{Float64, 3}, load_balance_indicies::Vector{Tuple{Vector{Int64}, Vector{Int64}}}, rank_basis_indicies::Vector{Int64}, comm::MPI.Comm)
-    @ JuliaChem.JCRHF.Energy ~/source/JuliaChem.jl/src/rhf/energy/DensityFitting/ThreeCenterIntegrals.jl:159
- [17] calculate_three_center_integrals_static
-    @ ~/source/JuliaChem.jl/src/rhf/energy/DensityFitting/ThreeCenterIntegrals.jl:148 [inlined]
- [18] calculate_three_center_integrals
-    @ ~/source/JuliaChem.jl/src/rhf/energy/DensityFitting/ThreeCenterIntegrals.jl:28 [inlined]
- [19] df_rhf_fock_build_BLAS!
-    @ ~/source/JuliaChem.jl/src/rhf/energy/DensityFitting/DensityFitting.jl:101 [inlined]
- [20] df_rhf_fock_build!(scf_data::JuliaChem.Shared.SCFData, jeri_engine_thread::Vector{JuliaChem.JERI.DFRHFTEIEngineAllocated}, basis_sets::JuliaChem.JCModules.CalculationBasisSets, occupied_orbital_coefficients::Matrix{Float64}, iteration::Int64, scf_options::JuliaChem.Shared.SCFOptions)
-    @ JuliaChem.JCRHF.Energy ~/source/JuliaChem.jl/src/rhf/energy/DensityFitting/DensityFitting.jl:22
- [21] scf_cycles_kernel(F::Matrix{Float64}, D::Matrix{Float64}, W::Matrix{Float64}, C::Matrix{Float64}, E::Float64, H::Matrix{Float64}, ortho::Matrix{Float64}, S::Matrix{Float64}, E_nuc::Float64, E_elec::Float64, E_old::Float64, basis_sets::JuliaChem.JCModules.CalculationBasisSets, F_array::Vector{Matrix{Float64}}, e_array::Vector{Matrix{Float64}}, e_array_old::Vector{Matrix{Float64}}, F_array_old::Vector{Matrix{Float64}}, F_eval::Vector{Float64}, F_evec::Matrix{Float64}, F_old::Matrix{Float64}, workspace_a::Matrix{Float64}, workspace_b::Matrix{Float64}, workspace_c::Vector{Matrix{Float64}}, ΔF::Matrix{Float64}, F_cumul::Matrix{Float64}, D_old::Matrix{Float64}, ΔD::Matrix{Float64}, D_input::Matrix{Float64}, FDS::Matrix{Float64}, schwarz_bounds::Matrix{Float64}, Dsh::Matrix{Float64}; output::Int64, debug::Bool, ndiis::Int64, dele::Float64, rmsd::Float64, fdiff::Bool, scf_options::JuliaChem.Shared.SCFOptions, timings::JuliaChem.Shared.JCTiming)
-    @ JuliaChem.JCRHF.Energy ~/source/JuliaChem.jl/src/rhf/energy/SCF.jl:480
- [22] scf_cycles_kernel
-    @ ~/source/JuliaChem.jl/src/rhf/energy/SCF.jl:333 [inlined]
- [23] scf_cycles(F::Matrix{Float64}, D::Matrix{Float64}, W::Matrix{Float64}, C::Matrix{Float64}, E::Float64, H::Matrix{Float64}, ortho::Matrix{Float64}, S::Matrix{Float64}, F_eval::Vector{Float64}, F_evec::Matrix{Float64}, F_old::Matrix{Float64}, workspace_a::Matrix{Float64}, workspace_b::Matrix{Float64}, workspace_c::Vector{Matrix{Float64}}, E_nuc::Float64, E_elec::Float64, E_old::Float64, basis_sets::JuliaChem.JCModules.CalculationBasisSets; output::Int64, debug::Bool, ndiis::Int64, dele::Float64, rmsd::Float64, fdiff::Bool, scf_options::JuliaChem.Shared.SCFOptions, timings::JuliaChem.Shared.JCTiming)
-    @ JuliaChem.JCRHF.Energy ~/source/JuliaChem.jl/src/rhf/energy/SCF.jl:314
- [24] scf_cycles
-    @ ~/source/JuliaChem.jl/src/rhf/energy/SCF.jl:257 [inlined]
- [25] rhf_kernel(mol::JuliaChem.JCModules.Molecule, basis_sets::JuliaChem.JCModules.CalculationBasisSets; output::Int64, debug::Bool, ndiis::Int64, dele::Float64, rmsd::Float64, fdiff::Bool, scf_options::JuliaChem.Shared.SCFOptions, timings::JuliaChem.Shared.JCTiming)
-    @ JuliaChem.JCRHF.Energy ~/source/JuliaChem.jl/src/rhf/energy/SCF.jl:188
- [26] rhf_kernel
-    @ ~/source/JuliaChem.jl/src/rhf/energy/SCF.jl:62 [inlined]
- [27] rhf_energy(mol::JuliaChem.JCModules.Molecule, basis_sets::JuliaChem.JCModules.CalculationBasisSets, scf_flags::Dict{String, Any}; output::Int64)
-    @ JuliaChem.JCRHF.Energy ~/source/JuliaChem.jl/src/rhf/energy/SCF.jl:37
- [28] rhf_energy
-    @ ~/source/JuliaChem.jl/src/rhf/energy/SCF.jl:15 [inlined]
- [29] run(mol::JuliaChem.JCModules.Molecule, basis_sets::JuliaChem.JCModules.CalculationBasisSets, scf_flags::Dict{String, Any}; output::Int64)
-    @ JuliaChem.JCRHF.Energy ~/source/JuliaChem.jl/src/rhf/energy/Energy.jl:67
- [30] macro expansion
-    @ ~/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/benchmark.jl:19 [inlined]
- [31] macro expansion
-    @ ./timing.jl:273 [inlined]
- [32] run_julia_chem(molecule::Dict{Any, Any}, driver::String, model::Dict{Any, Any}, keywords::Dict{Any, Any})
-    @ Main ~/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/benchmark.jl:17
- [33] run_df_rhf(input_file::String, basis::String, auxilliary_basis::String, df_is_guess::Bool, guess::String, contraction_mode::String, load::String)
-    @ Main ~/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/benchmark.jl:79
- [34] do_named_run_dfrhf(test_results::Dict{Any, Any}, iter::Int64, name::String, input_file_path::String, basis::String, aux_basis::String, guess::String, df_is_guess::Bool, contraction_mode::String, load::String)
-    @ Main ~/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/benchmark.jl:138
- [35] run_test(input_file_path::String, results_file_output::String, number_of_samples::Int64, basis::String, aux_basis::String, startup_file_path::String)
-    @ Main ~/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/density-fitting-vs-rhf.jl:26
- [36] main()
-    @ Main ~/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/density-fitting-vs-rhf.jl:67
- [37] top-level scope
-    @ ~/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/density-fitting-vs-rhf.jl:73
- [38] include(mod::Module, _path::String)
-    @ Base ./Base.jl:457
- [39] exec_options(opts::Base.JLOptions)
-    @ Base ./client.jl:307
- [40] _start()
-    @ Base ./client.jl:522
+101.793272 seconds (21.43 M allocations: 59.772 GiB, 0.20% gc time)
+ 
+----------------------------------------
+   The SCF calculation has converged!   
+----------------------------------------
+Total SCF Energy: -1237.8407930994 h
+ 
+101.772262 seconds (20.52 M allocations: 58.876 GiB, 0.24% gc time)
+  1           O           8.599327          -0.599327     
+  2           C           5.413287          0.586713     
+  3           N           7.357471          -0.357471     
+  4           C           5.885286          0.114714     
+  5           C           6.265086          -0.265086     
+  6           C           5.503775          0.496225     
+  7           N           7.469597          -0.469597     
+  8           O           8.540603          -0.540603     
+  9           H           0.871756          0.128244     
+  10           H           0.614088          0.385912     
+  11           H           0.622719          0.377281     
+  12           H           0.857702          0.142298     
+  13           O           8.614400          -0.614400     
+  14           C           5.415003          0.584997     
+  15           N           7.335598          -0.335598     
+  16           C           5.897008          0.102992     
+  17           C           6.150547          -0.150547     
+  18           C           5.643844          0.356156     
+  19           N           7.330946          -0.330946     
+  20           O           8.534180          -0.534180     
+  21           H           0.869531          0.130469     
+  22           H           0.614470          0.385530     
+  23           H           0.748874          0.251126     
+  24           H           0.856382          0.143618     
+  25           O           8.558752          -0.558752     
+  26           C           5.555041          0.444959     
+  27           N           7.223446          -0.223446     
+  28           H           0.766261          0.233739     
+  1           O           8.599327          -0.599327     
+  2           C           5.413287          0.586713     
+  29           H           0.859654          0.140346     
+  30           C           5.899993          0.100007     
+  31           C           6.279154          -0.279154     
+  32           H           0.878879          0.121121     
+  33           O           8.555872          -0.555872     
+  3           N           7.357471          -0.357471     
+  4           C           5.885286          0.114714     
+  34           C           5.407217          0.592783     
+  35           N           7.383743          -0.383743     
+  5           C           6.265086          -0.265086     
+  36           H           0.620506          0.379494     
+  6           C           5.503775          0.496225     
+
+  7           N           7.469597          -0.469597     
+  8           O           8.540603          -0.540603     
+  9           H           0.871756          0.128244     
+  10           H           0.614088          0.385912     
+  11           H           0.622719          0.377281     
+  12           H           0.857702          0.142298     
+  13           O           8.614400          -0.614400     
+  14           C           5.415003          0.584997     
+  15           N           7.335598          -0.335598     
+  16           C           5.897008          0.102992     
+  17           C           6.150547          -0.150547     
+  18           C           5.643844          0.356156     
+  19           N           7.330946          -0.330946     
+  20           O           8.534180          -0.534180     
+  21           H           0.869531          0.130469     
+  22           H           0.614470          0.385530     
+  23           H           0.748874          0.251126     
+  24           H           0.856382          0.143618     
+  25           O           8.558752          -0.558752     
+  26           C           5.555041          0.444959     
+  27           N           7.223446          -0.223446     
+  28           H           0.766261          0.233739     
+  29           H           0.859654          0.140346     
+  30           C           5.899993          0.100007     
+  31           C           6.279154          -0.279154     
+  32           H           0.878879          0.121121     
+  33           O           8.555872          -0.555872     
+  34           C           5.407217          0.592783     
+  35           N           7.383743          -0.383743     
+  36           H           0.620506          0.379494     
+
+          -4.348013   2.409055    0.000000    4.970791     
+
+ 
+Number of worker processes: 2
+Number of threads per process: 55
+Number of threads in total: 110
+          -4.348013   2.409055    0.000000    4.970791     
+
+using non default contraction mode BLAS
+using non default contraction mode BLAS
+
+---------------------------------------------------------------------------------
+                       ========================================          
+                             MOLECULAR COORDINATE ANALYSIS               
+                       ========================================          
+
+----------------------------------------          
+         Printing coordinates                     
+            in xyz format...                      
+----------------------------------------          
+ 
+3
+
+O         0.0     -0.14320516549977125     0.0
+H         1.638033383417192     1.1365739651651092     0.0
+H         -1.638033383417192     1.1365739651651092     0.0
+
+                       ========================================          
+                                END COORDINATE ANALYSIS                  
+                       ========================================          
+SCF Options:
+------------------------------
+Density Fitting: false
+Contraction Mode: BLAS
+Integral Load: static
+Guess: df
+Energy Convergence: 1.0e-6
+Density Convergence: 1.0e-6
+DF Energy Convergence: 0.001
+DF Density Convergence: 0.001
+Max Iterations: 40
+DF Max Iterations: 40
+------------------------------
+ 
+----------------------------------------
+  0.087359 seconds (25.64 k allocations: 2.731 MiB)
+   The SCF calculation has converged!   
+----------------------------------------
+Total SCF Energy: -75.9525290416 h
+ 
+  1           O           8.777778          -0.777778     
+  2           H           0.611111          0.388889     
+  3           H           0.611111          0.388889     
+
+  0.084931 seconds (25.09 k allocations: 2.713 MiB)
+          -0.000000   2.663249    -0.000000    2.663249     
+
+  1           O           8.777778          -0.777778     
+Running DF_RHF_GUESS test: 2  2           H           0.611111          0.388889     
+
+  3           H           0.611111          0.388889     
+
+          -0.000000   2.663249    -0.000000    2.663249     
+
+Running DF_RHF_GUESS test: 2
+ 
+Number of worker processes: 2
+Number of threads per process: 55
+Number of threads in total: using non default contraction mode BLAS110
+
+using non default contraction mode BLAS
+
+---------------------------------------------------------------------------------
+                       ========================================          
+                             MOLECULAR COORDINATE ANALYSIS               
+                       ========================================          
+
+----------------------------------------          
+         Printing coordinates                     
+            in xyz format...                      
+----------------------------------------          
+ 
+36
+
+O         0.08213393746541664     -2.1522333118540877     -0.0
+C         1.589437307830546     -0.449012965562845     -0.0
+N         4.122381324273123     -0.8633379103991676     0.0
+C         5.834580276894897     1.0590111884348907     0.0
+C         5.145907945604407     3.4734054635760456     -0.0
+C         2.46632787420776     4.076989994390106     0.0
+N         0.8743827112025888     2.014746594532487     0.0
+O         1.6233531130277192     6.1788890199008275     0.0
+H         6.4779069176167505     4.988648178472772     0.0
+H         4.68935214932446     -2.669950102198844     0.0
+H         -0.9901336307547277     2.3700297658517666     0.0
+H         7.774326216982471     0.4790510354979123     0.0
+O         5.390606355987639     -6.183447333174397     0.0
+C         3.842109992478329     -7.8515041944013735     -0.0
+N         1.3220383576617258     -7.407582653674934     0.0
+C         -0.41643135172437695     -9.314453326307255     -0.0
+C         0.22931222718186905     -11.739431862219341     0.0
+C         2.9005007781449033     -12.40598084917329     -0.0
+N         4.512922657251461     -10.330289444870619     -0.0
+O         3.7433552106447303     -14.489156932769502     -0.0
+H         -1.1337106560503512     -13.22715235139507     0.0
+H         0.7729572552195825     -5.592124123513729     0.0
+H         6.356882728477897     -10.691571908496133     -0.0
+H         -2.3463975038346088     -8.703393845075956     -0.0
+O         -2.899757332928837     12.127325595586596     -0.0
+C         -4.347033709416923     10.411725717277662     -0.0
+N         -6.917473121832204     10.779112767040692     -0.0
+H         -7.4780074978394975     12.565882000899377     -0.0
+H         -10.566002489776276     9.3941654637457     -0.0
+C         -8.617268296118029     8.843779246427601     0.0
+C         -7.896886666621503     6.442012171359007     0.0
+H         -9.210538932848701     4.91096394080186     -0.0
+O         -4.363020814894625     3.761948961466956     -0.0
+C         -5.204500003275312     5.866740340347363     0.0
+N         -3.6296747236608407     7.930668378388653     -0.0
+H         -1.7631219940818954     7.587502613494554     -0.0
+
+                       ========================================          
+                                END COORDINATE ANALYSIS                  
+                       ========================================          
+SCF Options:
+------------------------------
+Density Fitting: false
+Contraction Mode: BLAS
+Integral Load: static
+Guess: df
+Energy Convergence: 1.0e-6
+Density Convergence: 1.0e-6
+DF Energy Convergence: 0.001
+DF Density Convergence: 0.001
+Max Iterations: 50
+DF Max Iterations: 50
+------------------------------
+187.485644 seconds (22.44 M allocations: 60.028 GiB, 0.08% gc time)
+ 
+----------------------------------------
+   The SCF calculation has converged!   
+----------------------------------------
+Total SCF Energy: -1237.8411259423 h
+ 
+187.628872 seconds (21.52 M allocations: 59.132 GiB, 0.07% gc time)
+  1           O           8.599439          -0.599439     
+  2           C           5.412780          0.587220     
+  3           N           7.357863          -0.357863     
+  4           C           5.885056          0.114944     
+  5           C           6.265282          -0.265282     
+  6           C           5.503322          0.496678     
+  7           N           7.470077          -0.470077     
+  8           O           8.540752          -0.540752     
+  9           H           0.871682          0.128318     
+  10           H           0.614048          0.385952     
+  11           H           0.622687          0.377313     
+  12           H           0.857712          0.142288     
+  13           O           8.614517          -0.614517     
+  14           C           5.414502          0.585498     
+  15           N           7.336051          -0.336051     
+  16           C           5.896879          0.103121     
+  17           C           6.150419          -0.150419     
+  18           C           5.643650          0.356350     
+  19           N           7.331253          -0.331253     
+  20           O           8.534320          -0.534320     
+  21           H           0.869462          0.130538     
+  22           H           0.614428          0.385572     
+  23           H           0.748904          0.251096     
+  24           H           0.856395          0.143605     
+  25           O           8.558857          -0.558857     
+  26           C           5.554615          0.445385     
+  27           N           7.223712          -0.223712     
+  28           H           0.766279          0.233721     
+  29           H           0.859663          0.140337     
+  30           C           5.899773          0.100227     
+  31           C           6.279399          -0.279399     
+  32           H           0.878805          0.121195     
+  33           O           8.556029          -0.556029     
+  34           C           5.406704          0.593296     
+  35           N           7.384201          -0.384201     
+  36           H           0.620483          0.379517     
+
+          -4.347837   2.409000    0.000000    4.970611     
+
+  1           O           8.599439          -0.599439     
+  2           C           5.412780          0.587220     
+  3           N           7.357863          -0.357863     
+  4           C           5.885056          0.114944     
+  5           C           6.265282          -0.265282     
+  6           C           5.503322          0.496678     
+  7           N           7.470077          -0.470077     
+  8           O           8.540752          -0.540752     
+  9           H           0.871682          0.128318     
+  10           H           0.614048          0.385952     
+  11           H           0.622687          0.377313     
+  12           H           0.857712          0.142288     
+  13           O           8.614517          -0.614517     
+  14           C           5.414502          0.585498     
+  15           N           7.336051          -0.336051     
+  16           C           5.896879          0.103121     
+  17           C           6.150419          -0.150419     
+  18           C           5.643650          0.356350     
+  19           N           7.331253          -0.331253     
+  20           O           8.534320          -0.534320     
+  21           H           0.869462          0.130538     
+  22           H           0.614428          0.385572     
+  23           H           0.748904          0.251096     
+  24           H           0.856395          0.143605     
+  25           O           8.558857          -0.558857     
+  26           C           5.554615          0.445385     
+  27           N           7.223712          -0.223712     
+  28           H           0.766279          0.233721     
+  29           H           0.859663          0.140337     
+  30           C           5.899773          0.100227     
+  31           C           6.279399          -0.279399     
+  32           H           0.878805          0.121195     
+  33           O           8.556029          -0.556029     
+  34           C           5.406704          0.593296     
+  35           N           7.384201          -0.384201     
+  36           H           0.620483          0.379517     
+
+
+          -4.347837   2.409000    0.000000    4.970611     
+
+ 
+Number of worker processes: 2
+Number of threads per process: 55
+Number of threads in total: 110
+---------------------------------------------------------------------------------
+                       ========================================          
+                             MOLECULAR COORDINATE ANALYSIS               
+                       ========================================          
+
+----------------------------------------          
+         Printing coordinates                     
+            in xyz format...                      
+----------------------------------------          
+ 
+3
+
+O         0.0     -0.14320516549977125     0.0
+H         1.638033383417192     1.1365739651651092     0.0
+H         -1.638033383417192     1.1365739651651092     0.0
+
+                       ========================================          
+                                END COORDINATE ANALYSIS                  
+                       ========================================          
+SCF Options:
+------------------------------
+Density Fitting: false
+Contraction Mode: none
+Integral Load: static
+Guess: hcore
+Energy Convergence: 1.0e-6
+Density Convergence: 1.0e-6
+DF Energy Convergence: 1.0
+DF Density Convergence: 1.0
+Max Iterations: 40
+DF Max Iterations: 0
+------------------------------
+  0.078679 seconds (20.98 k allocations: 2.704 MiB)
+ 
+----------------------------------------
+   The SCF calculation has converged!   
+----------------------------------------
+Total SCF Energy: -75.9525290480 h
+ 
+  0.040917 seconds (20.75 k allocations: 2.700 MiB)
+  1           O           8.777778          -0.777778     
+  2           H           0.611111          0.388889     
+  3           H           0.611111          0.388889     
+
+  1           O           8.777778          -0.777778     
+  2           H           0.611111          0.388889     
+  3           H           0.611111          0.388889     
+
+          -0.000000   2.663249    0.000000    2.663249     
+
+          -0.000000   2.663249    0.000000    2.663249     
+Running RHF_HCORE test: 2
+Running RHF_HCORE test: 2
+
+ 
+Number of worker processes: 2
+Number of threads per process: 55
+Number of threads in total: 110
+---------------------------------------------------------------------------------
+                       ========================================          
+                             MOLECULAR COORDINATE ANALYSIS               
+                       ========================================          
+
+----------------------------------------          
+         Printing coordinates                     
+            in xyz format...                      
+----------------------------------------          
+ 
+36
+
+O         0.08213393746541664     -2.1522333118540877     -0.0
+C         1.589437307830546     -0.449012965562845     -0.0
+N         4.122381324273123     -0.8633379103991676     0.0
+C         5.834580276894897     1.0590111884348907     0.0
+C         5.145907945604407     3.4734054635760456     -0.0
+C         2.46632787420776     4.076989994390106     0.0
+N         0.8743827112025888     2.014746594532487     0.0
+O         1.6233531130277192     6.1788890199008275     0.0
+H         6.4779069176167505     4.988648178472772     0.0
+H         4.68935214932446     -2.669950102198844     0.0
+H         -0.9901336307547277     2.3700297658517666     0.0
+H         7.774326216982471     0.4790510354979123     0.0
+O         5.390606355987639     -6.183447333174397     0.0
+C         3.842109992478329     -7.8515041944013735     -0.0
+N         1.3220383576617258     -7.407582653674934     0.0
+C         -0.41643135172437695     -9.314453326307255     -0.0
+C         0.22931222718186905     -11.739431862219341     0.0
+C         2.9005007781449033     -12.40598084917329     -0.0
+N         4.512922657251461     -10.330289444870619     -0.0
+O         3.7433552106447303     -14.489156932769502     -0.0
+H         -1.1337106560503512     -13.22715235139507     0.0
+H         0.7729572552195825     -5.592124123513729     0.0
+H         6.356882728477897     -10.691571908496133     -0.0
+H         -2.3463975038346088     -8.703393845075956     -0.0
+O         -2.899757332928837     12.127325595586596     -0.0
+C         -4.347033709416923     10.411725717277662     -0.0
+N         -6.917473121832204     10.779112767040692     -0.0
+H         -7.4780074978394975     12.565882000899377     -0.0
+H         -10.566002489776276     9.3941654637457     -0.0
+C         -8.617268296118029     8.843779246427601     0.0
+C         -7.896886666621503     6.442012171359007     0.0
+H         -9.210538932848701     4.91096394080186     -0.0
+O         -4.363020814894625     3.761948961466956     -0.0
+C         -5.204500003275312     5.866740340347363     0.0
+N         -3.6296747236608407     7.930668378388653     -0.0
+H         -1.7631219940818954     7.587502613494554     -0.0
+
+                       ========================================          
+                                END COORDINATE ANALYSIS                  
+                       ========================================          
+SCF Options:
+------------------------------
+Density Fitting: false
+Contraction Mode: none
+Integral Load: static
+Guess: hcore
+Energy Convergence: 1.0e-6
+Density Convergence: 1.0e-6
+DF Energy Convergence: 0.001
+DF Density Convergence: 0.001
+Max Iterations: 50
+DF Max Iterations: 0
+------------------------------
+
+ 
+----------------------------------------
+   The SCF calculation has converged!   
+----------------------------------------
+Total SCF Energy: -1237.8411260743 h
+ 
+259.180569 seconds (2.67 M allocations: 1.420 GiB, 0.08% gc time)
+259.193835 seconds (2.67 M allocations: 1.420 GiB, 0.05% gc time)
+  1           O           8.599439          -0.599439     
+  2           C           5.412780          0.587220     
+  3           N           7.357863          -0.357863     
+  4           C           5.885056          0.114944     
+  5           C           6.265282          -0.265282     
+  6           C           5.503322          0.496678     
+  7           N           7.470077          -0.470077     
+  8           O           8.540752          -0.540752     
+  9           H           0.871682          0.128318     
+  10           H           0.614048          0.385952     
+  11           H           0.622687          0.377313     
+  12           H           0.857712          0.142288     
+  13           O           8.614517          -0.614517     
+  14           C           5.414502          0.585498     
+  15           N           7.336051          -0.336051     
+  16           C           5.896879          0.103121     
+  17           C           6.150419          -0.150419     
+  18           C           5.643650          0.356350     
+  19           N           7.331253          -0.331253     
+  20           O           8.534320          -0.534320     
+  21           H           0.869462          0.130538     
+  22           H           0.614428          0.385572     
+  23           H           0.748904          0.251096     
+  24           H           0.856395          0.143605     
+  25           O           8.558857          -0.558857     
+  26           C           5.554615          0.445385     
+  27           N           7.223712          -0.223712     
+  28           H           0.766279          0.233721     
+  29           H           0.859663          0.140337     
+  30           C           5.899773          0.100227     
+  31           C           6.279399          -0.279399     
+  32           H           0.878805          0.121195     
+  33           O           8.556029          -0.556029     
+  34           C           5.406704          0.593296     
+  35           N           7.384201          -0.384201     
+  36           H           0.620483          0.379517     
+
+  1           O           8.599439          -0.599439     
+  2           C           5.412780          0.587220     
+  3           N           7.357863          -0.357863     
+  4           C           5.885056          0.114944     
+  5           C           6.265282          -0.265282     
+  6           C           5.503322          0.496678     
+  7           N           7.470077          -0.470077     
+  8           O           8.540752          -0.540752     
+  9           H           0.871682          0.128318     
+  10           H           0.614048          0.385952     
+  11           H           0.622687          0.377313     
+  12           H           0.857712          0.142288     
+  13           O           8.614517          -0.614517     
+  14           C           5.414502          0.585498     
+  15           N           7.336051          -0.336051     
+  16           C           5.896879          0.103121     
+  17           C           6.150419          -0.150419     
+  18           C           5.643650          0.356350     
+  19           N           7.331253          -0.331253     
+  20           O           8.534320          -0.534320     
+  21           H           0.869462          0.130538     
+  22           H           0.614428          0.385572     
+  23           H           0.748904          0.251096     
+  24           H           0.856395          0.143605     
+  25           O           8.558857          -0.558857     
+  26           C           5.554615          0.445385     
+  27           N           7.223712          -0.223712     
+  28           H           0.766279          0.233721     
+  29           H           0.859663          0.140337     
+  30           C           5.899773          0.100227     
+  31           C           6.279399          -0.279399     
+  32           H           0.878805          0.121195     
+  33           O           8.556029          -0.556029     
+  34           C           5.406704          0.593296     
+  35           N           7.384201          -0.384201     
+  36           H           0.620483          0.379517     
+
+          -4.347837   2.409000    0.000000    4.970611     
+
+ 
+Number of worker processes: 2
+Number of threads per process: 55
+Number of threads in total: 110
+          -4.347837   2.409000    0.000000    4.970611     
+
+using non default contraction mode BLAS
+using non default contraction mode BLAS
+---------------------------------------------------------------------------------
+                       ========================================          
+
+                             MOLECULAR COORDINATE ANALYSIS               
+                       ========================================          
+
+----------------------------------------          
+         Printing coordinates                     
+            in xyz format...                      
+----------------------------------------          
+ 
+3
+
+O         0.0     -0.14320516549977125     0.0
+H         1.638033383417192     1.1365739651651092     0.0
+H         -1.638033383417192     1.1365739651651092     0.0
+
+                       ========================================          
+                                END COORDINATE ANALYSIS                  
+                       ========================================          
+SCF Options:
+------------------------------
+Density Fitting: true
+Contraction Mode: BLAS
+Integral Load: static
+Guess: hcore
+Energy Convergence: 1.0e-6
+Density Convergence: 1.0e-6
+DF Energy Convergence: 1.0e-6
+DF Density Convergence: 1.0e-6
+Max Iterations: 40
+DF Max Iterations: 40
+------------------------------
+ 
+----------------------------------------
+   The SCF calculation has converged!     0.041771 seconds (19.63 k allocations: 2.027 MiB)
+
+----------------------------------------
+Total SCF Energy: -75.9525127825 h
+ 
+  1           O           8.777773          -0.777773     
+  0.041575 seconds (19.06 k allocations: 2.010 MiB)  2           H           0.611113          0.388887     
+
+  1           O           8.777773          -0.777773     
+  2           H           0.611113          0.388887     
+  3           H           0.611113          0.388887     
+
+          -0.000000   2.663239    0.000000    2.663239     
+
+Running DF_RHF_BLAS test: 3  3           H           0.611113          0.388887     
+
+          -0.000000   2.663239    0.000000    2.663239     
+
+Running DF_RHF_BLAS test: 3
+
+ 
+Number of worker processes: 2
+Number of threads per process: 55
+Number of threads in total: 110
+using non default contraction mode BLAS
+using non default contraction mode BLAS
+
+---------------------------------------------------------------------------------
+                       ========================================          
+                             MOLECULAR COORDINATE ANALYSIS               
+                       ========================================          
+
+----------------------------------------          
+         Printing coordinates                     
+            in xyz format...                      
+----------------------------------------          
+ 
+36
+
+O         0.08213393746541664     -2.1522333118540877     -0.0
+C         1.589437307830546     -0.449012965562845     -0.0
+N         4.122381324273123     -0.8633379103991676     0.0
+C         5.834580276894897     1.0590111884348907     0.0
+C         5.145907945604407     3.4734054635760456     -0.0
+C         2.46632787420776     4.076989994390106     0.0
+N         0.8743827112025888     2.014746594532487     0.0
+O         1.6233531130277192     6.1788890199008275     0.0
+H         6.4779069176167505     4.988648178472772     0.0
+H         4.68935214932446     -2.669950102198844     0.0
+H         -0.9901336307547277     2.3700297658517666     0.0
+H         7.774326216982471     0.4790510354979123     0.0
+O         5.390606355987639     -6.183447333174397     0.0
+C         3.842109992478329     -7.8515041944013735     -0.0
+N         1.3220383576617258     -7.407582653674934     0.0
+C         -0.41643135172437695     -9.314453326307255     -0.0
+C         0.22931222718186905     -11.739431862219341     0.0
+C         2.9005007781449033     -12.40598084917329     -0.0
+N         4.512922657251461     -10.330289444870619     -0.0
+O         3.7433552106447303     -14.489156932769502     -0.0
+H         -1.1337106560503512     -13.22715235139507     0.0
+H         0.7729572552195825     -5.592124123513729     0.0
+H         6.356882728477897     -10.691571908496133     -0.0
+H         -2.3463975038346088     -8.703393845075956     -0.0
+O         -2.899757332928837     12.127325595586596     -0.0
+C         -4.347033709416923     10.411725717277662     -0.0
+N         -6.917473121832204     10.779112767040692     -0.0
+H         -7.4780074978394975     12.565882000899377     -0.0
+H         -10.566002489776276     9.3941654637457     -0.0
+C         -8.617268296118029     8.843779246427601     0.0
+C         -7.896886666621503     6.442012171359007     0.0
+H         -9.210538932848701     4.91096394080186     -0.0
+O         -4.363020814894625     3.761948961466956     -0.0
+C         -5.204500003275312     5.866740340347363     0.0
+N         -3.6296747236608407     7.930668378388653     -0.0
+H         -1.7631219940818954     7.587502613494554     -0.0
+
+                       ========================================          
+                                END COORDINATE ANALYSIS                  
+                       ========================================          
+SCF Options:
+------------------------------
+Density Fitting: true
+Contraction Mode: BLAS
+Integral Load: static
+Guess: hcore
+Energy Convergence: 1.0e-6
+Density Convergence: 1.0e-6
+DF Energy Convergence: 1.0e-6
+DF Density Convergence: 1.0e-6
+Max Iterations: 50
+DF Max Iterations: 50
+------------------------------
+106.262510 seconds (21.43 M allocations: 59.772 GiB, 0.20% gc time)
+ 
+----------------------------------------
+   The SCF calculation has converged!   
+----------------------------------------
+Total SCF Energy: -1237.8407930994 h
+ 
+106.248386 seconds (20.52 M allocations: 58.876 GiB, 0.18% gc time)
+  1           O           8.599327          -0.599327     
+  2           C           5.413287          0.586713     
+  3           N           7.357471          -0.357471     
+  4           C           5.885286          0.114714     
+  1           O           8.599327          -0.599327     
+  2           C           5.413287          0.586713     
+  3           N           7.357471          -0.357471     
+  4           C           5.885286          0.114714     
+  5           C           6.265086          -0.265086     
+  6           C           5.503775          0.496225     
+  7           N           7.469597          -0.469597     
+  8           O           8.540603          -0.540603     
+  9           H           0.871756          0.128244     
+  10           H           0.614088          0.385912     
+  5           C           6.265086          -0.265086     
+  6           C           5.503775          0.496225     
+  11           H           0.622719          0.377281     
+  12           H           0.857702          0.142298     
+  7           N           7.469597          -0.469597     
+  13           O           8.614400          -0.614400     
+  8           O           8.540603          -0.540603     
+  9           H           0.871756          0.128244     
+  14           C           5.415003          0.584997     
+  10           H           0.614088          0.385912     
+  15           N           7.335598          -0.335598     
+  11           H           0.622719          0.377281     
+  12           H           0.857702          0.142298     
+  16           C           5.897008          0.102992     
+  17           C           6.150547          -0.150547     
+  13           O           8.614400          -0.614400     
+  18           C           5.643844          0.356156     
+  14           C           5.415003          0.584997     
+  19           N           7.330946          -0.330946     
+  15           N           7.335598          -0.335598     
+  20           O           8.534180          -0.534180     
+  16           C           5.897008          0.102992     
+  21           H           0.869531          0.130469     
+  17           C           6.150547          -0.150547     
+  22           H           0.614470          0.385530     
+  18           C           5.643844          0.356156     
+  23           H           0.748874          0.251126     
+  19           N           7.330946          -0.330946     
+  24           H           0.856382          0.143618     
+  20           O           8.534180          -0.534180     
+  25           O           8.558752          -0.558752     
+  21           H           0.869531          0.130469     
+  26           C           5.555041          0.444959     
+  22           H           0.614470          0.385530     
+  27           N           7.223446          -0.223446     
+  23           H           0.748874          0.251126     
+  24           H           0.856382          0.143618     
+  28           H           0.766261          0.233739     
+  25           O           8.558752          -0.558752     
+  29           H           0.859654          0.140346     
+  26           C           5.555041          0.444959     
+  30           C           5.899993          0.100007     
+  27           N           7.223446          -0.223446     
+  31           C           6.279154          -0.279154     
+  28           H           0.766261          0.233739     
+  32           H           0.878879          0.121121     
+  33           O           8.555872          -0.555872     
+  29           H           0.859654          0.140346     
+  30           C           5.899993          0.100007     
+  34           C           5.407217          0.592783     
+  31           C           6.279154          -0.279154     
+  35           N           7.383743          -0.383743     
+  32           H           0.878879          0.121121     
+  36           H           0.620506          0.379494     
+  33           O           8.555872          -0.555872     
+
+  34           C           5.407217          0.592783     
+  35           N           7.383743          -0.383743     
+  36           H           0.620506          0.379494     
+
+          -4.348013   2.409055    0.000000    4.970791     
+
+using non default contraction mode BLAS
+          -4.348013   2.409055    0.000000    4.970791     
+
+ 
+Number of worker processes: 2
+Number of threads per process: 55
+Number of threads in total: 110
+using non default contraction mode BLAS
+---------------------------------------------------------------------------------
+                       ========================================          
+                             MOLECULAR COORDINATE ANALYSIS               
+                       ========================================          
+
+----------------------------------------          
+         Printing coordinates                     
+            in xyz format...                      
+----------------------------------------          
+ 
+3
+
+O         0.0     -0.14320516549977125     
+0.0
+H         1.638033383417192     1.1365739651651092     0.0
+H         -1.638033383417192     1.1365739651651092     0.0
+
+                       ========================================          
+                                END COORDINATE ANALYSIS                  
+                       ========================================          
+SCF Options:
+------------------------------
+Density Fitting: false
+Contraction Mode: BLAS
+Integral Load: static
+Guess: df
+Energy Convergence: 1.0e-6
+Density Convergence: 1.0e-6
+DF Energy Convergence: 0.001
+DF Density Convergence: 0.001
+Max Iterations: 40
+DF Max Iterations: 40
+------------------------------
+ 
+  0.071194 seconds (25.69 k allocations: 2.732 MiB)----------------------------------------
+
+   The SCF calculation has converged!   
+----------------------------------------
+Total SCF Energy: -75.9525290416 h
+ 
+  1           O           8.777778          -0.777778     
+  2           H           0.611111          0.388889     
+  3           H           0.611111          0.388889     
+  0.071537 seconds (25.07 k allocations: 2.713 MiB)
+
+          -0.000000   2.663249    0.000000    2.663249     
+
+  1           O           8.777778          -0.777778     
+Running DF_RHF_GUESS test: 3  2           H           0.611111          0.388889     
+
+  3           H           0.611111          0.388889     
+
+          -0.000000   2.663249    0.000000    2.663249     
+
+Running DF_RHF_GUESS test: 3
+ 
+Number of worker processes: 2
+Number of threads per process: 55
+Number of threads in total: 110using non default contraction mode BLAS
+
+using non default contraction mode BLAS
+---------------------------------------------------------------------------------
+                       ========================================          
+                             MOLECULAR COORDINATE ANALYSIS               
+                       ========================================          
+
+----------------------------------------          
+         Printing coordinates                     
+            in xyz format...                      
+----------------------------------------          
+ 
+36
+
+O         0.08213393746541664     -2.1522333118540877     -0.0
+C         1.589437307830546     -0.449012965562845     -0.0
+N         4.122381324273123     -0.8633379103991676     0.0
+C         5.834580276894897     1.0590111884348907     0.0
+C         5.145907945604407     3.4734054635760456     -0.0
+C         2.46632787420776     4.076989994390106     0.0
+N         0.8743827112025888     2.014746594532487     0.0
+O         1.6233531130277192     6.1788890199008275     0.0
+H         6.4779069176167505     4.988648178472772     0.0
+H         4.68935214932446     -2.669950102198844     0.0
+H         -0.9901336307547277     2.3700297658517666     0.0
+H         7.774326216982471     0.4790510354979123     0.0
+O         5.390606355987639     -6.183447333174397     0.0
+C         3.842109992478329     -7.8515041944013735     -0.0
+N         1.3220383576617258     -7.407582653674934     0.0
+C         -0.41643135172437695     -9.314453326307255     -0.0
+C         0.22931222718186905     -11.739431862219341     0.0
+C         2.9005007781449033     -12.40598084917329     -0.0
+N         4.512922657251461     -10.330289444870619     -0.0
+O         3.7433552106447303     -14.489156932769502     -0.0
+H         -1.1337106560503512     -13.22715235139507     0.0
+H         0.7729572552195825     -5.592124123513729     0.0
+H         6.356882728477897     -10.691571908496133     -0.0
+H         -2.3463975038346088     -8.703393845075956     -0.0
+O         -2.899757332928837     12.127325595586596     -0.0
+C         -4.347033709416923     10.411725717277662     -0.0
+N         -6.917473121832204     10.779112767040692     -0.0
+H         -7.4780074978394975     12.565882000899377     -0.0
+H         -10.566002489776276     9.3941654637457     -0.0
+C         -8.617268296118029     8.843779246427601     0.0
+C         -7.896886666621503     6.442012171359007     0.0
+H         -9.210538932848701     4.91096394080186     -0.0
+O         -4.363020814894625     3.761948961466956     -0.0
+C         -5.204500003275312     5.866740340347363     0.0
+N         -3.6296747236608407     7.930668378388653     -0.0
+H         -1.7631219940818954     7.587502613494554     -0.0
+
+                       ========================================          
+                                END COORDINATE ANALYSIS                  
+                       ========================================          
+SCF Options:
+------------------------------
+Density Fitting: false
+Contraction Mode: BLAS
+Integral Load: static
+Guess: df
+Energy Convergence: 1.0e-6
+Density Convergence: 1.0e-6
+DF Energy Convergence: 0.001
+DF Density Convergence: 0.001
+Max Iterations: 50
+DF Max Iterations: 50
+------------------------------
+
+ 
+----------------------------------------
+   The SCF calculation has converged!   
+----------------------------------------
+Total SCF Energy: -1237.8411259423 h
+ 
+193.414048 seconds (21.52 M allocations: 59.132 GiB, 0.07% gc time)
+193.429536 seconds (22.44 M allocations: 60.028 GiB, 0.08% gc time)
+  1           O           8.599439          -0.599439     
+  2           C           5.412780          0.587220     
+  3           N           7.357863          -0.357863     
+  4           C           5.885056          0.114944     
+  5           C           6.265282          -0.265282     
+  6           C           5.503322          0.496678     
+  7           N           7.470077          -0.470077     
+  8           O           8.540752          -0.540752     
+  9           H           0.871682          0.128318     
+  10           H           0.614048          0.385952     
+  11           H           0.622687          0.377313     
+  12           H           0.857712          0.142288     
+  13           O           8.614517          -0.614517     
+  14           C           5.414502          0.585498     
+  15           N           7.336051          -0.336051     
+  16           C           5.896879          0.103121     
+  17           C           6.150419          -0.150419     
+  18           C           5.643650          0.356350     
+  19           N           7.331253          -0.331253     
+  20           O           8.534320          -0.534320     
+  21           H           0.869462          0.130538     
+  22           H           0.614428          0.385572     
+  23           H           0.748904          0.251096     
+  24           H           0.856395          0.143605     
+  25           O           8.558857          -0.558857     
+  26           C           5.554615          0.445385     
+  27           N           7.223712          -0.223712     
+  28           H           0.766279          0.233721     
+  29           H           0.859663          0.140337     
+  30           C           5.899773          0.100227     
+  31           C           6.279399          -0.279399     
+  32           H           0.878805          0.121195     
+  33           O           8.556029          -0.556029     
+  34           C           5.406704          0.593296     
+  35           N           7.384201          -0.384201     
+  36           H           0.620483          0.379517     
+
+  1           O           8.599439          -0.599439     
+  2           C           5.412780          0.587220     
+  3           N           7.357863          -0.357863     
+  4           C           5.885056          0.114944     
+  5           C           6.265282          -0.265282     
+  6           C           5.503322          0.496678     
+  7           N           7.470077          -0.470077     
+  8           O           8.540752          -0.540752     
+  9           H           0.871682          0.128318     
+  10           H           0.614048          0.385952     
+  11           H           0.622687          0.377313     
+  12           H           0.857712          0.142288     
+  13           O           8.614517          -0.614517     
+  14           C           5.414502          0.585498     
+  15           N           7.336051          -0.336051     
+  16           C           5.896879          0.103121     
+  17           C           6.150419          -0.150419     
+  18           C           5.643650          0.356350     
+  19           N           7.331253          -0.331253     
+  20           O           8.534320          -0.534320     
+  21           H           0.869462          0.130538     
+  22           H           0.614428          0.385572     
+  23           H           0.748904          0.251096     
+  24           H           0.856395          0.143605     
+  25           O           8.558857          -0.558857     
+  26           C           5.554615          0.445385     
+  27           N           7.223712          -0.223712     
+  28           H           0.766279          0.233721     
+  29           H           0.859663          0.140337     
+  30           C           5.899773          0.100227     
+  31           C           6.279399          -0.279399     
+  32           H           0.878805          0.121195     
+  33           O           8.556029          -0.556029     
+  34           C           5.406704          0.593296     
+  35           N           7.384201          -0.384201     
+  36           H           0.620483          0.379517     
+
+          -4.347837   2.409000    -0.000000    4.970611     
+
+ 
+Number of worker processes: 2
+Number of threads per process: 55
+Number of threads in total: 110
+          -4.347837   2.409000    -0.000000    4.970611     
+
+---------------------------------------------------------------------------------
+                       ========================================          
+                             MOLECULAR COORDINATE ANALYSIS               
+                       ========================================          
+
+----------------------------------------          
+         Printing coordinates                     
+            in xyz format...                      
+----------------------------------------          
+ 
+3
+
+O         0.0     -0.14320516549977125     0.0
+H         1.638033383417192     1.1365739651651092     0.0
+H         -1.638033383417192     1.1365739651651092     0.0
+
+                       ========================================          
+                                END COORDINATE ANALYSIS                  
+                       ========================================          
+SCF Options:
+------------------------------
+Density Fitting: false
+Contraction Mode: none
+Integral Load: static
+Guess: hcore
+Energy Convergence: 1.0e-6
+Density Convergence: 1.0e-6
+DF Energy Convergence: 1.0
+DF Density Convergence: 1.0
+Max Iterations: 40
+DF Max Iterations: 0
+------------------------------
+
+ 
+  0.056556 seconds (20.96 k allocations: 2.704 MiB)----------------------------------------
+
+   The SCF calculation has converged!   
+----------------------------------------
+Total SCF Energy: -75.9525290480 h
+ 
+  0.067936 seconds (21.19 k allocations: 2.714 MiB)  1           O           8.777778          -0.777778     
+
+  2           H           0.611111          0.388889     
+  3           H           0.611111          0.388889     
+
+  1           O           8.777778          -0.777778     
+  2           H           0.611111          0.388889     
+  3           H           0.611111          0.388889     
+
+          0.000000   2.663249    -0.000000    2.663249     
+          0.000000   2.663249    -0.000000    2.663249     
+
+
+Running RHF_HCORE test: 3Running RHF_HCORE test: 3
+ 
+
+Number of worker processes: 2
+Number of threads per process: 55
+Number of threads in total: 110
+---------------------------------------------------------------------------------
+                       ========================================          
+                             MOLECULAR COORDINATE ANALYSIS               
+                       ========================================          
+
+----------------------------------------          
+         Printing coordinates                     
+            in xyz format...                      
+----------------------------------------          
+ 
+36
+
+O         0.08213393746541664     -2.1522333118540877     -0.0
+C         1.589437307830546     -0.449012965562845     -0.0
+N         4.122381324273123     -0.8633379103991676     0.0
+C         5.834580276894897     1.0590111884348907     0.0
+C         5.145907945604407     3.4734054635760456     -0.0
+C         2.46632787420776     4.076989994390106     0.0
+N         0.8743827112025888     2.014746594532487     0.0
+O         1.6233531130277192     6.1788890199008275     0.0
+H         6.4779069176167505     4.988648178472772     0.0
+H         4.68935214932446     
+-2.669950102198844     0.0
+H         -0.9901336307547277     2.3700297658517666     0.0
+H         7.774326216982471     0.4790510354979123     0.0
+O         5.390606355987639     -6.183447333174397     0.0
+C         3.842109992478329     -7.8515041944013735     -0.0
+N         1.3220383576617258     -7.407582653674934     0.0
+C         -0.41643135172437695     -9.314453326307255     -0.0
+C         0.22931222718186905     -11.739431862219341     0.0
+C         2.9005007781449033     -12.40598084917329     -0.0
+N         4.512922657251461     -10.330289444870619     -0.0
+O         3.7433552106447303     -14.489156932769502     -0.0
+H         -1.1337106560503512     -13.22715235139507     0.0
+H         0.7729572552195825     -5.592124123513729     0.0
+H         6.356882728477897     -10.691571908496133     -0.0
+H         -2.3463975038346088     -8.703393845075956     -0.0
+O         -2.899757332928837     12.127325595586596     -0.0
+C         -4.347033709416923     10.411725717277662     -0.0
+N         -6.917473121832204     10.779112767040692     -0.0
+H         -7.4780074978394975     12.565882000899377     -0.0
+H         -10.566002489776276     9.3941654637457     -0.0
+C         -8.617268296118029     8.843779246427601     0.0
+C         -7.896886666621503     6.442012171359007     0.0
+H         -9.210538932848701     4.91096394080186     -0.0
+O         -4.363020814894625     3.761948961466956     -0.0
+C         -5.204500003275312     5.866740340347363     0.0
+N         -3.6296747236608407     7.930668378388653     -0.0
+H         -1.7631219940818954     7.587502613494554     -0.0
+
+                       ========================================          
+                                END COORDINATE ANALYSIS                  
+                       ========================================          
+SCF Options:
+------------------------------
+Density Fitting: false
+Contraction Mode: none
+Integral Load: static
+Guess: hcore
+Energy Convergence: 1.0e-6
+Density Convergence: 1.0e-6
+DF Energy Convergence: 0.001
+DF Density Convergence: 0.001
+Max Iterations: 50
+DF Max Iterations: 0
+------------------------------
+249.470884 seconds (2.58 M allocations: 1.383 GiB, 0.06% gc time)
+ 
+----------------------------------------
+   The SCF calculation has converged!   
+----------------------------------------
+Total SCF Energy: -1237.8411261181 h
+ 
+249.469947 seconds (2.58 M allocations: 1.383 GiB, 0.09% gc time)
+  1           O           8.599439          -0.599439     
+  2           C           5.412780          0.587220     
+  3           N           7.357863          -0.357863     
+  4           C           5.885056          0.114944     
+  5           C           6.265282          -0.265282     
+  6           C           5.503322          0.496678     
+  7           N           7.470077          -0.470077     
+  8           O           8.540752          -0.540752     
+  9           H           0.871682          0.128318     
+  10           H           0.614048          0.385952     
+  11           H           0.622687          0.377313     
+  12           H           0.857712          0.142288     
+  13           O           8.614517          -0.614517     
+  14           C           5.414502          0.585498     
+  15           N           7.336051          -0.336051     
+  16           C           5.896879          0.103121     
+  17           C           6.150419          -0.150419     
+  18           C           5.643650          0.356350     
+  19           N           7.331253          -0.331253     
+  20           O           8.534320          -0.534320     
+  21           H           0.869462          0.130538     
+  22           H           0.614428          0.385572     
+  23           H           0.748904          0.251096     
+  24           H           0.856395          0.143605     
+  25           O           8.558857          -0.558857     
+  26           C           5.554615          0.445385     
+  27           N           7.223712          -0.223712     
+  28           H           0.766279          0.233721     
+  29           H           0.859663          0.140337     
+  30           C           5.899773          0.100227     
+  31           C           6.279399          -0.279399     
+  32           H           0.878805          0.121195     
+  33           O           8.556029          -0.556029     
+  34           C           5.406704          0.593296     
+  35           N           7.384201          -0.384201     
+  36           H           0.620483          0.379517     
+
+  1           O           8.599439          -0.599439     
+  2           C           5.412780          0.587220     
+  3           N           7.357863          -0.357863     
+  4           C           5.885056          0.114944     
+  5           C           6.265282          -0.265282     
+  6           C           5.503322          0.496678     
+  7           N           7.470077          -0.470077     
+  8           O           8.540752          -0.540752     
+  9           H           0.871682          0.128318     
+  10           H           0.614048          0.385952     
+  11           H           0.622687          0.377313     
+  12           H           0.857712          0.142288     
+  13           O           8.614517          -0.614517     
+  14           C           5.414502          0.585498     
+  15           N           7.336051          -0.336051     
+  16           C           5.896879          0.103121     
+  17           C           6.150419          -0.150419     
+  18           C           5.643650          0.356350     
+  19           N           7.331253          -0.331253     
+  20           O           8.534320          -0.534320     
+  21           H           0.869462          0.130538     
+  22           H           0.614428          0.385572     
+  23           H           0.748904          0.251096     
+  24           H           0.856395          0.143605     
+  25           O           8.558857          -0.558857     
+  26           C           5.554615          0.445385     
+  27           N           7.223712          -0.223712     
+  28           H           0.766279          0.233721     
+  29           H           0.859663          0.140337     
+  30           C           5.899773          0.100227     
+  31           C           6.279399          -0.279399     
+  32           H           0.878805          0.121195     
+  33           O           8.556029          -0.556029     
+  34           C           5.406704          0.593296     
+  35           N           7.384201          -0.384201     
+  36           H           0.620483          0.379517     
+
+          -4.347837   2.409000    -0.000000    4.970611     
+
+          -4.347837   2.409000    -0.000000    4.970611     
+
