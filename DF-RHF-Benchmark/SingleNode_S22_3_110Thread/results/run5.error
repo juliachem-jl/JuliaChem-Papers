@@ -1,9 +1,0 @@
-loading depenency gcc module
-loading depenency cuda module
-
-Loading openmpi/2.1.6-gcc
-  Loading requirement: cuda/11.2.2 gcc/13.1.0
-
-[77339] signal (15): Terminated
-in expression starting at /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_S22_3_110Thread/density-fitting-vs-rhf.jl:73
-pthread_cond_wait at /lib64/libpthread.so.0 (unknown line)
