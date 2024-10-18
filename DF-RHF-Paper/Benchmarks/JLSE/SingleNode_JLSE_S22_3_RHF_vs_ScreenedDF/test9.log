@@ -1,0 +1,1245 @@
+Date of run: 2024-08-23T22:30:10.755
+args
+["7", "1"]
+running file 7-8
+skylake07
+Testing the following JuliaChem Version
+Status `~/.julia/environments/v1.10/Project.toml`
+  [0a8e60a0] JuliaChem v0.3.1 `../../../source/JuliaChem.jl`
+Threads 56
+BLAS Threads 28
+LBTConfig([ILP64] libmkl_rt.so, [LP64] libmkl_rt.so)
+["/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_JLSE_S22_3_RHF_vs_ScreenedDF/../S22_3/6-311++G_2d_2p/benzene_ammonia_2.json", "/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_JLSE_S22_3_RHF_vs_ScreenedDF/../S22_3/6-311++G_2d_2p/benzene_hcn_2.json"]
+Running RHF DYNAMIC vs DF-RHF Screened vs DF guess (screened) RHF test: /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_JLSE_S22_3_RHF_vs_ScreenedDF/../S22_3/6-311++G_2d_2p/benzene_ammonia_2.json
+parent_folder_of_results: /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_JLSE_S22_3_RHF_vs_ScreenedDF/results
+using non default contraction mode screened
+---------------------------------------------------------------------------------
+                       ========================================          
+                             MOLECULAR COORDINATE ANALYSIS               
+                       ========================================          
+
+----------------------------------------          
+         Printing coordinates                     
+            in xyz format...                      
+----------------------------------------          
+ 
+3
+
+O         0.0     -0.14320516549977125     0.0
+H         1.638033383417192     1.1365739651651092     0.0
+H         -1.638033383417192     1.1365739651651092     0.0
+
+                       ========================================          
+                                END COORDINATE ANALYSIS                  
+                       ========================================          
+SCF Options:
+------------------------------
+Integral Load: dynamic
+Guess: hcore
+Energy Convergence: 1.0e-6
+Density Convergence: 1.0e-6
+Max Iterations: 40
+--------------------------------
+
+Density Fitting Options:
+--------------------------------
+Contraction Mode: screened
+DF Energy Convergence: 1.0e-6
+DF Density Convergence: 1.0e-6
+DF Exchange Block Width: nbas ÷ 10
+DF Screening Sigma: 1.0e-6
+DF Screen Exchange: false
+--------------------------------
+ 
+----------------------------------------
+   The SCF calculation has converged!   
+----------------------------------------
+Total SCF Energy: -75.9525127825 h
+ 
+  9.503462 seconds (9.59 M allocations: 646.444 MiB, 1.47% gc time, 930.92% compilation time)
+  1           O           8.777773          -0.777773     
+  2           H           0.611113          0.388887     
+  3           H           0.611113          0.388887     
+
+          -0.000000   2.663239    0.000000    2.663239     
+
+---------------------------------------------------------------------------------
+                       ========================================          
+                             MOLECULAR COORDINATE ANALYSIS               
+                       ========================================          
+
+----------------------------------------          
+         Printing coordinates                     
+            in xyz format...                      
+----------------------------------------          
+ 
+3
+
+O         0.0     -0.14320516549977125     0.0
+H         1.638033383417192     1.1365739651651092     0.0
+H         -1.638033383417192     1.1365739651651092     0.0
+
+                       ========================================          
+                                END COORDINATE ANALYSIS                  
+                       ========================================          
+SCF Options:
+------------------------------
+Integral Load: dynamic
+Guess: hcore
+Energy Convergence: 1.0e-6
+Density Convergence: 1.0e-6
+Max Iterations: 40
+--------------------------------
+ 
+----------------------------------------
+   The SCF calculation has converged!   
+----------------------------------------
+Total SCF Energy: -75.9525290480 h
+ 
+  0.299530 seconds (159.69 k allocations: 11.158 MiB, 4542.10% compilation time)
+  1           O           8.777778          -0.777778     
+  2           H           0.611111          0.388889     
+  3           H           0.611111          0.388889     
+
+          0.000000   2.663249    -0.000000    2.663249     
+
+using non default contraction mode screened
+---------------------------------------------------------------------------------
+                       ========================================          
+                             MOLECULAR COORDINATE ANALYSIS               
+                       ========================================          
+
+----------------------------------------          
+         Printing coordinates                     
+            in xyz format...                      
+----------------------------------------          
+ 
+3
+
+O         0.0     -0.14320516549977125     0.0
+H         1.638033383417192     1.1365739651651092     0.0
+H         -1.638033383417192     1.1365739651651092     0.0
+
+                       ========================================          
+                                END COORDINATE ANALYSIS                  
+                       ========================================          
+SCF Options:
+------------------------------
+Integral Load: dynamic
+Guess: df
+Energy Convergence: 1.0e-6
+Density Convergence: 1.0e-6
+Max Iterations: 40
+--------------------------------
+ 
+----------------------------------------
+   The SCF calculation has converged!   
+----------------------------------------
+Total SCF Energy: -75.9525290416 h
+ 
+  0.161110 seconds (54.87 k allocations: 4.934 MiB)
+  1           O           8.777778          -0.777778     
+  2           H           0.611111          0.388889     
+  3           H           0.611111          0.388889     
+
+          -0.000000   2.663249    0.000000    2.663249     
+
+starting sample 1
+Running DF_RHF_SCREENED test: 1
+using non default contraction mode screened
+---------------------------------------------------------------------------------
+                       ========================================          
+                             MOLECULAR COORDINATE ANALYSIS               
+                       ========================================          
+
+----------------------------------------          
+         Printing coordinates                     
+            in xyz format...                      
+----------------------------------------          
+ 
+20
+
+C         -1.4418843367808605     -0.17050177208461237     -2.111656918801341
+C         -2.577543877441577     -0.3257369059041003     0.2374775585129085
+C         -1.125671884449772     -0.15949342940100986     2.404712853203107
+C         1.4610873008060885     0.16589201592433778     2.221270983131376
+C         2.5962015277738706     0.32342639711651167     -0.12848365992218205
+C         1.1451533118825101     0.15320329053101567     -2.294788572021846
+H         -2.5676653544939114     -0.30543175821411206     -3.7926160760166767
+H         -4.585547095127301     -0.566494968883898     0.3793167787511138
+H         -2.0076699372200273     -0.27323180569447525     4.226499172786116
+H         2.587157928475388     0.296963059888556     3.9026368362133783
+H         4.603472489867434     0.5734408427299822     -0.2707338689175804
+H         2.0264827159145433     0.2637935069170161     -4.11701749018659
+N         1.3287893849366017     -6.649359108683893     -0.4008480323644912
+H         2.9315299084910116     -6.210994133936476     0.49364740575159666
+H         0.39496913792163024     -7.899572691656634     0.6605571053406311
+H         0.2908481255781632     -5.076682380999106     -0.5042531528200433
+H         -2.0208329197745565     6.46386056991349     -1.6742095832772614
+N         -1.440930369843081     6.648650185378705     0.11207989790806919
+H         -0.043315341868640805     7.916674344700934     0.14005887984892929
+H         -0.7343705550797188     4.984943182357662     0.6541222119190214
+
+                       ========================================          
+                                END COORDINATE ANALYSIS                  
+                       ========================================          
+SCF Options:
+------------------------------
+Integral Load: dynamic
+Guess: hcore
+Energy Convergence: 1.0e-6
+Density Convergence: 1.0e-6
+Max Iterations: 50
+--------------------------------
+
+Density Fitting Options:
+--------------------------------
+Contraction Mode: screened
+DF Energy Convergence: 1.0e-6
+DF Density Convergence: 1.0e-6
+DF Exchange Block Width: nbas ÷ 10
+DF Screening Sigma: 1.0e-6
+DF Screen Exchange: false
+--------------------------------
+WARNING: K_block_width is less than 64, this may not be optimal for performance
+ 
+----------------------------------------
+   The SCF calculation has converged!   
+----------------------------------------
+Total SCF Energy: -343.2065626031 h
+ 
+  5.739646 seconds (23.12 M allocations: 4.034 GiB, 4.42% gc time, 153.13% compilation time)
+  1           C           6.146257          -0.146257     
+  2           C           6.151297          -0.151297     
+  3           C           6.096354          -0.096354     
+  4           C           6.160523          -0.160523     
+  5           C           6.142560          -0.142560     
+  6           C           6.088624          -0.088624     
+  7           H           0.869938          0.130062     
+  8           H           0.876429          0.123571     
+  9           H           0.875686          0.124314     
+  10           H           0.876936          0.123064     
+  11           H           0.873559          0.126441     
+  12           H           0.876641          0.123359     
+  13           N           7.546902          -0.546902     
+  14           H           0.833413          0.166587     
+  15           H           0.833745          0.166255     
+  16           H           0.769114          0.230886     
+  17           H           0.833282          0.166718     
+  18           N           7.547679          -0.547679     
+  19           H           0.834897          0.165103     
+  20           H           0.766164          0.233836     
+
+          0.850232   0.132370    0.468516    0.979757     
+
+Running RHF_DYNAMIC test: 1
+---------------------------------------------------------------------------------
+                       ========================================          
+                             MOLECULAR COORDINATE ANALYSIS               
+                       ========================================          
+
+----------------------------------------          
+         Printing coordinates                     
+            in xyz format...                      
+----------------------------------------          
+ 
+20
+
+C         -1.4418843367808605     -0.17050177208461237     -2.111656918801341
+C         -2.577543877441577     -0.3257369059041003     0.2374775585129085
+C         -1.125671884449772     -0.15949342940100986     2.404712853203107
+C         1.4610873008060885     0.16589201592433778     2.221270983131376
+C         2.5962015277738706     0.32342639711651167     -0.12848365992218205
+C         1.1451533118825101     0.15320329053101567     -2.294788572021846
+H         -2.5676653544939114     -0.30543175821411206     -3.7926160760166767
+H         -4.585547095127301     -0.566494968883898     0.3793167787511138
+H         -2.0076699372200273     -0.27323180569447525     4.226499172786116
+H         2.587157928475388     0.296963059888556     3.9026368362133783
+H         4.603472489867434     0.5734408427299822     -0.2707338689175804
+H         2.0264827159145433     0.2637935069170161     -4.11701749018659
+N         1.3287893849366017     -6.649359108683893     -0.4008480323644912
+H         2.9315299084910116     -6.210994133936476     0.49364740575159666
+H         0.39496913792163024     -7.899572691656634     0.6605571053406311
+H         0.2908481255781632     -5.076682380999106     -0.5042531528200433
+H         -2.0208329197745565     6.46386056991349     -1.6742095832772614
+N         -1.440930369843081     6.648650185378705     0.11207989790806919
+H         -0.043315341868640805     7.916674344700934     0.14005887984892929
+H         -0.7343705550797188     4.984943182357662     0.6541222119190214
+
+                       ========================================          
+                                END COORDINATE ANALYSIS                  
+                       ========================================          
+SCF Options:
+------------------------------
+Integral Load: dynamic
+Guess: hcore
+Energy Convergence: 1.0e-6
+Density Convergence: 1.0e-6
+Max Iterations: 50
+--------------------------------
+ 
+----------------------------------------
+   The SCF calculation has converged!   
+----------------------------------------
+Total SCF Energy: -343.2065903059 h
+ 
+ 33.018176 seconds (49.47 k allocations: 192.735 MiB, 0.02% compilation time)
+  1           C           6.146419          -0.146419     
+  2           C           6.151339          -0.151339     
+  3           C           6.096497          -0.096497     
+  4           C           6.160685          -0.160685     
+  5           C           6.142613          -0.142613     
+  6           C           6.088794          -0.088794     
+  7           H           0.869807          0.130193     
+  8           H           0.876290          0.123710     
+  9           H           0.875558          0.124442     
+  10           H           0.876804          0.123196     
+  11           H           0.873423          0.126577     
+  12           H           0.876520          0.123480     
+  13           N           7.546848          -0.546848     
+  14           H           0.833423          0.166577     
+  15           H           0.833764          0.166236     
+  16           H           0.769160          0.230840     
+  17           H           0.833296          0.166704     
+  18           N           7.547620          -0.547620     
+  19           H           0.834906          0.165094     
+  20           H           0.766233          0.233767     
+
+          0.850206   0.132365    0.468504    0.979728     
+
+Running DF_RHF_GUESS test: 1
+using non default contraction mode screened
+---------------------------------------------------------------------------------
+                       ========================================          
+                             MOLECULAR COORDINATE ANALYSIS               
+                       ========================================          
+
+----------------------------------------          
+         Printing coordinates                     
+            in xyz format...                      
+----------------------------------------          
+ 
+20
+
+C         -1.4418843367808605     -0.17050177208461237     -2.111656918801341
+C         -2.577543877441577     -0.3257369059041003     0.2374775585129085
+C         -1.125671884449772     -0.15949342940100986     2.404712853203107
+C         1.4610873008060885     0.16589201592433778     2.221270983131376
+C         2.5962015277738706     0.32342639711651167     -0.12848365992218205
+C         1.1451533118825101     0.15320329053101567     -2.294788572021846
+H         -2.5676653544939114     -0.30543175821411206     -3.7926160760166767
+H         -4.585547095127301     -0.566494968883898     0.3793167787511138
+H         -2.0076699372200273     -0.27323180569447525     4.226499172786116
+H         2.587157928475388     0.296963059888556     3.9026368362133783
+H         4.603472489867434     0.5734408427299822     -0.2707338689175804
+H         2.0264827159145433     0.2637935069170161     -4.11701749018659
+N         1.3287893849366017     -6.649359108683893     -0.4008480323644912
+H         2.9315299084910116     -6.210994133936476     0.49364740575159666
+H         0.39496913792163024     -7.899572691656634     0.6605571053406311
+H         0.2908481255781632     -5.076682380999106     -0.5042531528200433
+H         -2.0208329197745565     6.46386056991349     -1.6742095832772614
+N         -1.440930369843081     6.648650185378705     0.11207989790806919
+H         -0.043315341868640805     7.916674344700934     0.14005887984892929
+H         -0.7343705550797188     4.984943182357662     0.6541222119190214
+
+                       ========================================          
+                                END COORDINATE ANALYSIS                  
+                       ========================================          
+SCF Options:
+------------------------------
+Integral Load: dynamic
+Guess: df
+Energy Convergence: 1.0e-6
+Density Convergence: 1.0e-6
+Max Iterations: 50
+--------------------------------
+WARNING: K_block_width is less than 64, this may not be optimal for performance
+ 
+----------------------------------------
+   The SCF calculation has converged!   
+----------------------------------------
+Total SCF Energy: -343.2065904262 h
+ 
+ 16.007044 seconds (15.47 M allocations: 3.795 GiB, 2.53% gc time)
+  1           C           6.146419          -0.146419     
+  2           C           6.151339          -0.151339     
+  3           C           6.096497          -0.096497     
+  4           C           6.160685          -0.160685     
+  5           C           6.142613          -0.142613     
+  6           C           6.088794          -0.088794     
+  7           H           0.869807          0.130193     
+  8           H           0.876290          0.123710     
+  9           H           0.875558          0.124442     
+  10           H           0.876804          0.123196     
+  11           H           0.873423          0.126577     
+  12           H           0.876520          0.123480     
+  13           N           7.546848          -0.546848     
+  14           H           0.833423          0.166577     
+  15           H           0.833764          0.166236     
+  16           H           0.769160          0.230840     
+  17           H           0.833296          0.166704     
+  18           N           7.547620          -0.547620     
+  19           H           0.834906          0.165094     
+  20           H           0.766233          0.233767     
+
+          0.850206   0.132365    0.468504    0.979728     
+
+starting sample 2
+Running DF_RHF_SCREENED test: 2
+using non default contraction mode screened
+---------------------------------------------------------------------------------
+                       ========================================          
+                             MOLECULAR COORDINATE ANALYSIS               
+                       ========================================          
+
+----------------------------------------          
+         Printing coordinates                     
+            in xyz format...                      
+----------------------------------------          
+ 
+20
+
+C         -1.4418843367808605     -0.17050177208461237     -2.111656918801341
+C         -2.577543877441577     -0.3257369059041003     0.2374775585129085
+C         -1.125671884449772     -0.15949342940100986     2.404712853203107
+C         1.4610873008060885     0.16589201592433778     2.221270983131376
+C         2.5962015277738706     0.32342639711651167     -0.12848365992218205
+C         1.1451533118825101     0.15320329053101567     -2.294788572021846
+H         -2.5676653544939114     -0.30543175821411206     -3.7926160760166767
+H         -4.585547095127301     -0.566494968883898     0.3793167787511138
+H         -2.0076699372200273     -0.27323180569447525     4.226499172786116
+H         2.587157928475388     0.296963059888556     3.9026368362133783
+H         4.603472489867434     0.5734408427299822     -0.2707338689175804
+H         2.0264827159145433     0.2637935069170161     -4.11701749018659
+N         1.3287893849366017     -6.649359108683893     -0.4008480323644912
+H         2.9315299084910116     -6.210994133936476     0.49364740575159666
+H         0.39496913792163024     -7.899572691656634     0.6605571053406311
+H         0.2908481255781632     -5.076682380999106     -0.5042531528200433
+H         -2.0208329197745565     6.46386056991349     -1.6742095832772614
+N         -1.440930369843081     6.648650185378705     0.11207989790806919
+H         -0.043315341868640805     7.916674344700934     0.14005887984892929
+H         -0.7343705550797188     4.984943182357662     0.6541222119190214
+
+                       ========================================          
+                                END COORDINATE ANALYSIS                  
+                       ========================================          
+SCF Options:
+------------------------------
+Integral Load: dynamic
+Guess: hcore
+Energy Convergence: 1.0e-6
+Density Convergence: 1.0e-6
+Max Iterations: 50
+--------------------------------
+
+Density Fitting Options:
+--------------------------------
+Contraction Mode: screened
+DF Energy Convergence: 1.0e-6
+DF Density Convergence: 1.0e-6
+DF Exchange Block Width: nbas ÷ 10
+DF Screening Sigma: 1.0e-6
+DF Screen Exchange: false
+--------------------------------
+WARNING: K_block_width is less than 64, this may not be optimal for performance
+ 
+----------------------------------------
+   The SCF calculation has converged!   
+----------------------------------------
+Total SCF Energy: -343.2065626031 h
+ 
+  5.708650 seconds (22.28 M allocations: 3.983 GiB, 15.15% gc time)
+  1           C           6.146257          -0.146257     
+  2           C           6.151297          -0.151297     
+  3           C           6.096354          -0.096354     
+  4           C           6.160523          -0.160523     
+  5           C           6.142560          -0.142560     
+  6           C           6.088624          -0.088624     
+  7           H           0.869938          0.130062     
+  8           H           0.876429          0.123571     
+  9           H           0.875686          0.124314     
+  10           H           0.876936          0.123064     
+  11           H           0.873559          0.126441     
+  12           H           0.876641          0.123359     
+  13           N           7.546902          -0.546902     
+  14           H           0.833413          0.166587     
+  15           H           0.833745          0.166255     
+  16           H           0.769114          0.230886     
+  17           H           0.833282          0.166718     
+  18           N           7.547679          -0.547679     
+  19           H           0.834897          0.165103     
+  20           H           0.766164          0.233836     
+
+          0.850232   0.132370    0.468516    0.979757     
+
+Running RHF_DYNAMIC test: 2
+---------------------------------------------------------------------------------
+                       ========================================          
+                             MOLECULAR COORDINATE ANALYSIS               
+                       ========================================          
+
+----------------------------------------          
+         Printing coordinates                     
+            in xyz format...                      
+----------------------------------------          
+ 
+20
+
+C         -1.4418843367808605     -0.17050177208461237     -2.111656918801341
+C         -2.577543877441577     -0.3257369059041003     0.2374775585129085
+C         -1.125671884449772     -0.15949342940100986     2.404712853203107
+C         1.4610873008060885     0.16589201592433778     2.221270983131376
+C         2.5962015277738706     0.32342639711651167     -0.12848365992218205
+C         1.1451533118825101     0.15320329053101567     -2.294788572021846
+H         -2.5676653544939114     -0.30543175821411206     -3.7926160760166767
+H         -4.585547095127301     -0.566494968883898     0.3793167787511138
+H         -2.0076699372200273     -0.27323180569447525     4.226499172786116
+H         2.587157928475388     0.296963059888556     3.9026368362133783
+H         4.603472489867434     0.5734408427299822     -0.2707338689175804
+H         2.0264827159145433     0.2637935069170161     -4.11701749018659
+N         1.3287893849366017     -6.649359108683893     -0.4008480323644912
+H         2.9315299084910116     -6.210994133936476     0.49364740575159666
+H         0.39496913792163024     -7.899572691656634     0.6605571053406311
+H         0.2908481255781632     -5.076682380999106     -0.5042531528200433
+H         -2.0208329197745565     6.46386056991349     -1.6742095832772614
+N         -1.440930369843081     6.648650185378705     0.11207989790806919
+H         -0.043315341868640805     7.916674344700934     0.14005887984892929
+H         -0.7343705550797188     4.984943182357662     0.6541222119190214
+
+                       ========================================          
+                                END COORDINATE ANALYSIS                  
+                       ========================================          
+SCF Options:
+------------------------------
+Integral Load: dynamic
+Guess: hcore
+Energy Convergence: 1.0e-6
+Density Convergence: 1.0e-6
+Max Iterations: 50
+--------------------------------
+
+[70133] signal (15): Terminated
+in expression starting at /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_JLSE_S22_3_RHF_vs_ScreenedDF/density-fitting-vs-rhf.jl:172
+setindex! at ./array.jl:1024 [inlined]
+contract_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:1051 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:957 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+_ZN7libint26Engine8compute2ILNS_8OperatorE10ELNS_6BraKetE1ELm0EEERKSt6vectorIPKdNS_6detail19ext_stack_allocatorIS6_Lm25EEEERKNS_5ShellESF_SF_SF_PKNS_9ShellPairESI_ at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN12RHFTEIEngine17compute_eri_blockEN5jlcxx8ArrayRefIdLi1EEEllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN5jlcxx6detail11CallFunctorIbJR12RHFTEIEngineNS_8ArrayRefIdLi1EEEllllllllEE5applyEPKvNS_13WrappedCppPtrEP10jl_array_tllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+compute_eri_block at /home/ac.jhayes/.julia/packages/CxxWrap/5IZvn/src/CxxWrap.jl:624 [inlined]
+compute_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:972 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:948 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+setindex! at ./array.jl:1024 [inlined]
+contract_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:1051 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:957 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+_ZNK7libint217FmEval_Chebyshev7IdE4evalEPddi at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN7libint26Engine8compute2ILNS_8OperatorE10ELNS_6BraKetE1ELm0EEERKSt6vectorIPKdNS_6detail19ext_stack_allocatorIS6_Lm25EEEERKNS_5ShellESF_SF_SF_PKNS_9ShellPairESI_ at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN12RHFTEIEngine17compute_eri_blockEN5jlcxx8ArrayRefIdLi1EEEllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN5jlcxx6detail11CallFunctorIbJR12RHFTEIEngineNS_8ArrayRefIdLi1EEEllllllllEE5applyEPKvNS_13WrappedCppPtrEP10jl_array_tllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+compute_eri_block at /home/ac.jhayes/.julia/packages/CxxWrap/5IZvn/src/CxxWrap.jl:624 [inlined]
+compute_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:972 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:948 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+_aB_D__0__P__1___TwoPRep_S__0__P__1___Ab__up_0_prereq at /home/ac.jhayes/.julia/artifacts/102529506b62a991eeacee8e81c5eb01a560459e/lib/liblibint2.so (unknown line)
+_aB_D__0__P__1___TwoPRep_S__0__P__1___Ab__up_0 at /home/ac.jhayes/.julia/artifacts/102529506b62a991eeacee8e81c5eb01a560459e/lib/liblibint2.so (unknown line)
+_ZN7libint26Engine8compute2ILNS_8OperatorE10ELNS_6BraKetE1ELm0EEERKSt6vectorIPKdNS_6detail19ext_stack_allocatorIS6_Lm25EEEERKNS_5ShellESF_SF_SF_PKNS_9ShellPairESI_ at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN12RHFTEIEngine17compute_eri_blockEN5jlcxx8ArrayRefIdLi1EEEllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN5jlcxx6detail11CallFunctorIbJR12RHFTEIEngineNS_8ArrayRefIdLi1EEEllllllllEE5applyEPKvNS_13WrappedCppPtrEP10jl_array_tllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+compute_eri_block at /home/ac.jhayes/.julia/packages/CxxWrap/5IZvn/src/CxxWrap.jl:624 [inlined]
+compute_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:972 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:948 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+_ZN7libint26Engine8compute2ILNS_8OperatorE10ELNS_6BraKetE1ELm0EEERKSt6vectorIPKdNS_6detail19ext_stack_allocatorIS6_Lm25EEEERKNS_5ShellESF_SF_SF_PKNS_9ShellPairESI_ at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN12RHFTEIEngine17compute_eri_blockEN5jlcxx8ArrayRefIdLi1EEEllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN5jlcxx6detail11CallFunctorIbJR12RHFTEIEngineNS_8ArrayRefIdLi1EEEllllllllEE5applyEPKvNS_13WrappedCppPtrEP10jl_array_tllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+compute_eri_block at /home/ac.jhayes/.julia/packages/CxxWrap/5IZvn/src/CxxWrap.jl:624 [inlined]
+compute_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:972 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:948 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+setindex! at ./array.jl:1024 [inlined]
+contract_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:1051 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:957 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+getindex at ./essentials.jl:14 [inlined]
+contract_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:1053 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:957 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+_ZN7libint26Engine8compute2ILNS_8OperatorE10ELNS_6BraKetE1ELm0EEERKSt6vectorIPKdNS_6detail19ext_stack_allocatorIS6_Lm25EEEERKNS_5ShellESF_SF_SF_PKNS_9ShellPairESI_ at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN12RHFTEIEngine17compute_eri_blockEN5jlcxx8ArrayRefIdLi1EEEllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN5jlcxx6detail11CallFunctorIbJR12RHFTEIEngineNS_8ArrayRefIdLi1EEEllllllllEE5applyEPKvNS_13WrappedCppPtrEP10jl_array_tllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+compute_eri_block at /home/ac.jhayes/.julia/packages/CxxWrap/5IZvn/src/CxxWrap.jl:624 [inlined]
+compute_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:972 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:948 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+* at ./float.jl:411 [inlined]
+contract_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:1053 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:957 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+_ZN7libint26Engine8compute2ILNS_8OperatorE10ELNS_6BraKetE1ELm0EEERKSt6vectorIPKdNS_6detail19ext_stack_allocatorIS6_Lm25EEEERKNS_5ShellESF_SF_SF_PKNS_9ShellPairESI_ at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN12RHFTEIEngine17compute_eri_blockEN5jlcxx8ArrayRefIdLi1EEEllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN5jlcxx6detail11CallFunctorIbJR12RHFTEIEngineNS_8ArrayRefIdLi1EEEllllllllEE5applyEPKvNS_13WrappedCppPtrEP10jl_array_tllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+compute_eri_block at /home/ac.jhayes/.julia/packages/CxxWrap/5IZvn/src/CxxWrap.jl:624 [inlined]
+compute_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:972 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:948 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+setindex! at ./array.jl:1024 [inlined]
+contract_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:1051 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:957 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+_ZNK7libint217FmEval_Chebyshev7IdE4evalEPddi at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN7libint26Engine8compute2ILNS_8OperatorE10ELNS_6BraKetE1ELm0EEERKSt6vectorIPKdNS_6detail19ext_stack_allocatorIS6_Lm25EEEERKNS_5ShellESF_SF_SF_PKNS_9ShellPairESI_ at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN12RHFTEIEngine17compute_eri_blockEN5jlcxx8ArrayRefIdLi1EEEllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN5jlcxx6detail11CallFunctorIbJR12RHFTEIEngineNS_8ArrayRefIdLi1EEEllllllllEE5applyEPKvNS_13WrappedCppPtrEP10jl_array_tllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+compute_eri_block at /home/ac.jhayes/.julia/packages/CxxWrap/5IZvn/src/CxxWrap.jl:624 [inlined]
+compute_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:972 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:948 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+_ZN7libint26Engine8compute2ILNS_8OperatorE10ELNS_6BraKetE1ELm0EEERKSt6vectorIPKdNS_6detail19ext_stack_allocatorIS6_Lm25EEEERKNS_5ShellESF_SF_SF_PKNS_9ShellPairESI_ at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN12RHFTEIEngine17compute_eri_blockEN5jlcxx8ArrayRefIdLi1EEEllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN5jlcxx6detail11CallFunctorIbJR12RHFTEIEngineNS_8ArrayRefIdLi1EEEllllllllEE5applyEPKvNS_13WrappedCppPtrEP10jl_array_tllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+compute_eri_block at /home/ac.jhayes/.julia/packages/CxxWrap/5IZvn/src/CxxWrap.jl:624 [inlined]
+compute_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:972 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:948 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+_ZNK7libint25Shell4sizeEv at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN7libint26Engine8compute2ILNS_8OperatorE10ELNS_6BraKetE1ELm0EEERKSt6vectorIPKdNS_6detail19ext_stack_allocatorIS6_Lm25EEEERKNS_5ShellESF_SF_SF_PKNS_9ShellPairESI_ at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN12RHFTEIEngine17compute_eri_blockEN5jlcxx8ArrayRefIdLi1EEEllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN5jlcxx6detail11CallFunctorIbJR12RHFTEIEngineNS_8ArrayRefIdLi1EEEllllllllEE5applyEPKvNS_13WrappedCppPtrEP10jl_array_tllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+compute_eri_block at /home/ac.jhayes/.julia/packages/CxxWrap/5IZvn/src/CxxWrap.jl:624 [inlined]
+compute_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:972 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:948 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+- at ./float.jl:410 [inlined]
+decompose at /home/ac.jhayes/source/JuliaChem.jl/src/shared/Indicies.jl:34 [inlined]
+decompose_shell_index_ijkl at /home/ac.jhayes/source/JuliaChem.jl/src/shared/Indicies.jl:15 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:909 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+_ZNK7libint25Shell4sizeEv at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN7libint26Engine8compute2ILNS_8OperatorE10ELNS_6BraKetE1ELm0EEERKSt6vectorIPKdNS_6detail19ext_stack_allocatorIS6_Lm25EEEERKNS_5ShellESF_SF_SF_PKNS_9ShellPairESI_ at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN12RHFTEIEngine17compute_eri_blockEN5jlcxx8ArrayRefIdLi1EEEllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN5jlcxx6detail11CallFunctorIbJR12RHFTEIEngineNS_8ArrayRefIdLi1EEEllllllllEE5applyEPKvNS_13WrappedCppPtrEP10jl_array_tllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+compute_eri_block at /home/ac.jhayes/.julia/packages/CxxWrap/5IZvn/src/CxxWrap.jl:624 [inlined]
+compute_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:972 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:948 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+_ZN7libint26Engine8compute2ILNS_8OperatorE10ELNS_6BraKetE1ELm0EEERKSt6vectorIPKdNS_6detail19ext_stack_allocatorIS6_Lm25EEEERKNS_5ShellESF_SF_SF_PKNS_9ShellPairESI_ at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN12RHFTEIEngine17compute_eri_blockEN5jlcxx8ArrayRefIdLi1EEEllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN5jlcxx6detail11CallFunctorIbJR12RHFTEIEngineNS_8ArrayRefIdLi1EEEllllllllEE5applyEPKvNS_13WrappedCppPtrEP10jl_array_tllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+compute_eri_block at /home/ac.jhayes/.julia/packages/CxxWrap/5IZvn/src/CxxWrap.jl:624 [inlined]
+compute_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:972 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:948 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+_ZN7libint26Engine8compute2ILNS_8OperatorE10ELNS_6BraKetE1ELm0EEERKSt6vectorIPKdNS_6detail19ext_stack_allocatorIS6_Lm25EEEERKNS_5ShellESF_SF_SF_PKNS_9ShellPairESI_ at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN12RHFTEIEngine17compute_eri_blockEN5jlcxx8ArrayRefIdLi1EEEllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN5jlcxx6detail11CallFunctorIbJR12RHFTEIEngineNS_8ArrayRefIdLi1EEEllllllllEE5applyEPKvNS_13WrappedCppPtrEP10jl_array_tllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+compute_eri_block at /home/ac.jhayes/.julia/packages/CxxWrap/5IZvn/src/CxxWrap.jl:624 [inlined]
+compute_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:972 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:948 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+_ZNK7libint25Shell4sizeEv at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN7libint26Engine8compute2ILNS_8OperatorE10ELNS_6BraKetE1ELm0EEERKSt6vectorIPKdNS_6detail19ext_stack_allocatorIS6_Lm25EEEERKNS_5ShellESF_SF_SF_PKNS_9ShellPairESI_ at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN12RHFTEIEngine17compute_eri_blockEN5jlcxx8ArrayRefIdLi1EEEllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN5jlcxx6detail11CallFunctorIbJR12RHFTEIEngineNS_8ArrayRefIdLi1EEEllllllllEE5applyEPKvNS_13WrappedCppPtrEP10jl_array_tllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+compute_eri_block at /home/ac.jhayes/.julia/packages/CxxWrap/5IZvn/src/CxxWrap.jl:624 [inlined]
+compute_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:972 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:948 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+_ZN7libint26Engine8compute2ILNS_8OperatorE10ELNS_6BraKetE1ELm0EEERKSt6vectorIPKdNS_6detail19ext_stack_allocatorIS6_Lm25EEEERKNS_5ShellESF_SF_SF_PKNS_9ShellPairESI_ at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN12RHFTEIEngine17compute_eri_blockEN5jlcxx8ArrayRefIdLi1EEEllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN5jlcxx6detail11CallFunctorIbJR12RHFTEIEngineNS_8ArrayRefIdLi1EEEllllllllEE5applyEPKvNS_13WrappedCppPtrEP10jl_array_tllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+compute_eri_block at /home/ac.jhayes/.julia/packages/CxxWrap/5IZvn/src/CxxWrap.jl:624 [inlined]
+compute_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:972 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:948 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+* at ./int.jl:88 [inlined]
+muladd at ./promotion.jl:515 [inlined]
+triangular_index at /home/ac.jhayes/source/JuliaChem.jl/src/shared/Indicies.jl:29 [inlined]
+decompose_shell_index_ijkl at /home/ac.jhayes/source/JuliaChem.jl/src/shared/Indicies.jl:16 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:909 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+setindex! at ./array.jl:1024 [inlined]
+contract_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:1051 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:957 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+contract_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:1028 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:957 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+* at ./float.jl:411 [inlined]
+* at ./operators.jl:587 [inlined]
+contract_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:1052 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:957 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+ifelse at ./essentials.jl:647 [inlined]
+max at ./math.jl:909 [inlined]
+afoldl at ./operators.jl:546 [inlined]
+max at ./operators.jl:587 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:936 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+_ZNSt17_Function_handlerIFbR12RHFTEIEngineN5jlcxx8ArrayRefIdLi1EEEllllllllEZNS2_11TypeWrapperIS0_E6methodIbS0_JS4_llllllllEEERS7_RKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEMT0_FT_DpT1_EEUlS1_S4_llllllllE_E9_M_invokeERKSt9_Any_dataS1_OS4_OlSU_SU_SU_SU_SU_SU_SU_ at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN5jlcxx6detail11CallFunctorIbJR12RHFTEIEngineNS_8ArrayRefIdLi1EEEllllllllEE5applyEPKvNS_13WrappedCppPtrEP10jl_array_tllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+compute_eri_block at /home/ac.jhayes/.julia/packages/CxxWrap/5IZvn/src/CxxWrap.jl:624 [inlined]
+compute_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:972 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:948 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+getindex at ./essentials.jl:14 [inlined]
+contract_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:1055 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:957 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+_ZN7libint26Engine8compute2ILNS_8OperatorE10ELNS_6BraKetE1ELm0EEERKSt6vectorIPKdNS_6detail19ext_stack_allocatorIS6_Lm25EEEERKNS_5ShellESF_SF_SF_PKNS_9ShellPairESI_ at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN12RHFTEIEngine17compute_eri_blockEN5jlcxx8ArrayRefIdLi1EEEllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN5jlcxx6detail11CallFunctorIbJR12RHFTEIEngineNS_8ArrayRefIdLi1EEEllllllllEE5applyEPKvNS_13WrappedCppPtrEP10jl_array_tllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+compute_eri_block at /home/ac.jhayes/.julia/packages/CxxWrap/5IZvn/src/CxxWrap.jl:624 [inlined]
+compute_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:972 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:948 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+getindex at ./essentials.jl:14 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:924 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+_ZN7libint26Engine8compute2ILNS_8OperatorE10ELNS_6BraKetE1ELm0EEERKSt6vectorIPKdNS_6detail19ext_stack_allocatorIS6_Lm25EEEERKNS_5ShellESF_SF_SF_PKNS_9ShellPairESI_ at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN12RHFTEIEngine17compute_eri_blockEN5jlcxx8ArrayRefIdLi1EEEllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN5jlcxx6detail11CallFunctorIbJR12RHFTEIEngineNS_8ArrayRefIdLi1EEEllllllllEE5applyEPKvNS_13WrappedCppPtrEP10jl_array_tllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+compute_eri_block at /home/ac.jhayes/.julia/packages/CxxWrap/5IZvn/src/CxxWrap.jl:624 [inlined]
+compute_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:972 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:948 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+_ZSt12__any_casterIN7libint26detail15compressed_pairISt10shared_ptrIKNS0_17FmEval_Chebyshev7IdEEENS1_15CoreEvalScratchIS6_EEEEEPvPKSt3any at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+unknown function (ip: 0x3589667)
+unknown function (ip: (nil))
+* at ./float.jl:411 [inlined]
+* at ./operators.jl:587 [inlined]
+contract_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:1052 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:957 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+_ZN7libint26Engine8compute2ILNS_8OperatorE10ELNS_6BraKetE1ELm0EEERKSt6vectorIPKdNS_6detail19ext_stack_allocatorIS6_Lm25EEEERKNS_5ShellESF_SF_SF_PKNS_9ShellPairESI_ at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN12RHFTEIEngine17compute_eri_blockEN5jlcxx8ArrayRefIdLi1EEEllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN5jlcxx6detail11CallFunctorIbJR12RHFTEIEngineNS_8ArrayRefIdLi1EEEllllllllEE5applyEPKvNS_13WrappedCppPtrEP10jl_array_tllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+compute_eri_block at /home/ac.jhayes/.julia/packages/CxxWrap/5IZvn/src/CxxWrap.jl:624 [inlined]
+compute_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:972 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:948 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+_ZN7libint26Engine8compute2ILNS_8OperatorE10ELNS_6BraKetE1ELm0EEERKSt6vectorIPKdNS_6detail19ext_stack_allocatorIS6_Lm25EEEERKNS_5ShellESF_SF_SF_PKNS_9ShellPairESI_ at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN12RHFTEIEngine17compute_eri_blockEN5jlcxx8ArrayRefIdLi1EEEllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN5jlcxx6detail11CallFunctorIbJR12RHFTEIEngineNS_8ArrayRefIdLi1EEEllllllllEE5applyEPKvNS_13WrappedCppPtrEP10jl_array_tllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+compute_eri_block at /home/ac.jhayes/.julia/packages/CxxWrap/5IZvn/src/CxxWrap.jl:624 [inlined]
+compute_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:972 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:948 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+getindex at ./essentials.jl:14 [inlined]
+contract_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:1054 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:957 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+_ZN7libint26Engine8compute2ILNS_8OperatorE10ELNS_6BraKetE1ELm0EEERKSt6vectorIPKdNS_6detail19ext_stack_allocatorIS6_Lm25EEEERKNS_5ShellESF_SF_SF_PKNS_9ShellPairESI_ at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN12RHFTEIEngine17compute_eri_blockEN5jlcxx8ArrayRefIdLi1EEEllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN5jlcxx6detail11CallFunctorIbJR12RHFTEIEngineNS_8ArrayRefIdLi1EEEllllllllEE5applyEPKvNS_13WrappedCppPtrEP10jl_array_tllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+compute_eri_block at /home/ac.jhayes/.julia/packages/CxxWrap/5IZvn/src/CxxWrap.jl:624 [inlined]
+compute_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:972 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:948 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+_ZNK7libint25Shell4sizeEv at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN7libint26Engine8compute2ILNS_8OperatorE10ELNS_6BraKetE1ELm0EEERKSt6vectorIPKdNS_6detail19ext_stack_allocatorIS6_Lm25EEEERKNS_5ShellESF_SF_SF_PKNS_9ShellPairESI_ at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN12RHFTEIEngine17compute_eri_blockEN5jlcxx8ArrayRefIdLi1EEEllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN5jlcxx6detail11CallFunctorIbJR12RHFTEIEngineNS_8ArrayRefIdLi1EEEllllllllEE5applyEPKvNS_13WrappedCppPtrEP10jl_array_tllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+compute_eri_block at /home/ac.jhayes/.julia/packages/CxxWrap/5IZvn/src/CxxWrap.jl:624 [inlined]
+compute_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:972 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:948 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+_ZN7libint26Engine8compute2ILNS_8OperatorE10ELNS_6BraKetE1ELm0EEERKSt6vectorIPKdNS_6detail19ext_stack_allocatorIS6_Lm25EEEERKNS_5ShellESF_SF_SF_PKNS_9ShellPairESI_ at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN12RHFTEIEngine17compute_eri_blockEN5jlcxx8ArrayRefIdLi1EEEllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN5jlcxx6detail11CallFunctorIbJR12RHFTEIEngineNS_8ArrayRefIdLi1EEEllllllllEE5applyEPKvNS_13WrappedCppPtrEP10jl_array_tllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+compute_eri_block at /home/ac.jhayes/.julia/packages/CxxWrap/5IZvn/src/CxxWrap.jl:624 [inlined]
+compute_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:972 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:948 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+_ZN7libint26Engine8compute2ILNS_8OperatorE10ELNS_6BraKetE1ELm0EEERKSt6vectorIPKdNS_6detail19ext_stack_allocatorIS6_Lm25EEEERKNS_5ShellESF_SF_SF_PKNS_9ShellPairESI_ at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN12RHFTEIEngine17compute_eri_blockEN5jlcxx8ArrayRefIdLi1EEEllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN5jlcxx6detail11CallFunctorIbJR12RHFTEIEngineNS_8ArrayRefIdLi1EEEllllllllEE5applyEPKvNS_13WrappedCppPtrEP10jl_array_tllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+compute_eri_block at /home/ac.jhayes/.julia/packages/CxxWrap/5IZvn/src/CxxWrap.jl:624 [inlined]
+compute_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:972 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:948 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+_ZN7libint26Engine8compute2ILNS_8OperatorE10ELNS_6BraKetE1ELm0EEERKSt6vectorIPKdNS_6detail19ext_stack_allocatorIS6_Lm25EEEERKNS_5ShellESF_SF_SF_PKNS_9ShellPairESI_ at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN12RHFTEIEngine17compute_eri_blockEN5jlcxx8ArrayRefIdLi1EEEllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN5jlcxx6detail11CallFunctorIbJR12RHFTEIEngineNS_8ArrayRefIdLi1EEEllllllllEE5applyEPKvNS_13WrappedCppPtrEP10jl_array_tllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+compute_eri_block at /home/ac.jhayes/.julia/packages/CxxWrap/5IZvn/src/CxxWrap.jl:624 [inlined]
+compute_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:972 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:948 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+ifelse at ./essentials.jl:647 [inlined]
+max at ./promotion.jl:532 [inlined]
+contract_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:1055 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:957 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+_ZNK7libint217FmEval_Chebyshev7IdE4evalEPddi at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN7libint26Engine8compute2ILNS_8OperatorE10ELNS_6BraKetE1ELm0EEERKSt6vectorIPKdNS_6detail19ext_stack_allocatorIS6_Lm25EEEERKNS_5ShellESF_SF_SF_PKNS_9ShellPairESI_ at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN12RHFTEIEngine17compute_eri_blockEN5jlcxx8ArrayRefIdLi1EEEllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN5jlcxx6detail11CallFunctorIbJR12RHFTEIEngineNS_8ArrayRefIdLi1EEEllllllllEE5applyEPKvNS_13WrappedCppPtrEP10jl_array_tllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+compute_eri_block at /home/ac.jhayes/.julia/packages/CxxWrap/5IZvn/src/CxxWrap.jl:624 [inlined]
+compute_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:972 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:948 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+contract_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:1049 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:957 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+_ZNK7libint217FmEval_Chebyshev7IdE4evalEPddi at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN7libint26Engine8compute2ILNS_8OperatorE10ELNS_6BraKetE1ELm0EEERKSt6vectorIPKdNS_6detail19ext_stack_allocatorIS6_Lm25EEEERKNS_5ShellESF_SF_SF_PKNS_9ShellPairESI_ at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN12RHFTEIEngine17compute_eri_blockEN5jlcxx8ArrayRefIdLi1EEEllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN5jlcxx6detail11CallFunctorIbJR12RHFTEIEngineNS_8ArrayRefIdLi1EEEllllllllEE5applyEPKvNS_13WrappedCppPtrEP10jl_array_tllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+compute_eri_block at /home/ac.jhayes/.julia/packages/CxxWrap/5IZvn/src/CxxWrap.jl:624 [inlined]
+compute_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:972 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:948 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+_ZN7libint26Engine8compute2ILNS_8OperatorE10ELNS_6BraKetE1ELm0EEERKSt6vectorIPKdNS_6detail19ext_stack_allocatorIS6_Lm25EEEERKNS_5ShellESF_SF_SF_PKNS_9ShellPairESI_ at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN12RHFTEIEngine17compute_eri_blockEN5jlcxx8ArrayRefIdLi1EEEllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN5jlcxx6detail11CallFunctorIbJR12RHFTEIEngineNS_8ArrayRefIdLi1EEEllllllllEE5applyEPKvNS_13WrappedCppPtrEP10jl_array_tllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+compute_eri_block at /home/ac.jhayes/.julia/packages/CxxWrap/5IZvn/src/CxxWrap.jl:624 [inlined]
+compute_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:972 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:948 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+- at ./float.jl:410 [inlined]
+decompose at /home/ac.jhayes/source/JuliaChem.jl/src/shared/Indicies.jl:34 [inlined]
+decompose_shell_index_ijkl at /home/ac.jhayes/source/JuliaChem.jl/src/shared/Indicies.jl:15 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:909 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+_ZSt12__any_casterIN7libint26detail15compressed_pairISt10shared_ptrIKNS0_17FmEval_Chebyshev7IdEEENS1_15CoreEvalScratchIS6_EEEEEPvPKSt3any at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+unknown function (ip: 0x57f706f)
+unknown function (ip: (nil))
+decompose at /home/ac.jhayes/source/JuliaChem.jl/src/shared/Indicies.jl:34 [inlined]
+decompose_shell_index_ijkl at /home/ac.jhayes/source/JuliaChem.jl/src/shared/Indicies.jl:11 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:909 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+_ZN5jlcxx6detail11CallFunctorIbJR12RHFTEIEngineNS_8ArrayRefIdLi1EEEllllllllEE5applyEPKvNS_13WrappedCppPtrEP10jl_array_tllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+compute_eri_block at /home/ac.jhayes/.julia/packages/CxxWrap/5IZvn/src/CxxWrap.jl:624 [inlined]
+compute_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:972 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:948 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+signbit at ./floatfuncs.jl:15 [inlined]
+max at ./math.jl:909 [inlined]
+afoldl at ./operators.jl:546 [inlined]
+max at ./operators.jl:587 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:936 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+_aB_S__0__D__1___TwoPRep_S__0__S__1___Ab__up_0_prereq at /home/ac.jhayes/.julia/artifacts/102529506b62a991eeacee8e81c5eb01a560459e/lib/liblibint2.so (unknown line)
+_aB_S__0__D__1___TwoPRep_S__0__S__1___Ab__up_0 at /home/ac.jhayes/.julia/artifacts/102529506b62a991eeacee8e81c5eb01a560459e/lib/liblibint2.so (unknown line)
+_ZN7libint26Engine8compute2ILNS_8OperatorE10ELNS_6BraKetE1ELm0EEERKSt6vectorIPKdNS_6detail19ext_stack_allocatorIS6_Lm25EEEERKNS_5ShellESF_SF_SF_PKNS_9ShellPairESI_ at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN12RHFTEIEngine17compute_eri_blockEN5jlcxx8ArrayRefIdLi1EEEllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN5jlcxx6detail11CallFunctorIbJR12RHFTEIEngineNS_8ArrayRefIdLi1EEEllllllllEE5applyEPKvNS_13WrappedCppPtrEP10jl_array_tllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+compute_eri_block at /home/ac.jhayes/.julia/packages/CxxWrap/5IZvn/src/CxxWrap.jl:624 [inlined]
+compute_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:972 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:948 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+_ZN7libint26Engine8compute2ILNS_8OperatorE10ELNS_6BraKetE1ELm0EEERKSt6vectorIPKdNS_6detail19ext_stack_allocatorIS6_Lm25EEEERKNS_5ShellESF_SF_SF_PKNS_9ShellPairESI_ at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN12RHFTEIEngine17compute_eri_blockEN5jlcxx8ArrayRefIdLi1EEEllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN5jlcxx6detail11CallFunctorIbJR12RHFTEIEngineNS_8ArrayRefIdLi1EEEllllllllEE5applyEPKvNS_13WrappedCppPtrEP10jl_array_tllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+compute_eri_block at /home/ac.jhayes/.julia/packages/CxxWrap/5IZvn/src/CxxWrap.jl:624 [inlined]
+compute_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:972 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:948 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+_ZN7libint26Engine8compute2ILNS_8OperatorE10ELNS_6BraKetE1ELm0EEERKSt6vectorIPKdNS_6detail19ext_stack_allocatorIS6_Lm25EEEERKNS_5ShellESF_SF_SF_PKNS_9ShellPairESI_ at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN12RHFTEIEngine17compute_eri_blockEN5jlcxx8ArrayRefIdLi1EEEllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN5jlcxx6detail11CallFunctorIbJR12RHFTEIEngineNS_8ArrayRefIdLi1EEEllllllllEE5applyEPKvNS_13WrappedCppPtrEP10jl_array_tllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+compute_eri_block at /home/ac.jhayes/.julia/packages/CxxWrap/5IZvn/src/CxxWrap.jl:624 [inlined]
+compute_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:972 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:948 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+_ZNK7libint217FmEval_Chebyshev7IdE4evalEPddi at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN7libint26Engine8compute2ILNS_8OperatorE10ELNS_6BraKetE1ELm0EEERKSt6vectorIPKdNS_6detail19ext_stack_allocatorIS6_Lm25EEEERKNS_5ShellESF_SF_SF_PKNS_9ShellPairESI_ at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN12RHFTEIEngine17compute_eri_blockEN5jlcxx8ArrayRefIdLi1EEEllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN5jlcxx6detail11CallFunctorIbJR12RHFTEIEngineNS_8ArrayRefIdLi1EEEllllllllEE5applyEPKvNS_13WrappedCppPtrEP10jl_array_tllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+compute_eri_block at /home/ac.jhayes/.julia/packages/CxxWrap/5IZvn/src/CxxWrap.jl:624 [inlined]
+compute_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:972 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:948 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+_ZNK7libint25Shell4sizeEv at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN7libint26Engine8compute2ILNS_8OperatorE10ELNS_6BraKetE1ELm0EEERKSt6vectorIPKdNS_6detail19ext_stack_allocatorIS6_Lm25EEEERKNS_5ShellESF_SF_SF_PKNS_9ShellPairESI_ at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN12RHFTEIEngine17compute_eri_blockEN5jlcxx8ArrayRefIdLi1EEEllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+_ZN5jlcxx6detail11CallFunctorIbJR12RHFTEIEngineNS_8ArrayRefIdLi1EEEllllllllEE5applyEPKvNS_13WrappedCppPtrEP10jl_array_tllllllll at /home/ac.jhayes/source/JuliaChem.jl/deps/src/../libjeri.so (unknown line)
+compute_eri_block at /home/ac.jhayes/.julia/packages/CxxWrap/5IZvn/src/CxxWrap.jl:624 [inlined]
+compute_eris at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:972 [inlined]
+fock_build_thread_kernel at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:948 [inlined]
+do_dynamic_worker at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:847
+#21 at /home/ac.jhayes/source/JuliaChem.jl/src/rhf/energy/SCF.jl:793
+unknown function (ip: 0x7fe037c9aed2)
+_jl_invoke at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci4-2/julialang/julia-release-1-dot-10/src/task.c:1238
+unknown function (ip: (nil))
+Allocations: 106580261 (Pool: 106527122; Big: 53139); GC: 62
+free(): corrupted unsorted chunks
+
+[70133] signal (11.1): Segmentation fault
+in expression starting at /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_JLSE_S22_3_RHF_vs_ScreenedDF/density-fitting-vs-rhf.jl:172

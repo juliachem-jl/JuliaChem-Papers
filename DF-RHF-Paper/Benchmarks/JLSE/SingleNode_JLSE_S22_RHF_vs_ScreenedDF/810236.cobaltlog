@@ -1,0 +1,24 @@
+Jobid: 810236
+qsub -I -q skylake_8180 -n 1 -t 360
+Sat Aug 24 02:07:18 2024 +0000 (UTC) submitted with cwd set to: /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_JLSE_S22_RHF_vs_ScreenedDF
+jobid 810236 submitted from terminal /dev/pts/87
+Sat Aug 24 02:07:41 2024 +0000 (UTC) 
+Sat Aug 24 02:07:41 2024 +0000 (UTC) Command: '/usr/bin/ssh' 'skylake07' '/usr/libexec/cobalt/cobalt-launcher.py' '--nf' '/var/tmp/cobalt.810236' '--jobid' '810236' '--cwd' '/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_JLSE_S22_RHF_vs_ScreenedDF' '--env' 'COBALT_JOBID=810236' '/bin/sleep' '21600'
+Sat Aug 24 02:07:41 2024 +0000 (UTC) 
+Sat Aug 24 02:07:41 2024 +0000 (UTC) Environment:
+Sat Aug 24 02:07:41 2024 +0000 (UTC) SHELL=/bin/bash
+Sat Aug 24 02:07:41 2024 +0000 (UTC) COBALT_NODEFILE=/tmp/tmpGWz4db
+Sat Aug 24 02:07:41 2024 +0000 (UTC) COBALT_PARTNAME=skylake07
+Sat Aug 24 02:07:41 2024 +0000 (UTC) COBALT_JOBID=810236
+Sat Aug 24 02:07:41 2024 +0000 (UTC) COBALT_STARTTIME=1724465242
+Sat Aug 24 02:07:41 2024 +0000 (UTC) LOGNAME=ac.jhayes
+Sat Aug 24 02:07:41 2024 +0000 (UTC) USER=ac.jhayes
+Sat Aug 24 02:07:41 2024 +0000 (UTC) COBALT_ENDTIME=1724486842
+Sat Aug 24 02:07:41 2024 +0000 (UTC) COBALT_PARTSIZE=1
+Sat Aug 24 02:07:41 2024 +0000 (UTC) HOME=/home/ac.jhayes
+Sat Aug 24 02:07:41 2024 +0000 (UTC) COBALT_JOBSIZE=1
+Sat Aug 24 02:07:41 2024 +0000 (UTC) 
+Sat Aug 24 02:07:41 2024 +0000 (UTC) Info: stdin received from /dev/null
+Sat Aug 24 02:07:41 2024 +0000 (UTC) Info: stdout sent to /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_JLSE_S22_RHF_vs_ScreenedDF/810236.output
+Sat Aug 24 02:07:41 2024 +0000 (UTC) Info: stderr sent to /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_JLSE_S22_RHF_vs_ScreenedDF/810236.error
+Sat Aug 24 02:07:41 2024 +0000 (UTC) 

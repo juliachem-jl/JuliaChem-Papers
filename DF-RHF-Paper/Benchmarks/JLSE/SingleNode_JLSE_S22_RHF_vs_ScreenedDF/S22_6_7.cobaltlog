@@ -1,0 +1,25 @@
+Jobid: 810231
+qsub --mode script -n 1 -t 6:00:00 -O /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_JLSE_S22_RHF_vs_ScreenedDF/S22_6_7 -q skylake_8180 -q skylake_8180 -n 1 /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_JLSE_S22_RHF_vs_ScreenedDF/s22_6_7.sh
+Sat Aug 24 00:27:28 2024 +0000 (UTC) submitted with cwd set to: /home/ac.jhayes/source/JuliaChem.jl
+jobid 810231 submitted from terminal /dev/pts/88
+Sat Aug 24 00:27:55 2024 +0000 (UTC) 
+Sat Aug 24 00:27:55 2024 +0000 (UTC) Command: '/usr/bin/ssh' 'skylake08' '/usr/libexec/cobalt/cobalt-launcher.py' '--nf' '/var/tmp/cobalt.810231' '--jobid' '810231' '--cwd' '/home/ac.jhayes/source/JuliaChem.jl' '--env' 'COBALT_JOBID=810231' '/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_JLSE_S22_RHF_vs_ScreenedDF/s22_6_7.sh'
+Sat Aug 24 00:27:55 2024 +0000 (UTC) 
+Sat Aug 24 00:27:55 2024 +0000 (UTC) Environment:
+Sat Aug 24 00:27:55 2024 +0000 (UTC) SHELL=/bin/bash
+Sat Aug 24 00:27:55 2024 +0000 (UTC) COBALT_NODEFILE=/tmp/tmp2Jk0ph
+Sat Aug 24 00:27:55 2024 +0000 (UTC) COBALT_PARTNAME=skylake08
+Sat Aug 24 00:27:55 2024 +0000 (UTC) COBALT_JOBID=810231
+Sat Aug 24 00:27:55 2024 +0000 (UTC) COBALT_STARTTIME=1724459257
+Sat Aug 24 00:27:55 2024 +0000 (UTC) LOGNAME=ac.jhayes
+Sat Aug 24 00:27:55 2024 +0000 (UTC) USER=ac.jhayes
+Sat Aug 24 00:27:55 2024 +0000 (UTC) COBALT_ENDTIME=1724480857
+Sat Aug 24 00:27:55 2024 +0000 (UTC) COBALT_PARTSIZE=1
+Sat Aug 24 00:27:55 2024 +0000 (UTC) HOME=/home/ac.jhayes
+Sat Aug 24 00:27:55 2024 +0000 (UTC) COBALT_JOBSIZE=1
+Sat Aug 24 00:27:55 2024 +0000 (UTC) 
+Sat Aug 24 00:27:55 2024 +0000 (UTC) Info: stdin received from /dev/null
+Sat Aug 24 00:27:55 2024 +0000 (UTC) Info: stdout sent to /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_JLSE_S22_RHF_vs_ScreenedDF/S22_6_7.output
+Sat Aug 24 00:27:55 2024 +0000 (UTC) Info: stderr sent to /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_JLSE_S22_RHF_vs_ScreenedDF/S22_6_7.error
+Sat Aug 24 00:27:55 2024 +0000 (UTC) 
+Sat Aug 24 01:09:32 2024 +0000 (UTC) Info: task completed normally with an exit code of 0; initiating job cleanup and removal

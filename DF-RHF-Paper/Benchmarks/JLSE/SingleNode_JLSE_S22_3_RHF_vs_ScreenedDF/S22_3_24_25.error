@@ -1,0 +1,4 @@
+Loading intel/oneapi/release/2024.1
+  Loading requirement: spack/gcc-0.6.1 gmp/6.1.2 mpc/1.1.0 mpfr/4.0.2
+    zlib/1.2.11 zstd/1.5.0 gcc/11.4.0 mpich/4.2.1-intel
+    intel_compute_runtime/release/821.36

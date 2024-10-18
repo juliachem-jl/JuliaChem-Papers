@@ -1,0 +1,25 @@
+Jobid: 810225
+qsub --mode script -n 1 -t 6:00:00 -O /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_JLSE_S22_3_RHF_vs_ScreenedDF/S22_3_11_12 -q skylake_8180 -q skylake_8180 -n 1 /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_JLSE_S22_3_RHF_vs_ScreenedDF/s22_11_12.sh
+Fri Aug 23 22:36:43 2024 +0000 (UTC) submitted with cwd set to: /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_JLSE_S22_3_RHF_vs_ScreenedDF
+jobid 810225 submitted from terminal /dev/pts/26
+Fri Aug 23 22:37:40 2024 +0000 (UTC) 
+Fri Aug 23 22:37:40 2024 +0000 (UTC) Command: '/usr/bin/ssh' 'skylake11' '/usr/libexec/cobalt/cobalt-launcher.py' '--nf' '/var/tmp/cobalt.810225' '--jobid' '810225' '--cwd' '/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_JLSE_S22_3_RHF_vs_ScreenedDF' '--env' 'COBALT_JOBID=810225' '/home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_JLSE_S22_3_RHF_vs_ScreenedDF/s22_11_12.sh'
+Fri Aug 23 22:37:40 2024 +0000 (UTC) 
+Fri Aug 23 22:37:40 2024 +0000 (UTC) Environment:
+Fri Aug 23 22:37:40 2024 +0000 (UTC) SHELL=/bin/bash
+Fri Aug 23 22:37:40 2024 +0000 (UTC) COBALT_NODEFILE=/tmp/tmpgGFeZA
+Fri Aug 23 22:37:40 2024 +0000 (UTC) COBALT_PARTNAME=skylake11
+Fri Aug 23 22:37:40 2024 +0000 (UTC) COBALT_JOBID=810225
+Fri Aug 23 22:37:40 2024 +0000 (UTC) COBALT_STARTTIME=1724452643
+Fri Aug 23 22:37:40 2024 +0000 (UTC) LOGNAME=ac.jhayes
+Fri Aug 23 22:37:40 2024 +0000 (UTC) USER=ac.jhayes
+Fri Aug 23 22:37:40 2024 +0000 (UTC) COBALT_ENDTIME=1724474243
+Fri Aug 23 22:37:40 2024 +0000 (UTC) COBALT_PARTSIZE=1
+Fri Aug 23 22:37:40 2024 +0000 (UTC) HOME=/home/ac.jhayes
+Fri Aug 23 22:37:40 2024 +0000 (UTC) COBALT_JOBSIZE=1
+Fri Aug 23 22:37:40 2024 +0000 (UTC) 
+Fri Aug 23 22:37:40 2024 +0000 (UTC) Info: stdin received from /dev/null
+Fri Aug 23 22:37:40 2024 +0000 (UTC) Info: stdout sent to /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_JLSE_S22_3_RHF_vs_ScreenedDF/S22_3_11_12.output
+Fri Aug 23 22:37:40 2024 +0000 (UTC) Info: stderr sent to /home/ac.jhayes/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Benchmark/SingleNode_JLSE_S22_3_RHF_vs_ScreenedDF/S22_3_11_12.error
+Fri Aug 23 22:37:40 2024 +0000 (UTC) 
+Fri Aug 23 23:16:26 2024 +0000 (UTC) Info: task completed normally with an exit code of 0; initiating job cleanup and removal
