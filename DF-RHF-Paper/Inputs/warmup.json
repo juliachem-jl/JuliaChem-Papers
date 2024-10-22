@@ -1,0 +1,21 @@
+{
+    "molecule": {
+      "geometry": [
+        0.00000,       -0.07579,        0.00000,
+        0.86681,        0.60144,        0.00000,
+       -0.86681,        0.60144,        0.00000
+      ],
+      "symbols": [ "O", "H", "H"],
+      "molecular_charge":0
+    },
+    "driver": "energy",
+    "model": {
+      "method": "RHF"
+  
+    },
+    "keywords": {
+      "scf": {
+  
+      }
+    }
+  }

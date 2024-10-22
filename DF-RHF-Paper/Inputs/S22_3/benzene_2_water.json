@@ -42,7 +42,6 @@
   "driver": "energy",
   "model": {
     "method": "RHF"
-    "basis": "6-31+G*"
   },
   "keywords": {
     "scf": {

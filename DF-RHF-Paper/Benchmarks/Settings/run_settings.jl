@@ -25,6 +25,7 @@ function DF_RHF_screenedCPU_1_rank()
     scf_keywords["load"] = "static"
     scf_keywords["contraction_mode"] = "screened"
     scf_keywords["niter"] = 50
+    scf_keywords["df_exchange_n_blocks"] = 10
     return scf_keywords
 end
 
