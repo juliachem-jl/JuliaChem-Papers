@@ -126,10 +126,6 @@ gpu_2_path = "/pscratch/sd/j/jhayes1/source/JuliaChem.jl_working/JuliaChem-Paper
 gpu_3_path = "/pscratch/sd/j/jhayes1/source/JuliaChem.jl_working/JuliaChem-Papers/DF-RHF-Paper/Benchmarks/0.4.1/polyglycine/Perlmutter/DF_RHF_adaptive_GPU_1_rank_3GPU"
 gpu_4_path = "/pscratch/sd/j/jhayes1/source/JuliaChem.jl_working/JuliaChem-Papers/DF-RHF-Paper/Benchmarks/0.4.1/polyglycine/Perlmutter/DF_RHF_adaptive_GPU_1_rank_4GPU"
 
-# gpu_1_path = "/pscratch/sd/j/jhayes1/source/JuliaChem.jl_working/JuliaChem-Papers/DF-RHF-Paper/Benchmarks/0.4.1/polyglycine/Perlmutter/cc-pvdz/DF_RHF_adaptive_GPU_1_rank_1GPU"
-# gpu_2_path = "/pscratch/sd/j/jhayes1/source/JuliaChem.jl_working/JuliaChem-Papers/DF-RHF-Paper/Benchmarks/0.4.1/polyglycine/Perlmutter/cc-pvdz/DF_RHF_adaptive_GPU_1_rank_2GPU"
-# gpu_3_path = "/pscratch/sd/j/jhayes1/source/JuliaChem.jl_working/JuliaChem-Papers/DF-RHF-Paper/Benchmarks/0.4.1/polyglycine/Perlmutter/cc-pvdz/DF_RHF_adaptive_GPU_1_rank_3GPU"
-# gpu_4_path = "/pscratch/sd/j/jhayes1/source/JuliaChem.jl_working/JuliaChem-Papers/DF-RHF-Paper/Benchmarks/0.4.1/polyglycine/Perlmutter/cc-pvdz/DF_RHF_adaptive_GPU_1_rank_4GPU"
 
 
 main([gpu_1_path, gpu_2_path, gpu_3_path, gpu_4_path])

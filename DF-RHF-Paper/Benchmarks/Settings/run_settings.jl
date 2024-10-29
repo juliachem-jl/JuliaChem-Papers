@@ -32,7 +32,7 @@ function DF_RHF_screenedCPU_1_rank()
     scf_keywords["df_sigma"] = 1E-6
     scf_keywords["load"] = "static"
     scf_keywords["contraction_mode"] = "screened"
-    scf_keywords["niter"] = 10
+    scf_keywords["niter"] = 50
     scf_keywords["df_exchange_n_blocks"] = 10
     return scf_keywords
 end
@@ -58,7 +58,7 @@ function RHF_staticCPU_1_rank()
     scf_keywords["load"] = "static"
     scf_keywords["dele"] = 1E-5
     scf_keywords["rmsd"] = 1E-5
-    scf_keywords["niter"] = 10
+    scf_keywords["niter"] = 50
     return scf_keywords
 end
 
@@ -77,7 +77,7 @@ function DF_RHF_adaptive_GPU_1_rank_1GPU()
     scf_keywords["df_sigma"] = 1E-6
     scf_keywords["load"] = "static"
     scf_keywords["contraction_mode"] = "GPU"
-    scf_keywords["niter"] = 10
+    scf_keywords["niter"] = 50
     scf_keywords["df_exchange_n_blocks"] = 0
     scf_keywords["df_screen_exchange"] = false
     # #GPU algorithm specific
