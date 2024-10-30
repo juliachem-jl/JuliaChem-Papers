@@ -13,29 +13,31 @@
 
 # git checkout tags/0.4.3
 
+module load julia
 lscpu
 
+export JC_path=/pscratch/sd/j/jhayes1/source/JuliaChem.jl
 
-export script_path=/work/LAS/mgordon-lab/jhayes1/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Paper/Benchmarks/0.4.3/alkane/Nova-IASTATE-alkane
+export script_path=$JC_path/JuliaChem-Papers/DF-RHF-Paper/Benchmarks/0.4.3/alkane/Nova-IASTATE-alkane
 cd $script_path
-export input_file_path=/work/LAS/mgordon-lab/jhayes1/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Paper/Inputs/alkane
+export input_file_path=$JC_path/JuliaChem-Papers/DF-RHF-Paper/Inputs/alkane
 echo $input_file_path
 
 export PATH=/work/LAS/mgordon-lab/jhayes1/languages/julia-1.10.5/bin:$PATH
 
 
 
-export cpu_getter_script=/work/LAS/mgordon-lab/jhayes1/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Paper/Benchmarks/Scripts/run_with_cpu_test.jl
+export cpu_getter_script=$JC_path/JuliaChem-Papers/DF-RHF-Paper/Benchmarks/Scripts/run_with_cpu_test.jl
 
 #run the core getter script and get result into a variable usable by this script 
 cpu_metadata=$(julia $cpu_getter_script)
 #split the metadata into an array based on comma separated values
 cpu_metadata_array=(${cpu_metadata//,/ })
-echo "cpu_metadata_array: ${cpu_metadata_array[@]}" #ncpu,n_socket,threads,threads_per_core,cores_per_socket
+echo "cpu_metadata_array: ${cpu_metadata_array[@]}" #n_cores,n_socket,threads,threads_per_core,cores_per_socket,total_cores
 
 
 
-export threads=${cpu_metadata_array[0]}
+export threads=${cpu_metadata_array[4]}
 export OMP_NUM_THREADS=${cpu_metadata_array[2]}
 export MKL_DYNAMIC=false
 

@@ -29,7 +29,8 @@ function main()
         
     end
 
-    println("$ncpus, $nsockets, $ncores_per_soccet, $nthreads_per_core")
+    total_cores=ncores_per_soccet*nsockets
+    println("$ncpus, $nsockets, $ncores_per_soccet, $nthreads_per_core, $total_cores")
 
 end
 

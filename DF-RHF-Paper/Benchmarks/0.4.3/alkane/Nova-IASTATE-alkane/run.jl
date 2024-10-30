@@ -5,7 +5,7 @@ using Pkg
 using LinearAlgebra
 using MPI 
 using Base.Threads
-using MKL
+# using MKL
 
 include("../../../Scripts/input_output_file_helper.jl")
 include("../../../Settings/run_settings.jl")
