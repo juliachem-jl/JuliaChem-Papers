@@ -1,6 +1,12 @@
 function get_settings(settings_id)
     if settings_id == "DF_RHF_screenedCPU_1_rank"
         return DF_RHF_screenedCPU_1_rank()
+    elseif settings_id == "DF_RHF_screenedCPU_2_rank"
+        return DF_RHF_screenedCPU_2_rank()
+    elseif settings_id == "DF_RHF_screenedCPU_3_rank"
+        return DF_RHF_screenedCPU_3_rank()
+    elseif settings_id == "DF_RHF_screenedCPU_4_rank"
+        return DF_RHF_screenedCPU_4_rank()
     elseif settings_id == "RHF_staticCPU_1_rank"
         return RHF_staticCPU_1_rank()
     elseif settings_id == "RHF_dynamicCPU_1_rank"
@@ -35,6 +41,21 @@ function DF_RHF_screenedCPU_1_rank()
     scf_keywords["niter"] = 50
     scf_keywords["df_exchange_n_blocks"] = 10
     return scf_keywords
+end
+
+function DF_RHF_screenedCPU_2_rank()
+    scf_keywords = DF_RHF_screenedCPU_1_rank()
+    return scf_keywords
+end
+
+function DF_RHF_screenedCPU_3_rank()
+    scf_keywords = DF_RHF_screenedCPU_1_rank()
+    return scf_keywords
+end
+
+function DF_RHF_screenedCPU_4_rank()
+    scf_keywords = DF_RHF_screenedCPU_1_rank()
+    return scf_keywords 
 end
 
 function DF_RHF_screenedCPU_as_guess_1_rank()
