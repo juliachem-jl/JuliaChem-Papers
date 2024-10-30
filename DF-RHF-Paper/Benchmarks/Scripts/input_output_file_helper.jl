@@ -1,6 +1,6 @@
 function get_file_pathsV1(inputs_dir::String) :: Tuple{Array{String,1}, Array{String,1}}
     #execute ls -Sr command to get the list of files in the directory
-    file_names = read(`ls $(inputs_dir) -S`, String) #file names in order ascending size
+    file_names = read(`ls $(inputs_dir) -Sr`, String) #file names in order ascending size
     #split the file names by new line
     file_names = split(file_names, "\n")
     #filter out empty strings
