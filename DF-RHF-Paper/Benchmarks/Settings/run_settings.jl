@@ -1,35 +1,23 @@
 function get_settings(settings_id)
-    if settings_id == "DF_RHF_screenedCPU_1_rank"
-        return DF_RHF_screenedCPU_1_rank()
-    elseif settings_id == "DF_RHF_screenedCPU_2_rank"
-        return DF_RHF_screenedCPU_2_rank()
-    elseif settings_id == "DF_RHF_screenedCPU_3_rank"
-        return DF_RHF_screenedCPU_3_rank()
-    elseif settings_id == "DF_RHF_screenedCPU_4_rank"
-        return DF_RHF_screenedCPU_4_rank()
-    elseif settings_id == "RHF_staticCPU_1_rank"
-        return RHF_staticCPU_1_rank()
-    elseif settings_id == "RHF_dynamicCPU_1_rank"
-        return RHF_dynamicCPU_1_rank()
-    elseif settings_id == "DF_RHF_screenedCPU_as_guess_1_rank"
-        return DF_RHF_screenedCPU_as_guess_1_rank()
-    elseif settings_id == "DF_RHF_denseCPU_1_rank"
-        return DF_RHF_denseCPU_1_rank()
-    elseif settings_id == "DF_RHF_adaptive_GPU_1_rank_1GPU"
-        return DF_RHF_adaptive_GPU_1_rank_1GPU()
-    elseif settings_id == "DF_RHF_adaptive_GPU_1_rank_2GPU"
-        return DF_RHF_adaptive_GPU_1_rank_2GPU()
-    elseif settings_id == "DF_RHF_adaptive_GPU_1_rank_3GPU"
-        return DF_RHF_adaptive_GPU_1_rank_3GPU()
-    elseif settings_id == "DF_RHF_adaptive_GPU_1_rank_4GPU"
-        return DF_RHF_adaptive_GPU_1_rank_4GPU()
+    if settings_id == "DF_RHF_screenedCPU"
+        return DF_RHF_screenedCPU()
+    elseif settings_id == "RHF_staticCPU"
+        return RHF_staticCPU()
+    elseif settings_id == "RHF_dynamicCPU"
+        return RHF_dynamicCPU()
+    elseif settings_id == "DF_RHF_screenedCPU_as_guess"
+        return DF_RHF_screenedCPU_as_guess()
+    elseif settings_id == "DF_RHF_denseCPU"
+        return DF_RHF_denseCPU()
+    elseif settings_id == "DF_RHF_GPU_adaptive"
+        return DF_RHF_GPU_adaptive()
     else
         println("Error: settings_id not recognized")
         return
     end
 end
 
-function DF_RHF_screenedCPU_1_rank()
+function DF_RHF_screenedCPU()
     scf_keywords = Dict{String,Any}()
     scf_keywords["scf_type"] = "df"
     scf_keywords["guess"] = "hcore"
@@ -43,36 +31,23 @@ function DF_RHF_screenedCPU_1_rank()
     return scf_keywords
 end
 
-function DF_RHF_screenedCPU_2_rank()
-    scf_keywords = DF_RHF_screenedCPU_1_rank()
-    return scf_keywords
-end
 
-function DF_RHF_screenedCPU_3_rank()
-    scf_keywords = DF_RHF_screenedCPU_1_rank()
-    return scf_keywords
-end
 
-function DF_RHF_screenedCPU_4_rank()
-    scf_keywords = DF_RHF_screenedCPU_1_rank()
-    return scf_keywords 
-end
-
-function DF_RHF_screenedCPU_as_guess_1_rank()
-    scf_keywords = DF_RHF_screenedCPU_1_rank()
+function DF_RHF_screenedCPU_as_guess()
+    scf_keywords = DF_RHF_screenedCPU()
     scf_keywords["guess"] = "df"
     scf_keywords["df_dele"] = 1E-3
     scf_keywords["df_rmsd"] = 1E-3
     return scf_keywords
 end
 
-function DF_RHF_denseCPU_1_rank()
-    scf_keywords = DF_RHF_screenedCPU_1_rank()
+function DF_RHF_denseCPU()
+    scf_keywords = DF_RHF_screenedCPU()
     scf_keywords["contraction_mode"] = "dense"
     return scf_keywords
 end
 
-function RHF_staticCPU_1_rank()
+function RHF_staticCPU()
     scf_keywords = Dict{String,Any}()
     scf_keywords["scf_type"] = "rhf"
     scf_keywords["guess"] = "hcore"
@@ -83,13 +58,13 @@ function RHF_staticCPU_1_rank()
     return scf_keywords
 end
 
-function RHF_dynamicCPU_1_rank()
-    scf_keywords = RHF_staticCPU_1_rank()
+function RHF_dynamicCPU()
+    scf_keywords = RHF_staticCPU()
     scf_keywords["load"] = "dynamic"
     return scf_keywords
 end
 
-function DF_RHF_adaptive_GPU_1_rank_1GPU()
+function DF_RHF_GPU_adaptive()
     scf_keywords = Dict{String,Any}()
     scf_keywords["scf_type"] = "df"
     scf_keywords["guess"] = "hcore"
@@ -104,25 +79,6 @@ function DF_RHF_adaptive_GPU_1_rank_1GPU()
     # #GPU algorithm specific
     scf_keywords["df_force_dense"] = false
     scf_keywords["df_use_adaptive"] = true
-    scf_keywords["num_devices"] = 1
     scf_keywords["df_K_sym_type"] = "square"
-    return scf_keywords
-end
-
-function DF_RHF_adaptive_GPU_1_rank_2GPU()
-    scf_keywords = DF_RHF_adaptive_GPU_1_rank_1GPU()
-    scf_keywords["num_devices"] = 2
-    return scf_keywords
-end
-
-function DF_RHF_adaptive_GPU_1_rank_3GPU()
-    scf_keywords = DF_RHF_adaptive_GPU_1_rank_1GPU()
-    scf_keywords["num_devices"] = 3
-    return scf_keywords
-end
-
-function DF_RHF_adaptive_GPU_1_rank_4GPU()
-    scf_keywords = DF_RHF_adaptive_GPU_1_rank_1GPU()
-    scf_keywords["num_devices"] = 4
     return scf_keywords
 end

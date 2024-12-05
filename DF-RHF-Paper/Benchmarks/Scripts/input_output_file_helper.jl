@@ -29,3 +29,14 @@ function create_output_folderV2(output_dir::String, input_file_path ::String, ra
     end
     return output_dir
 end
+
+function get_output_folders(path_to_outputs)
+     #files at path 
+    #all folders at path_to_outputs
+    run_folders = readdir(path_to_outputs)
+    #all folders full path 
+    full_folder_paths = [joinpath(path_to_outputs, folder) for folder in run_folders]
+    #remove if not a directory
+    full_folder_paths = [folder for folder in full_folder_paths if isdir(folder)]
+    return  run_folders, full_folder_paths, full_folder_paths
+end
