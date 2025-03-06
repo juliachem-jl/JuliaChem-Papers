@@ -1,11 +1,13 @@
+using BLISBLAS
+println("starting run.jl");flush(stdout)
 using JuliaChem
-println("done loading JuliaChem")
+println("done loading JuliaChem");flush(stdout)
 using Dates
 using Pkg
 using LinearAlgebra
 using MPI 
 using Base.Threads
-# using MKL
+using CUDA 
 
 include("../../../Scripts/input_output_file_helper.jl")
 include("../../../Settings/run_settings.jl")
@@ -15,7 +17,6 @@ include("../../../../../../example_scripts/jc_timings_write.jl") # JuliaChem/exa
 include("../../../Scripts/replace_keywords.jl")
 
 function main(ARGS)
-    
     
     path_to_inputs = ARGS[1]
     path_to_outputs = ARGS[2]
@@ -41,6 +42,10 @@ function main(ARGS)
 
 
     scf_keywords = get_settings(settings_id)
+
+    if haskey(ENV, "df_exchange_n_blocks")
+        scf_keywords["df_exchange_n_blocks"] = parse(Int, ENV["df_exchange_n_blocks"])
+    end
     basis, aux_basis = get_basis_names(basis_id)
 
     JuliaChem.initialize()
@@ -58,6 +63,13 @@ function main(ARGS)
     rank_println("aux_basis: $aux_basis", rank)
     rank_println("BLAS config $(BLAS.get_config())", rank)
 
+    # if haskey(ENV, "df_adaptive_basis_limit")
+    #     scf_keywords["df_adaptive_basis_limit"] = parse(Int, ENV["df_adaptive_basis_limit"])
+    #     rank_println("df_adaptive_basis_limit: $(scf_keywords["df_adaptive_basis_limit"])", rank)
+    # end
+
+    scf_keywords["df_adaptive_basis_limit"] = 100
+
     print("scf_keywords: ")
     rank_display(scf_keywords, rank)
 
@@ -68,36 +80,49 @@ function main(ARGS)
     rank_println(path_to_outputs, rank)
 
 
+    
     rank_println("initialized JuliaChem", rank)
     flush(stdout)
     n_threads = Threads.nthreads()
     rank_println("Threads $n_threads", rank)
-    rank_println("BLAS Threads $(BLAS.get_num_threads())", rank)
 
+    if haskey(ENV, "OPENBLAS_NUM_THREADS") &&  ENV["OPENBLAS_NUM_THREADS"] != nothing
+        rank_println("OPENBLAS_NUM_THREADS: $(ENV["OPENBLAS_NUM_THREADS"])", rank)
+        open_blas_threads = parse(Int, ENV["OPENBLAS_NUM_THREADS"])
+        BLAS.set_num_threads(open_blas_threads)
+    end
+
+
+    rank_println("BLAS Threads $(BLAS.get_num_threads())", rank)
+    # BLAS.set_num_threads(n_threads)
+    # println("done pinning threads")
     # create output directory if it does not exist
     if !isdir(path_to_outputs)
         mkdir(path_to_outputs)
     end
 
+    scf_keywords["num_devices"] = 1
+
     output_print_level = 2
-
     run_warmup(scf_keywords, basis, aux_basis, run_index_start, number_of_runs, output_print_level)
-
     for i in eachindex(input_files_paths)
         #create folder for path_to_outputs/input_file_names[i]
         input_file_path = input_files_paths[i]
         input_file_name = input_file_names[i]
-        output_dir = create_output_folderV1(path_to_outputs, input_file_path)
+        output_dir = create_output_folderV2(path_to_outputs, input_file_path, rank)
         run_file(input_file_path, input_file_name, output_dir, scf_keywords, basis, aux_basis, run_index_start, number_of_runs, output_print_level)
     end
 
-    JuliaChem.finalize()
+    # JuliaChem.finalize()
 
 end
 
 function run_warmup(scf_keywords, basis, aux_basis, run_index_start, number_of_runs, output_print_level)
     println("running warmup ")
+    current_dir = @__DIR__
+
     warm_file_path = "../../../../Inputs/warmup.json"
+    warm_file_path = joinpath(current_dir, warm_file_path)
 
     molecule, driver, model, keywords = JuliaChem.JCInput.run(warm_file_path; output=output_print_level)
     model_replace_dict = Dict{String,Any}("basis" => basis, "auxiliary_basis" => aux_basis)
@@ -136,14 +161,126 @@ function run_file(input_file_path, input_file_name, output_dir, scf_keywords, ba
             timings.run_name = name
             timings.run_time = run_time
 
-            save_jc_timings_to_hdf5(timings, joinpath(output_dir, "$(name).h5"))
+            save_jc_timings_to_hdf5(timings, joinpath(output_dir, "$(name)-$(rank).h5"))
 
+            rhf_energy = nothing 
 
         # catch e
         #     rank_println("Error running file: $input_file_path, run $run_id", 0)
         #     rank_println("Error: $e", 0)
         # end
+        # GC.gc(true)
+        # CUDA.reclaim()
+        # #cuda memory status 
+        # display(CUDA.pool_status())
+        # GC.gc(true)
+        # CUDA.reclaim()
+        # display(CUDA.pool_status())
     end
 end
 
-main(ARGS)
+# main(ARGS)
+
+
+#screened
+inputs = []
+
+push!(inputs,"/pscratch/sd/j/jhayes1/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Paper/Inputs/S22_3")
+push!(inputs,"/pscratch/sd/j/jhayes1/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Paper/Benchmarks/0.4.3/S22_3/perlmutter_compile/DF_RHF_screenedCPU")
+push!(inputs,"DF_RHF_screenedCPU")
+push!(inputs,"cc-pvdz-ri")
+push!(inputs,"1")
+push!(inputs,"1")
+push!(inputs,"5")
+push!(inputs,"5")
+
+main(inputs)
+
+inputs = []
+#dense
+push!(inputs,"/pscratch/sd/j/jhayes1/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Paper/Inputs/S22_3")
+push!(inputs,"/pscratch/sd/j/jhayes1/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Paper/Benchmarks/0.4.3/S22_3/perlmutter_compile/DF_RHF_denseCPU")
+push!(inputs,"DF_RHF_denseCPU")
+push!(inputs,"cc-pvdz-ri")
+push!(inputs,"1")
+push!(inputs,"1")
+push!(inputs,"5")
+push!(inputs,"5")
+push!(inputs, ARGS)
+main(inputs)
+
+#RHF static CPU 
+inputs = []
+
+push!(inputs,"/pscratch/sd/j/jhayes1/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Paper/Inputs/S22_3")
+push!(inputs,"/pscratch/sd/j/jhayes1/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Paper/Benchmarks/0.4.3/S22_3/perlmutter_compile/RHF_staticCPU")
+push!(inputs,"RHF_staticCPU")
+push!(inputs,"cc-pvdz-ri")
+push!(inputs,"1")
+push!(inputs,"1")
+push!(inputs,"5")
+push!(inputs,"5")
+push!(inputs, ARGS)
+
+main(inputs)
+
+#RHF_dynamicCPU
+inputs = []
+push!(inputs,"/pscratch/sd/j/jhayes1/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Paper/Inputs/S22_3")
+push!(inputs,"/pscratch/sd/j/jhayes1/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Paper/Benchmarks/0.4.3/S22_3/perlmutter_compile/RHF_dynamicCPU")
+push!(inputs,"RHF_dynamicCPU")
+push!(inputs,"cc-pvdz-ri")
+push!(inputs,"1")
+push!(inputs,"1")
+push!(inputs,"5")
+push!(inputs,"5")
+push!(inputs, ARGS)
+
+main(inputs)
+
+#Guess DF
+inputs = []
+push!(inputs,"/pscratch/sd/j/jhayes1/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Paper/Inputs/S22_3")
+push!(inputs,"/pscratch/sd/j/jhayes1/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Paper/Benchmarks/0.4.3/S22_3/perlmutter_compile/DF_RHF_screenedCPU_as_guess")
+push!(inputs,"DF_RHF_screenedCPU_as_guess")
+push!(inputs,"cc-pvdz-ri")
+push!(inputs,"1")
+push!(inputs,"1")
+push!(inputs,"5")
+push!(inputs,"5")
+push!(inputs, ARGS)
+
+main(inputs)
+
+
+#GPU dense 
+
+inputs = []
+push!(inputs,"/pscratch/sd/j/jhayes1/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Paper/Inputs/S22_3")
+push!(inputs,"/pscratch/sd/j/jhayes1/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Paper/Benchmarks/0.4.3/S22_3/perlmutter_compile/DF_RHF_GPU_dense")
+push!(inputs,"DF_RHF_GPU_dense")
+push!(inputs,"cc-pvdz-ri")
+push!(inputs,"1")
+push!(inputs,"1")
+push!(inputs,"5")
+push!(inputs,"5")
+push!(inputs, ARGS)
+
+
+main(inputs)
+
+#GPU adaptive
+inputs = []
+push!(inputs,"/pscratch/sd/j/jhayes1/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Paper/Inputs/S22_3")
+push!(inputs,"/pscratch/sd/j/jhayes1/source/JuliaChem.jl/JuliaChem-Papers/DF-RHF-Paper/Benchmarks/0.4.3/S22_3/perlmutter_compile/DF_RHF_GPU_adaptive")
+push!(inputs,"DF_RHF_GPU_adaptive")
+push!(inputs,"cc-pvdz-ri")
+push!(inputs,"1")
+push!(inputs,"1")
+push!(inputs,"5")
+push!(inputs,"5")
+push!(inputs, ARGS)
+
+main(inputs)
+
+JuliaChem.finalize()

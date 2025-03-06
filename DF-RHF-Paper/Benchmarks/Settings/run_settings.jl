@@ -11,22 +11,24 @@ function get_settings(settings_id)
         return DF_RHF_denseCPU()
     elseif settings_id == "DF_RHF_GPU_adaptive"
         return DF_RHF_GPU_adaptive()
+    elseif settings_id == "DF_RHF_GPU_dense"
+        return DF_RHF_GPU_dense()
     else
-        println("Error: settings_id not recognized")
-        return
+        throw(ErrorException("Error: settings_id not recognized"))        
     end
 end
 
 function DF_RHF_screenedCPU()
     scf_keywords = Dict{String,Any}()
     scf_keywords["scf_type"] = "df"
-    scf_keywords["guess"] = "hcore"
-    scf_keywords["dele"] = 1E-5
-    scf_keywords["rmsd"] = 1E-5
-    scf_keywords["df_sigma"] = 1E-6
+    # scf_keywords["ndiis"] = 2
+    scf_keywords["guess"] = "sad"
+    scf_keywords["dele"] = 1E-1
+    scf_keywords["rmsd"] = 1E-1
+    scf_keywords["df_sigma"] = 1E-12
     scf_keywords["load"] = "static"
     scf_keywords["contraction_mode"] = "screened"
-    scf_keywords["niter"] = 50
+    scf_keywords["niter"] = 3
     scf_keywords["df_exchange_n_blocks"] = 10
     return scf_keywords
 end
@@ -50,11 +52,11 @@ end
 function RHF_staticCPU()
     scf_keywords = Dict{String,Any}()
     scf_keywords["scf_type"] = "rhf"
-    scf_keywords["guess"] = "hcore"
+    scf_keywords["guess"] = "sad"
     scf_keywords["load"] = "static"
-    scf_keywords["dele"] = 1E-5
-    scf_keywords["rmsd"] = 1E-5
-    scf_keywords["niter"] = 50
+    scf_keywords["dele"] = 1E-4
+    scf_keywords["rmsd"] = 1E-4
+    scf_keywords["niter"] = 3
     return scf_keywords
 end
 
@@ -67,18 +69,37 @@ end
 function DF_RHF_GPU_adaptive()
     scf_keywords = Dict{String,Any}()
     scf_keywords["scf_type"] = "df"
-    scf_keywords["guess"] = "hcore"
-    scf_keywords["dele"] = 1E-5
-    scf_keywords["rmsd"] = 1E-5
-    scf_keywords["df_sigma"] = 1E-6
+    scf_keywords["guess"] = "sad"
+    scf_keywords["dele"] = 1E-4
+    scf_keywords["rmsd"] = 1E-4
+    scf_keywords["df_sigma"] = 1E-12
     scf_keywords["load"] = "static"
     scf_keywords["contraction_mode"] = "GPU"
-    scf_keywords["niter"] = 50
+    scf_keywords["niter"] = 3
     scf_keywords["df_exchange_n_blocks"] = 0
     scf_keywords["df_screen_exchange"] = false
     # #GPU algorithm specific
     scf_keywords["df_force_dense"] = false
     scf_keywords["df_use_adaptive"] = true
+    scf_keywords["df_K_sym_type"] = "square"
+    return scf_keywords
+end
+
+function DF_RHF_GPU_dense()
+    scf_keywords = Dict{String,Any}()
+    scf_keywords["scf_type"] = "df"
+    scf_keywords["guess"] = "sad"
+    scf_keywords["dele"] = 1E-4
+    scf_keywords["rmsd"] = 1E-4
+    scf_keywords["df_sigma"] = 1E-12
+    scf_keywords["load"] = "static"
+    scf_keywords["contraction_mode"] = "GPU"
+    scf_keywords["niter"] = 3
+    scf_keywords["df_exchange_n_blocks"] = 0
+    scf_keywords["df_screen_exchange"] = false
+    # #GPU algorithm specific
+    scf_keywords["df_force_dense"] = true
+    scf_keywords["df_use_adaptive"] = false
     scf_keywords["df_K_sym_type"] = "square"
     return scf_keywords
 end

@@ -37,4 +37,4 @@ export number_of_runs=5
 export settings_id=DF_RHF_screenedCPU_1_rank
 export output_full_path=$script_path/$settings_id
 srun mkdir -p $output_full_path
-srun -n 1 -c 128  julia --threads=$threads --check-bounds=no --math-mode=fast --optimize=3 --inline=yes $script_path/run.jl $input_file_path $output_full_path $settings_id $basis_id $run_start_index $number_of_runs &>> $output_full_path/output.log
+srun -n 1 -c 128 julia --threads=$threads --check-bounds=no --math-mode=fast --optimize=3 --inline=yes $script_path/run.jl $input_file_path $output_full_path $settings_id $basis_id $run_start_index $number_of_runs &>> $output_full_path/output.log
