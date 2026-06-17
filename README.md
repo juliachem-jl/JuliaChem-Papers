@@ -6,7 +6,7 @@ Data and Figures may not be reproduced without written consent from the Authors 
 There have been several papers related to JuliaChem: 
 1) [A New Kid on the Block: Application of Julia to Hartree–Fock Calculations](https://doi.org/10.1021/acs.jctc.0c00337)
 2) [A Task-Based Approach to Parallel Restricted Hartree–Fock Calculations](https://doi.org/10.1021/acs.jctc.1c00820)
-3) Speeding Up Hartree-Fock in JuliaChem with Density Fitting: In Review
+3) [Speeding Up Hartree-Fock in JuliaChem with Density Fitting: In Review](https://doi.org/10.1021/acs.jctc.5c02025)
 
 Results for these two papers can be found in the "releases" section of this repository. 
 
